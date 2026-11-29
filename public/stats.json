@@ -1,22 +1,22 @@
 {
- "bijgewerkt": "2026-11-29T00:35:45+00:00",
+ "bijgewerkt": "2026-11-29T08:42:51+00:00",
  "sinds": "2026-10-15T08:51:56+00:00",
  "totaal": {
-  "tips": 184,
+  "tips": 185,
   "gewonnen": 93,
-  "verloren": 91,
-  "raak": 51,
-  "winst_eenheden": -25.5,
-  "rendement": -13.9,
+  "verloren": 92,
+  "raak": 50,
+  "winst_eenheden": -26.5,
+  "rendement": -14.3,
   "gem_odd": 1.74
  },
  "dertig_dagen": {
-  "tips": 115,
+  "tips": 116,
   "gewonnen": 54,
-  "verloren": 61,
+  "verloren": 62,
   "raak": 47,
-  "winst_eenheden": -23.66,
-  "rendement": -20.6,
+  "winst_eenheden": -24.66,
+  "rendement": -21.3,
   "gem_odd": 1.73
  },
  "per_markt": {
@@ -82,22 +82,22 @@
   },
   "1X2": {
    "totaal": {
-    "tips": 58,
+    "tips": 59,
     "gewonnen": 27,
-    "verloren": 31,
-    "raak": 47,
-    "winst_eenheden": -8.35,
-    "rendement": -14.4,
+    "verloren": 32,
+    "raak": 46,
+    "winst_eenheden": -9.35,
+    "rendement": -15.8,
     "gem_odd": 1.89
    },
    "dertig_dagen": {
-    "tips": 33,
+    "tips": 34,
     "gewonnen": 16,
-    "verloren": 17,
-    "raak": 48,
-    "winst_eenheden": -3.9,
-    "rendement": -11.8,
-    "gem_odd": 1.88
+    "verloren": 18,
+    "raak": 47,
+    "winst_eenheden": -4.9,
+    "rendement": -14.4,
+    "gem_odd": 1.89
    }
   }
  },
@@ -110,8 +110,17 @@
   "rendement": -1.8,
   "gem_odd": 1.71
  },
- "open": 16,
+ "open": 15,
  "laatste": [
+  {
+   "datum": "2026-11-28",
+   "wedstrijd": "FC Cincinnati - Nashville SC",
+   "markt": "1X2",
+   "tip": "Nashville SC wint",
+   "odd": 2.14,
+   "uitslag": "1-0",
+   "status": "verloren"
+  },
   {
    "datum": "2026-11-28",
    "wedstrijd": "Inter - Genoa",
@@ -281,15 +290,6 @@
    "tip": "Beide teams scoren",
    "odd": 1.71,
    "uitslag": "1-0",
-   "status": "verloren"
-  },
-  {
-   "datum": "2026-11-24",
-   "wedstrijd": "Crawley Town - Barnet",
-   "markt": "1X2",
-   "tip": "Barnet wint",
-   "odd": 1.9,
-   "uitslag": "0-0",
    "status": "verloren"
   }
  ]

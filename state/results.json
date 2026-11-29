@@ -4142,9 +4142,11 @@
   "edge": 0.0744,
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-11-28T15:48:10+00:00",
-  "status": "open",
+  "status": "verloren",
   "odd_laatst": 2.05,
-  "bijgewerkt": "2026-11-28T22:10:51+00:00"
+  "bijgewerkt": "2026-11-28T22:10:51+00:00",
+  "eindstand": "1-0",
+  "afgesloten": "2026-11-29T08:42:46+00:00"
  },
  "over-2-5-cercle-brugge-kv-mechelen-2026-11-28": {
   "fid": "1558690",
