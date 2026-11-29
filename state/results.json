@@ -3871,8 +3871,8 @@
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-11-25T23:43:37+00:00",
   "status": "open",
-  "odd_laatst": 1.67,
-  "bijgewerkt": "2026-11-28T22:10:51+00:00"
+  "odd_laatst": 1.57,
+  "bijgewerkt": "2026-11-29T15:46:12+00:00"
  },
  "1x2-brighton-newcastle-2026-11-29": {
   "fid": "1557478",
@@ -3968,8 +3968,8 @@
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-11-26T17:13:29+00:00",
   "status": "open",
-  "odd_laatst": 1.95,
-  "bijgewerkt": "2026-11-28T22:10:51+00:00"
+  "odd_laatst": 1.83,
+  "bijgewerkt": "2026-11-29T15:46:12+00:00"
  },
  "under-2-5-espanyol-getafe-2026-11-30": {
   "fid": "1570467",
@@ -3987,8 +3987,8 @@
   "tip_van_de_dag": true,
   "gepubliceerd": "2026-11-26T23:56:17+00:00",
   "status": "open",
-  "odd_laatst": 1.56,
-  "bijgewerkt": "2026-11-28T22:10:51+00:00"
+  "odd_laatst": 1.57,
+  "bijgewerkt": "2026-11-29T15:46:12+00:00"
  },
  "1x2-cagliari-ac-milan-2026-11-30": {
   "fid": "1550208",
@@ -4006,8 +4006,8 @@
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-11-26T23:56:18+00:00",
   "status": "open",
-  "odd_laatst": 1.71,
-  "bijgewerkt": "2026-11-28T22:10:51+00:00"
+  "odd_laatst": 1.72,
+  "bijgewerkt": "2026-11-29T15:46:12+00:00"
  },
  "btts-lecce-atalanta-2026-11-30": {
   "fid": "1550212",
@@ -4026,7 +4026,7 @@
   "gepubliceerd": "2026-11-26T23:56:19+00:00",
   "status": "open",
   "odd_laatst": 1.62,
-  "bijgewerkt": "2026-11-28T22:10:51+00:00"
+  "bijgewerkt": "2026-11-29T15:46:12+00:00"
  },
  "btts-besiktas-galatasaray-2026-11-30": {
   "fid": "1584476",
@@ -4045,7 +4045,7 @@
   "gepubliceerd": "2026-11-26T23:56:20+00:00",
   "status": "open",
   "odd_laatst": 1.45,
-  "bijgewerkt": "2026-11-28T22:10:51+00:00"
+  "bijgewerkt": "2026-11-29T15:46:12+00:00"
  },
  "1x2-levante-racing-santander-2026-11-27": {
   "fid": "1570468",
@@ -4084,8 +4084,8 @@
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-11-27T16:55:22+00:00",
   "status": "open",
-  "odd_laatst": 1.6,
-  "bijgewerkt": "2026-11-28T22:10:51+00:00"
+  "odd_laatst": 1.73,
+  "bijgewerkt": "2026-11-29T15:46:12+00:00"
  },
  "btts-coventry-ipswich-2026-12-01": {
   "fid": "1557491",
@@ -4104,7 +4104,7 @@
   "gepubliceerd": "2026-11-27T23:37:09+00:00",
   "status": "open",
   "odd_laatst": 1.57,
-  "bijgewerkt": "2026-11-28T22:10:51+00:00"
+  "bijgewerkt": "2026-11-29T15:46:12+00:00"
  },
  "1x2-charleroi-sk-beveren-2026-11-28": {
   "fid": "1558691",
@@ -4185,8 +4185,8 @@
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-11-28T15:48:12+00:00",
   "status": "open",
-  "odd_laatst": 1.67,
-  "bijgewerkt": "2026-11-28T22:10:51+00:00"
+  "odd_laatst": 1.62,
+  "bijgewerkt": "2026-11-29T15:46:12+00:00"
  },
  "under-2-5-northampton-fleetwood-town-2026-12-01": {
   "fid": "1563895",
@@ -4204,7 +4204,83 @@
   "tip_van_de_dag": true,
   "gepubliceerd": "2026-11-28T22:11:21+00:00",
   "status": "open",
-  "odd_laatst": 1.75,
-  "bijgewerkt": "2026-11-28T22:11:21+00:00"
+  "odd_laatst": 1.7,
+  "bijgewerkt": "2026-11-29T15:46:12+00:00"
+ },
+ "1x2-borussia-dortmund-bayer-leverkusen-2026-11-29": {
+  "fid": "1575230",
+  "markt": "1X2",
+  "pick": "home",
+  "tip": "Borussia Dortmund wint",
+  "wedstrijd": "Borussia Dortmund - Bayer Leverkusen",
+  "competitie": "Bundesliga",
+  "aftrap": "2026-11-29T18:30:00+00:00",
+  "odd_publicatie": 2.15,
+  "bookmaker": "711",
+  "kans": 0.5069,
+  "kans_markt": 0.4547,
+  "edge": 0.0898,
+  "tip_van_de_dag": false,
+  "gepubliceerd": "2026-11-29T15:46:50+00:00",
+  "status": "open",
+  "odd_laatst": 2.15,
+  "bijgewerkt": "2026-11-29T15:46:50+00:00"
+ },
+ "over-2-5-real-sociedad-sevilla-2026-11-29": {
+  "fid": "1570471",
+  "markt": "Over 2.5",
+  "pick": "over25",
+  "tip": "Meer dan 2.5 doelpunten",
+  "wedstrijd": "Real Sociedad - Sevilla",
+  "competitie": "La Liga",
+  "aftrap": "2026-11-29T20:00:00+00:00",
+  "odd_publicatie": 1.71,
+  "bookmaker": "711",
+  "kans": 0.6074,
+  "kans_markt": 0.5611,
+  "edge": 0.0387,
+  "tip_van_de_dag": true,
+  "gepubliceerd": "2026-11-29T15:46:51+00:00",
+  "status": "open",
+  "odd_laatst": 1.71,
+  "bijgewerkt": "2026-11-29T15:46:51+00:00"
+ },
+ "btts-chelsea-crystal-palace-2026-12-02": {
+  "fid": "1557490",
+  "markt": "BTTS",
+  "pick": "btts_yes",
+  "tip": "Beide teams scoren",
+  "wedstrijd": "Chelsea - Crystal Palace",
+  "competitie": "Premier League",
+  "aftrap": "2026-12-02T19:30:00+00:00",
+  "odd_publicatie": 1.57,
+  "bookmaker": "Circus",
+  "kans": 0.6144,
+  "kans_markt": 0.5934,
+  "edge": -0.0354,
+  "tip_van_de_dag": false,
+  "gepubliceerd": "2026-11-29T15:46:52+00:00",
+  "status": "open",
+  "odd_laatst": 1.57,
+  "bijgewerkt": "2026-11-29T15:46:52+00:00"
+ },
+ "btts-barcelona-atletico-madrid-2026-12-02": {
+  "fid": "1570555",
+  "markt": "BTTS",
+  "pick": "btts_yes",
+  "tip": "Beide teams scoren",
+  "wedstrijd": "Barcelona - Atletico Madrid",
+  "competitie": "La Liga",
+  "aftrap": "2026-12-02T20:30:00+00:00",
+  "odd_publicatie": 1.45,
+  "bookmaker": "StarCasino",
+  "kans": 0.663,
+  "kans_markt": 0.6548,
+  "edge": -0.0387,
+  "tip_van_de_dag": false,
+  "gepubliceerd": "2026-11-29T15:46:54+00:00",
+  "status": "open",
+  "odd_laatst": 1.45,
+  "bijgewerkt": "2026-11-29T15:46:54+00:00"
  }
 }
