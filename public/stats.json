@@ -1,63 +1,63 @@
 {
- "bijgewerkt": "2026-11-28T22:11:28+00:00",
+ "bijgewerkt": "2026-11-29T00:35:45+00:00",
  "sinds": "2026-10-15T08:51:56+00:00",
  "totaal": {
-  "tips": 178,
-  "gewonnen": 91,
-  "verloren": 87,
+  "tips": 184,
+  "gewonnen": 93,
+  "verloren": 91,
   "raak": 51,
-  "winst_eenheden": -22.99,
-  "rendement": -12.9,
+  "winst_eenheden": -25.5,
+  "rendement": -13.9,
   "gem_odd": 1.74
  },
  "dertig_dagen": {
-  "tips": 110,
-  "gewonnen": 53,
-  "verloren": 57,
-  "raak": 48,
-  "winst_eenheden": -20.1,
-  "rendement": -18.3,
-  "gem_odd": 1.74
+  "tips": 115,
+  "gewonnen": 54,
+  "verloren": 61,
+  "raak": 47,
+  "winst_eenheden": -23.66,
+  "rendement": -20.6,
+  "gem_odd": 1.73
  },
  "per_markt": {
   "BTTS": {
    "totaal": {
-    "tips": 69,
+    "tips": 71,
     "gewonnen": 40,
-    "verloren": 29,
-    "raak": 58,
-    "winst_eenheden": -6.2,
-    "rendement": -9.0,
+    "verloren": 31,
+    "raak": 56,
+    "winst_eenheden": -8.2,
+    "rendement": -11.5,
     "gem_odd": 1.59
    },
    "dertig_dagen": {
-    "tips": 43,
+    "tips": 45,
     "gewonnen": 23,
-    "verloren": 20,
-    "raak": 53,
-    "winst_eenheden": -6.96,
-    "rendement": -16.2,
-    "gem_odd": 1.59
+    "verloren": 22,
+    "raak": 51,
+    "winst_eenheden": -8.96,
+    "rendement": -19.9,
+    "gem_odd": 1.58
    }
   },
   "Over 2.5": {
    "totaal": {
-    "tips": 25,
-    "gewonnen": 12,
+    "tips": 27,
+    "gewonnen": 14,
     "verloren": 13,
-    "raak": 48,
-    "winst_eenheden": -4.62,
-    "rendement": -18.5,
+    "raak": 52,
+    "winst_eenheden": -3.13,
+    "rendement": -11.6,
     "gem_odd": 1.71
    },
    "dertig_dagen": {
-    "tips": 15,
-    "gewonnen": 6,
+    "tips": 17,
+    "gewonnen": 8,
     "verloren": 9,
-    "raak": 40,
-    "winst_eenheden": -5.2,
-    "rendement": -34.7,
-    "gem_odd": 1.66
+    "raak": 47,
+    "winst_eenheden": -3.71,
+    "rendement": -21.8,
+    "gem_odd": 1.67
    }
   },
   "Under 2.5": {
@@ -82,36 +82,81 @@
   },
   "1X2": {
    "totaal": {
-    "tips": 56,
+    "tips": 58,
     "gewonnen": 27,
-    "verloren": 29,
-    "raak": 48,
-    "winst_eenheden": -6.35,
-    "rendement": -11.3,
+    "verloren": 31,
+    "raak": 47,
+    "winst_eenheden": -8.35,
+    "rendement": -14.4,
     "gem_odd": 1.89
    },
    "dertig_dagen": {
-    "tips": 32,
-    "gewonnen": 17,
-    "verloren": 15,
-    "raak": 53,
-    "winst_eenheden": -0.85,
-    "rendement": -2.7,
-    "gem_odd": 1.89
+    "tips": 33,
+    "gewonnen": 16,
+    "verloren": 17,
+    "raak": 48,
+    "winst_eenheden": -3.9,
+    "rendement": -11.8,
+    "gem_odd": 1.88
    }
   }
  },
  "tip_van_de_dag": {
-  "tips": 28,
-  "gewonnen": 16,
+  "tips": 29,
+  "gewonnen": 17,
   "verloren": 12,
-  "raak": 57,
-  "winst_eenheden": -1.17,
-  "rendement": -4.2,
+  "raak": 59,
+  "winst_eenheden": -0.53,
+  "rendement": -1.8,
   "gem_odd": 1.71
  },
- "open": 22,
+ "open": 16,
  "laatste": [
+  {
+   "datum": "2026-11-28",
+   "wedstrijd": "Inter - Genoa",
+   "markt": "Over 2.5",
+   "tip": "Meer dan 2.5 doelpunten",
+   "odd": 1.64,
+   "uitslag": "4-0",
+   "status": "gewonnen"
+  },
+  {
+   "datum": "2026-11-28",
+   "wedstrijd": "Charleroi - SK Beveren",
+   "markt": "1X2",
+   "tip": "Charleroi wint",
+   "odd": 1.69,
+   "uitslag": "0-0",
+   "status": "verloren"
+  },
+  {
+   "datum": "2026-11-28",
+   "wedstrijd": "PSV Eindhoven - GO Ahead Eagles",
+   "markt": "BTTS",
+   "tip": "Beide teams scoren",
+   "odd": 1.48,
+   "uitslag": "4-0",
+   "status": "verloren"
+  },
+  {
+   "datum": "2026-11-28",
+   "wedstrijd": "Cercle Brugge - KV Mechelen",
+   "markt": "Over 2.5",
+   "tip": "Meer dan 2.5 doelpunten",
+   "odd": 1.85,
+   "uitslag": "3-1",
+   "status": "gewonnen"
+  },
+  {
+   "datum": "2026-11-28",
+   "wedstrijd": "Slovan Bratislava - FK Košice",
+   "markt": "BTTS",
+   "tip": "Beide teams scoren",
+   "odd": 1.48,
+   "uitslag": "3-0",
+   "status": "verloren"
+  },
   {
    "datum": "2026-11-28",
    "wedstrijd": "Gaziantep FK - Amed",
@@ -120,6 +165,15 @@
    "odd": 2.1,
    "uitslag": "1-2",
    "status": "gewonnen"
+  },
+  {
+   "datum": "2026-11-28",
+   "wedstrijd": "KVC Westerlo - RAAL La Louvière",
+   "markt": "1X2",
+   "tip": "KVC Westerlo wint",
+   "odd": 1.97,
+   "uitslag": "0-2",
+   "status": "verloren"
   },
   {
    "datum": "2026-11-28",
@@ -236,60 +290,6 @@
    "tip": "Barnet wint",
    "odd": 1.9,
    "uitslag": "0-0",
-   "status": "verloren"
-  },
-  {
-   "datum": "2026-11-23",
-   "wedstrijd": "Monza - Fiorentina",
-   "markt": "BTTS",
-   "tip": "Beide teams scoren",
-   "odd": 1.55,
-   "uitslag": "3-0",
-   "status": "verloren"
-  },
-  {
-   "datum": "2026-11-23",
-   "wedstrijd": "Vitesse - De Graafschap",
-   "markt": "BTTS",
-   "tip": "Beide teams scoren",
-   "odd": 1.5,
-   "uitslag": "0-1",
-   "status": "verloren"
-  },
-  {
-   "datum": "2026-11-23",
-   "wedstrijd": "Wieczysta Kraków - Motor Lublin",
-   "markt": "BTTS",
-   "tip": "Beide teams scoren",
-   "odd": 1.5,
-   "uitslag": "2-1",
-   "status": "gewonnen"
-  },
-  {
-   "datum": "2026-11-23",
-   "wedstrijd": "Başakşehir - Çorum FK",
-   "markt": "Over 2.5",
-   "tip": "Meer dan 2.5 doelpunten",
-   "odd": 1.6,
-   "uitslag": "4-2",
-   "status": "gewonnen"
-  },
-  {
-   "datum": "2026-11-22",
-   "wedstrijd": "Chicago Fire - Charlotte",
-   "markt": "BTTS",
-   "tip": "Beide teams scoren",
-   "odd": 1.5,
-   "uitslag": "1-2",
-   "status": "gewonnen"
-  },
-  {
-   "datum": "2026-11-22",
-   "wedstrijd": "Getafe - Atletico Madrid",
-   "markt": "Under 2.5",
-   "tip": "Minder dan 2.5 doelpunten",
-   "odd": 1.82,
-   "uitslag": "0-3",
    "status": "verloren"
   }
  ]

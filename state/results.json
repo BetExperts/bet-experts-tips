@@ -3685,9 +3685,11 @@
   "edge": 0.0566,
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-11-24T23:59:09+00:00",
-  "status": "open",
+  "status": "verloren",
   "odd_laatst": 2.01,
-  "bijgewerkt": "2026-11-27T23:36:15+00:00"
+  "bijgewerkt": "2026-11-27T23:36:15+00:00",
+  "eindstand": "0-2",
+  "afgesloten": "2026-11-29T00:35:32+00:00"
  },
  "1x2-gaziantep-fk-amed-2026-11-28": {
   "fid": "1584480",
@@ -3746,9 +3748,11 @@
   "edge": 0.0378,
   "tip_van_de_dag": true,
   "gepubliceerd": "2026-11-24T23:59:12+00:00",
-  "status": "open",
+  "status": "gewonnen",
   "odd_laatst": 1.55,
-  "bijgewerkt": "2026-11-28T15:45:00+00:00"
+  "bijgewerkt": "2026-11-28T15:45:00+00:00",
+  "eindstand": "4-0",
+  "afgesloten": "2026-11-29T00:35:32+00:00"
  },
  "btts-slovan-bratislava-fk-kosice-2026-11-28": {
   "fid": "1551609",
@@ -3765,9 +3769,11 @@
   "edge": -0.0258,
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-11-24T23:59:13+00:00",
-  "status": "open",
+  "status": "verloren",
   "odd_laatst": 1.5,
-  "bijgewerkt": "2026-11-28T15:45:00+00:00"
+  "bijgewerkt": "2026-11-28T15:45:00+00:00",
+  "eindstand": "3-0",
+  "afgesloten": "2026-11-29T00:35:32+00:00"
  },
  "btts-psv-eindhoven-go-ahead-eagles-2026-11-28": {
   "fid": "1552240",
@@ -3784,9 +3790,11 @@
   "edge": -0.0281,
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-11-24T23:59:13+00:00",
-  "status": "open",
+  "status": "verloren",
   "odd_laatst": 1.67,
-  "bijgewerkt": "2026-11-28T15:45:00+00:00"
+  "bijgewerkt": "2026-11-28T15:45:00+00:00",
+  "eindstand": "4-0",
+  "afgesloten": "2026-11-29T00:35:32+00:00"
  },
  "1x2-obolon-brovar-zorya-luhansk-2026-11-28": {
   "fid": "1565543",
@@ -4113,9 +4121,11 @@
   "edge": 0.0623,
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-11-28T15:48:09+00:00",
-  "status": "open",
+  "status": "verloren",
   "odd_laatst": 1.69,
-  "bijgewerkt": "2026-11-28T15:48:09+00:00"
+  "bijgewerkt": "2026-11-28T15:48:09+00:00",
+  "eindstand": "0-0",
+  "afgesloten": "2026-11-29T00:35:32+00:00"
  },
  "1x2-fc-cincinnati-nashville-sc-2026-11-29": {
   "fid": "1651122",
@@ -4151,9 +4161,11 @@
   "edge": 0.0302,
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-11-28T15:48:11+00:00",
-  "status": "open",
+  "status": "gewonnen",
   "odd_laatst": 1.85,
-  "bijgewerkt": "2026-11-28T15:48:11+00:00"
+  "bijgewerkt": "2026-11-28T15:48:11+00:00",
+  "eindstand": "3-1",
+  "afgesloten": "2026-11-29T00:35:32+00:00"
  },
  "btts-cheltenham-rochdale-2026-12-01": {
   "fid": "1563889",
