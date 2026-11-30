@@ -4000,9 +4000,11 @@
   "edge": 0.0344,
   "tip_van_de_dag": true,
   "gepubliceerd": "2026-11-26T23:56:17+00:00",
-  "status": "open",
+  "status": "gewonnen",
   "odd_laatst": 1.61,
-  "bijgewerkt": "2026-11-30T19:37:32+00:00"
+  "bijgewerkt": "2026-11-30T19:37:32+00:00",
+  "eindstand": "0-0",
+  "afgesloten": "2026-11-30T22:29:20+00:00"
  },
  "1x2-cagliari-ac-milan-2026-11-30": {
   "fid": "1550208",
@@ -4019,9 +4021,11 @@
   "edge": 0.0375,
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-11-26T23:56:18+00:00",
-  "status": "open",
+  "status": "gewonnen",
   "odd_laatst": 1.77,
-  "bijgewerkt": "2026-11-30T19:37:32+00:00"
+  "bijgewerkt": "2026-11-30T19:37:32+00:00",
+  "eindstand": "0-1",
+  "afgesloten": "2026-11-30T22:29:20+00:00"
  },
  "btts-lecce-atalanta-2026-11-30": {
   "fid": "1550212",
@@ -4038,9 +4042,11 @@
   "edge": -0.0256,
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-11-26T23:56:19+00:00",
-  "status": "open",
+  "status": "gewonnen",
   "odd_laatst": 1.62,
-  "bijgewerkt": "2026-11-29T22:12:05+00:00"
+  "bijgewerkt": "2026-11-29T22:12:05+00:00",
+  "eindstand": "1-2",
+  "afgesloten": "2026-11-30T22:29:20+00:00"
  },
  "btts-besiktas-galatasaray-2026-11-30": {
   "fid": "1584476",
@@ -4057,9 +4063,11 @@
   "edge": -0.0292,
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-11-26T23:56:20+00:00",
-  "status": "open",
+  "status": "gewonnen",
   "odd_laatst": 1.5,
-  "bijgewerkt": "2026-11-29T22:12:05+00:00"
+  "bijgewerkt": "2026-11-29T22:12:05+00:00",
+  "eindstand": "1-1",
+  "afgesloten": "2026-11-30T22:29:20+00:00"
  },
  "1x2-levante-racing-santander-2026-11-27": {
   "fid": "1570468",
