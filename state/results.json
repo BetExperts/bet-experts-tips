@@ -3874,9 +3874,11 @@
   "edge": 0.0391,
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-11-25T23:43:37+00:00",
-  "status": "open",
+  "status": "gewonnen",
   "odd_laatst": 1.57,
-  "bijgewerkt": "2026-11-29T15:46:12+00:00"
+  "bijgewerkt": "2026-11-29T15:46:12+00:00",
+  "eindstand": "3-2",
+  "afgesloten": "2026-11-30T00:08:18+00:00"
  },
  "1x2-brighton-newcastle-2026-11-29": {
   "fid": "1557478",
@@ -3977,9 +3979,11 @@
   "edge": 0.047,
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-11-26T17:13:29+00:00",
-  "status": "open",
+  "status": "verloren",
   "odd_laatst": 1.83,
-  "bijgewerkt": "2026-11-29T15:46:12+00:00"
+  "bijgewerkt": "2026-11-29T15:46:12+00:00",
+  "eindstand": "3-1",
+  "afgesloten": "2026-11-30T00:08:18+00:00"
  },
  "under-2-5-espanyol-getafe-2026-11-30": {
   "fid": "1570467",
@@ -4093,9 +4097,11 @@
   "edge": 0.0337,
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-11-27T16:55:22+00:00",
-  "status": "open",
+  "status": "gewonnen",
   "odd_laatst": 1.73,
-  "bijgewerkt": "2026-11-29T15:46:12+00:00"
+  "bijgewerkt": "2026-11-29T15:46:12+00:00",
+  "eindstand": "2-0",
+  "afgesloten": "2026-11-30T00:08:18+00:00"
  },
  "btts-coventry-ipswich-2026-12-01": {
   "fid": "1557491",
@@ -4232,9 +4238,11 @@
   "edge": 0.0898,
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-11-29T15:46:50+00:00",
-  "status": "open",
+  "status": "verloren",
   "odd_laatst": 2.15,
-  "bijgewerkt": "2026-11-29T15:46:50+00:00"
+  "bijgewerkt": "2026-11-29T15:46:50+00:00",
+  "eindstand": "1-2",
+  "afgesloten": "2026-11-30T00:08:18+00:00"
  },
  "over-2-5-real-sociedad-sevilla-2026-11-29": {
   "fid": "1570471",
@@ -4251,9 +4259,11 @@
   "edge": 0.0387,
   "tip_van_de_dag": true,
   "gepubliceerd": "2026-11-29T15:46:51+00:00",
-  "status": "open",
+  "status": "gewonnen",
   "odd_laatst": 1.71,
-  "bijgewerkt": "2026-11-29T15:46:51+00:00"
+  "bijgewerkt": "2026-11-29T15:46:51+00:00",
+  "eindstand": "2-4",
+  "afgesloten": "2026-11-30T00:08:18+00:00"
  },
  "btts-chelsea-crystal-palace-2026-12-02": {
   "fid": "1557490",
