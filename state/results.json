@@ -4127,8 +4127,8 @@
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-11-27T23:37:09+00:00",
   "status": "open",
-  "odd_laatst": 1.57,
-  "bijgewerkt": "2026-11-30T19:37:32+00:00"
+  "odd_laatst": 1.62,
+  "bijgewerkt": "2026-12-01T05:56:20+00:00"
  },
  "1x2-charleroi-sk-beveren-2026-11-28": {
   "fid": "1558691",
@@ -4210,7 +4210,7 @@
   "gepubliceerd": "2026-11-28T15:48:12+00:00",
   "status": "open",
   "odd_laatst": 1.62,
-  "bijgewerkt": "2026-11-30T19:37:32+00:00"
+  "bijgewerkt": "2026-12-01T05:56:20+00:00"
  },
  "under-2-5-northampton-fleetwood-town-2026-12-01": {
   "fid": "1563895",
@@ -4228,8 +4228,8 @@
   "tip_van_de_dag": true,
   "gepubliceerd": "2026-11-28T22:11:21+00:00",
   "status": "open",
-  "odd_laatst": 1.73,
-  "bijgewerkt": "2026-11-30T19:37:32+00:00"
+  "odd_laatst": 1.75,
+  "bijgewerkt": "2026-12-01T05:56:20+00:00"
  },
  "1x2-borussia-dortmund-bayer-leverkusen-2026-11-29": {
   "fid": "1575230",
@@ -4290,7 +4290,7 @@
   "gepubliceerd": "2026-11-29T15:46:52+00:00",
   "status": "open",
   "odd_laatst": 1.57,
-  "bijgewerkt": "2026-11-30T19:37:32+00:00"
+  "bijgewerkt": "2026-12-01T05:56:20+00:00"
  },
  "btts-barcelona-atletico-madrid-2026-12-02": {
   "fid": "1570555",
@@ -4309,6 +4309,63 @@
   "gepubliceerd": "2026-11-29T15:46:54+00:00",
   "status": "open",
   "odd_laatst": 1.45,
-  "bijgewerkt": "2026-11-30T19:37:32+00:00"
+  "bijgewerkt": "2026-12-01T05:56:20+00:00"
+ },
+ "over-2-5-sheffield-utd-west-ham-2026-12-04": {
+  "fid": "1563307",
+  "markt": "Over 2.5",
+  "pick": "over25",
+  "tip": "Meer dan 2.5 doelpunten",
+  "wedstrijd": "Sheffield Utd - West Ham",
+  "competitie": "Championship",
+  "aftrap": "2026-12-04T20:00:00+00:00",
+  "odd_publicatie": 1.86,
+  "bookmaker": "OneCasino",
+  "kans": 0.5572,
+  "kans_markt": 0.5114,
+  "edge": 0.0363,
+  "tip_van_de_dag": true,
+  "gepubliceerd": "2026-12-01T05:58:53+00:00",
+  "status": "open",
+  "odd_laatst": 1.86,
+  "bijgewerkt": "2026-12-01T05:58:53+00:00"
+ },
+ "btts-telstar-groningen-2026-12-04": {
+  "fid": "1552250",
+  "markt": "BTTS",
+  "pick": "btts_yes",
+  "tip": "Beide teams scoren",
+  "wedstrijd": "Telstar - Groningen",
+  "competitie": "Eredivisie",
+  "aftrap": "2026-12-04T19:00:00+00:00",
+  "odd_publicatie": 1.45,
+  "bookmaker": "StarCasino",
+  "kans": 0.6798,
+  "kans_markt": 0.6589,
+  "edge": -0.0143,
+  "tip_van_de_dag": false,
+  "gepubliceerd": "2026-12-01T05:58:53+00:00",
+  "status": "open",
+  "odd_laatst": 1.45,
+  "bijgewerkt": "2026-12-01T05:58:53+00:00"
+ },
+ "btts-arminia-bielefeld-dynamo-dresden-2026-12-04": {
+  "fid": "1576251",
+  "markt": "BTTS",
+  "pick": "btts_yes",
+  "tip": "Beide teams scoren",
+  "wedstrijd": "Arminia Bielefeld - Dynamo Dresden",
+  "competitie": "2. Bundesliga",
+  "aftrap": "2026-12-04T17:30:00+00:00",
+  "odd_publicatie": 1.64,
+  "bookmaker": "StarCasino",
+  "kans": 0.5958,
+  "kans_markt": 0.5794,
+  "edge": -0.0229,
+  "tip_van_de_dag": false,
+  "gepubliceerd": "2026-12-01T05:58:54+00:00",
+  "status": "open",
+  "odd_laatst": 1.64,
+  "bijgewerkt": "2026-12-01T05:58:54+00:00"
  }
 }
