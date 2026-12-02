@@ -4289,8 +4289,8 @@
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-11-29T15:46:52+00:00",
   "status": "open",
-  "odd_laatst": 1.57,
-  "bijgewerkt": "2026-12-01T05:56:20+00:00"
+  "odd_laatst": 1.58,
+  "bijgewerkt": "2026-12-02T03:20:12+00:00"
  },
  "btts-barcelona-atletico-madrid-2026-12-02": {
   "fid": "1570555",
@@ -4308,8 +4308,8 @@
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-11-29T15:46:54+00:00",
   "status": "open",
-  "odd_laatst": 1.45,
-  "bijgewerkt": "2026-12-01T05:56:20+00:00"
+  "odd_laatst": 1.44,
+  "bijgewerkt": "2026-12-02T03:20:12+00:00"
  },
  "over-2-5-sheffield-utd-west-ham-2026-12-04": {
   "fid": "1563307",
@@ -4327,8 +4327,8 @@
   "tip_van_de_dag": true,
   "gepubliceerd": "2026-12-01T05:58:53+00:00",
   "status": "open",
-  "odd_laatst": 1.86,
-  "bijgewerkt": "2026-12-01T05:58:53+00:00"
+  "odd_laatst": 1.82,
+  "bijgewerkt": "2026-12-02T03:20:12+00:00"
  },
  "btts-telstar-groningen-2026-12-04": {
   "fid": "1552250",
@@ -4347,7 +4347,7 @@
   "gepubliceerd": "2026-12-01T05:58:53+00:00",
   "status": "open",
   "odd_laatst": 1.45,
-  "bijgewerkt": "2026-12-01T05:58:53+00:00"
+  "bijgewerkt": "2026-12-02T03:20:12+00:00"
  },
  "btts-arminia-bielefeld-dynamo-dresden-2026-12-04": {
   "fid": "1576251",
@@ -4365,7 +4365,102 @@
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-12-01T05:58:54+00:00",
   "status": "open",
-  "odd_laatst": 1.64,
-  "bijgewerkt": "2026-12-01T05:58:54+00:00"
+  "odd_laatst": 1.67,
+  "bijgewerkt": "2026-12-02T03:20:12+00:00"
+ },
+ "btts-real-sociedad-real-madrid-2026-12-02": {
+  "fid": "1570561",
+  "markt": "BTTS",
+  "pick": "btts_yes",
+  "tip": "Beide teams scoren",
+  "wedstrijd": "Real Sociedad - Real Madrid",
+  "competitie": "La Liga",
+  "aftrap": "2026-12-02T18:00:00+00:00",
+  "odd_publicatie": 1.67,
+  "bookmaker": "Vbet",
+  "kans": 0.6552,
+  "kans_markt": 0.6429,
+  "edge": 0.0942,
+  "tip_van_de_dag": true,
+  "gepubliceerd": "2026-12-02T03:21:41+00:00",
+  "status": "open",
+  "odd_laatst": 1.67,
+  "bijgewerkt": "2026-12-02T03:21:41+00:00"
+ },
+ "over-2-5-nyiregyhaza-mtk-budapest-2026-12-05": {
+  "fid": "1560293",
+  "markt": "Over 2.5",
+  "pick": "over25",
+  "tip": "Meer dan 2.5 doelpunten",
+  "wedstrijd": "Nyiregyhaza - MTK Budapest",
+  "competitie": "NB I",
+  "aftrap": "2026-12-05T18:15:00+00:00",
+  "odd_publicatie": 1.65,
+  "bookmaker": "Vbet",
+  "kans": 0.6278,
+  "kans_markt": 0.5761,
+  "edge": 0.0359,
+  "tip_van_de_dag": true,
+  "gepubliceerd": "2026-12-02T03:21:43+00:00",
+  "status": "open",
+  "odd_laatst": 1.65,
+  "bijgewerkt": "2026-12-02T03:21:43+00:00"
+ },
+ "1x2-fc-zurich-fc-lugano-2026-12-05": {
+  "fid": "1555442",
+  "markt": "1X2",
+  "pick": "away",
+  "tip": "FC Lugano wint",
+  "wedstrijd": "FC Zurich - FC Lugano",
+  "competitie": "Super League",
+  "aftrap": "2026-12-05T19:30:00+00:00",
+  "odd_publicatie": 1.92,
+  "bookmaker": "TOTO",
+  "kans": 0.5416,
+  "kans_markt": 0.4929,
+  "edge": 0.04,
+  "tip_van_de_dag": false,
+  "gepubliceerd": "2026-12-02T03:21:44+00:00",
+  "status": "open",
+  "odd_laatst": 1.92,
+  "bijgewerkt": "2026-12-02T03:21:44+00:00"
+ },
+ "btts-zilina-spartak-trnava-2026-12-05": {
+  "fid": "1551616",
+  "markt": "BTTS",
+  "pick": "btts_yes",
+  "tip": "Beide teams scoren",
+  "wedstrijd": "Žilina - Spartak Trnava",
+  "competitie": "Slovak Super Liga",
+  "aftrap": "2026-12-05T17:00:00+00:00",
+  "odd_publicatie": 1.49,
+  "bookmaker": "888Sports",
+  "kans": 0.6572,
+  "kans_markt": 0.624,
+  "edge": -0.0208,
+  "tip_van_de_dag": false,
+  "gepubliceerd": "2026-12-02T03:21:45+00:00",
+  "status": "open",
+  "odd_laatst": 1.49,
+  "bijgewerkt": "2026-12-02T03:21:45+00:00"
+ },
+ "btts-basaksehir-fenerbahce-2026-12-05": {
+  "fid": "1584485",
+  "markt": "BTTS",
+  "pick": "btts_yes",
+  "tip": "Beide teams scoren",
+  "wedstrijd": "Başakşehir - Fenerbahçe",
+  "competitie": "Super Lig",
+  "aftrap": "2026-12-05T16:00:00+00:00",
+  "odd_publicatie": 1.45,
+  "bookmaker": "StarCasino",
+  "kans": 0.6647,
+  "kans_markt": 0.6419,
+  "edge": -0.0362,
+  "tip_van_de_dag": false,
+  "gepubliceerd": "2026-12-02T03:21:45+00:00",
+  "status": "open",
+  "odd_laatst": 1.45,
+  "bijgewerkt": "2026-12-02T03:21:45+00:00"
  }
 }
