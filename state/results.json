@@ -4333,8 +4333,8 @@
   "tip_van_de_dag": true,
   "gepubliceerd": "2026-12-01T05:58:53+00:00",
   "status": "open",
-  "odd_laatst": 1.9,
-  "bijgewerkt": "2026-12-02T13:09:28+00:00"
+  "odd_laatst": 1.95,
+  "bijgewerkt": "2026-12-03T08:01:53+00:00"
  },
  "btts-telstar-groningen-2026-12-04": {
   "fid": "1552250",
@@ -4353,7 +4353,7 @@
   "gepubliceerd": "2026-12-01T05:58:53+00:00",
   "status": "open",
   "odd_laatst": 1.45,
-  "bijgewerkt": "2026-12-02T13:09:28+00:00"
+  "bijgewerkt": "2026-12-03T08:01:53+00:00"
  },
  "btts-arminia-bielefeld-dynamo-dresden-2026-12-04": {
   "fid": "1576251",
@@ -4372,7 +4372,7 @@
   "gepubliceerd": "2026-12-01T05:58:54+00:00",
   "status": "open",
   "odd_laatst": 1.67,
-  "bijgewerkt": "2026-12-02T13:09:28+00:00"
+  "bijgewerkt": "2026-12-03T08:01:53+00:00"
  },
  "btts-real-sociedad-real-madrid-2026-12-02": {
   "fid": "1570561",
@@ -4410,7 +4410,7 @@
   "gepubliceerd": "2026-12-02T03:21:43+00:00",
   "status": "open",
   "odd_laatst": 1.66,
-  "bijgewerkt": "2026-12-02T13:09:28+00:00"
+  "bijgewerkt": "2026-12-03T08:01:53+00:00"
  },
  "1x2-fc-zurich-fc-lugano-2026-12-05": {
   "fid": "1555442",
@@ -4429,7 +4429,7 @@
   "gepubliceerd": "2026-12-02T03:21:44+00:00",
   "status": "open",
   "odd_laatst": 1.92,
-  "bijgewerkt": "2026-12-02T13:09:28+00:00"
+  "bijgewerkt": "2026-12-03T08:01:53+00:00"
  },
  "btts-zilina-spartak-trnava-2026-12-05": {
   "fid": "1551616",
@@ -4448,7 +4448,7 @@
   "gepubliceerd": "2026-12-02T03:21:45+00:00",
   "status": "open",
   "odd_laatst": 1.49,
-  "bijgewerkt": "2026-12-02T13:09:28+00:00"
+  "bijgewerkt": "2026-12-03T08:01:53+00:00"
  },
  "btts-basaksehir-fenerbahce-2026-12-05": {
   "fid": "1584485",
@@ -4466,8 +4466,8 @@
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-12-02T03:21:45+00:00",
   "status": "open",
-  "odd_laatst": 1.45,
-  "bijgewerkt": "2026-12-02T13:09:28+00:00"
+  "odd_laatst": 1.48,
+  "bijgewerkt": "2026-12-03T08:01:53+00:00"
  },
  "btts-new-england-revolution-philadelphia-union-2026-12-03": {
   "fid": "1653394",
@@ -4487,5 +4487,100 @@
   "status": "open",
   "odd_laatst": 1.62,
   "bijgewerkt": "2026-12-02T13:10:27+00:00"
+ },
+ "1x2-sc-freiburg-1899-hoffenheim-2026-12-05": {
+  "fid": "1575242",
+  "markt": "1X2",
+  "pick": "home",
+  "tip": "SC Freiburg wint",
+  "wedstrijd": "SC Freiburg - 1899 Hoffenheim",
+  "competitie": "Bundesliga",
+  "aftrap": "2026-12-05T14:30:00+00:00",
+  "odd_publicatie": 1.87,
+  "bookmaker": "711",
+  "kans": 0.5508,
+  "kans_markt": 0.5151,
+  "edge": 0.03,
+  "tip_van_de_dag": false,
+  "gepubliceerd": "2026-12-03T08:02:59+00:00",
+  "status": "open",
+  "odd_laatst": 1.87,
+  "bijgewerkt": "2026-12-03T08:02:59+00:00"
+ },
+ "under-2-5-rio-ave-casa-pia-2026-12-06": {
+  "fid": "1575560",
+  "markt": "Under 2.5",
+  "pick": "under25",
+  "tip": "Minder dan 2.5 doelpunten",
+  "wedstrijd": "Rio Ave - Casa Pia",
+  "competitie": "Primeira Liga",
+  "aftrap": "2026-12-06T15:30:00+00:00",
+  "odd_publicatie": 1.82,
+  "bookmaker": "Circus",
+  "kans": 0.5773,
+  "kans_markt": 0.5417,
+  "edge": 0.0507,
+  "tip_van_de_dag": true,
+  "gepubliceerd": "2026-12-03T08:03:04+00:00",
+  "status": "open",
+  "odd_laatst": 1.82,
+  "bijgewerkt": "2026-12-03T08:03:04+00:00"
+ },
+ "1x2-marseille-nice-2026-12-06": {
+  "fid": "1552839",
+  "markt": "1X2",
+  "pick": "home",
+  "tip": "Marseille wint",
+  "wedstrijd": "Marseille - Nice",
+  "competitie": "Ligue 1",
+  "aftrap": "2026-12-06T19:45:00+00:00",
+  "odd_publicatie": 1.96,
+  "bookmaker": "Tonybet",
+  "kans": 0.5357,
+  "kans_markt": 0.4931,
+  "edge": 0.05,
+  "tip_van_de_dag": false,
+  "gepubliceerd": "2026-12-03T08:03:06+00:00",
+  "status": "open",
+  "odd_laatst": 1.96,
+  "bijgewerkt": "2026-12-03T08:03:06+00:00"
+ },
+ "btts-radomiak-radom-rakow-czestochowa-2026-12-06": {
+  "fid": "1553250",
+  "markt": "BTTS",
+  "pick": "btts_yes",
+  "tip": "Beide teams scoren",
+  "wedstrijd": "Radomiak Radom - Raków Częstochowa",
+  "competitie": "Ekstraklasa",
+  "aftrap": "2026-12-06T11:15:00+00:00",
+  "odd_publicatie": 1.53,
+  "bookmaker": "Bet365",
+  "kans": 0.6536,
+  "kans_markt": 0.6214,
+  "edge": -0.0,
+  "tip_van_de_dag": false,
+  "gepubliceerd": "2026-12-03T08:03:07+00:00",
+  "status": "open",
+  "odd_laatst": 1.53,
+  "bijgewerkt": "2026-12-03T08:03:07+00:00"
+ },
+ "btts-vfl-wolfsburg-1-fc-magdeburg-2026-12-06": {
+  "fid": "1576259",
+  "markt": "BTTS",
+  "pick": "btts_yes",
+  "tip": "Beide teams scoren",
+  "wedstrijd": "VfL Wolfsburg - 1. FC Magdeburg",
+  "competitie": "2. Bundesliga",
+  "aftrap": "2026-12-06T12:30:00+00:00",
+  "odd_publicatie": 1.45,
+  "bookmaker": "StarCasino",
+  "kans": 0.679,
+  "kans_markt": 0.6577,
+  "edge": -0.0154,
+  "tip_van_de_dag": false,
+  "gepubliceerd": "2026-12-03T08:03:09+00:00",
+  "status": "open",
+  "odd_laatst": 1.45,
+  "bijgewerkt": "2026-12-03T08:03:09+00:00"
  }
 }
