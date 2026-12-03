@@ -4338,7 +4338,7 @@
   "gepubliceerd": "2026-12-01T05:58:53+00:00",
   "status": "open",
   "odd_laatst": 1.95,
-  "bijgewerkt": "2026-12-03T08:01:53+00:00"
+  "bijgewerkt": "2026-12-03T17:23:02+00:00"
  },
  "btts-telstar-groningen-2026-12-04": {
   "fid": "1552250",
@@ -4357,7 +4357,7 @@
   "gepubliceerd": "2026-12-01T05:58:53+00:00",
   "status": "open",
   "odd_laatst": 1.45,
-  "bijgewerkt": "2026-12-03T08:01:53+00:00"
+  "bijgewerkt": "2026-12-03T17:23:02+00:00"
  },
  "btts-arminia-bielefeld-dynamo-dresden-2026-12-04": {
   "fid": "1576251",
@@ -4376,7 +4376,7 @@
   "gepubliceerd": "2026-12-01T05:58:54+00:00",
   "status": "open",
   "odd_laatst": 1.67,
-  "bijgewerkt": "2026-12-03T08:01:53+00:00"
+  "bijgewerkt": "2026-12-03T17:23:02+00:00"
  },
  "btts-real-sociedad-real-madrid-2026-12-02": {
   "fid": "1570561",
@@ -4416,7 +4416,7 @@
   "gepubliceerd": "2026-12-02T03:21:43+00:00",
   "status": "open",
   "odd_laatst": 1.66,
-  "bijgewerkt": "2026-12-03T08:01:53+00:00"
+  "bijgewerkt": "2026-12-03T17:23:02+00:00"
  },
  "1x2-fc-zurich-fc-lugano-2026-12-05": {
   "fid": "1555442",
@@ -4435,7 +4435,7 @@
   "gepubliceerd": "2026-12-02T03:21:44+00:00",
   "status": "open",
   "odd_laatst": 1.92,
-  "bijgewerkt": "2026-12-03T08:01:53+00:00"
+  "bijgewerkt": "2026-12-03T17:23:02+00:00"
  },
  "btts-zilina-spartak-trnava-2026-12-05": {
   "fid": "1551616",
@@ -4454,7 +4454,7 @@
   "gepubliceerd": "2026-12-02T03:21:45+00:00",
   "status": "open",
   "odd_laatst": 1.49,
-  "bijgewerkt": "2026-12-03T08:01:53+00:00"
+  "bijgewerkt": "2026-12-03T17:23:02+00:00"
  },
  "btts-basaksehir-fenerbahce-2026-12-05": {
   "fid": "1584485",
@@ -4473,7 +4473,7 @@
   "gepubliceerd": "2026-12-02T03:21:45+00:00",
   "status": "open",
   "odd_laatst": 1.48,
-  "bijgewerkt": "2026-12-03T08:01:53+00:00"
+  "bijgewerkt": "2026-12-03T17:23:02+00:00"
  },
  "btts-new-england-revolution-philadelphia-union-2026-12-03": {
   "fid": "1653394",
@@ -4512,8 +4512,8 @@
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-12-03T08:02:59+00:00",
   "status": "open",
-  "odd_laatst": 1.87,
-  "bijgewerkt": "2026-12-03T08:02:59+00:00"
+  "odd_laatst": 1.88,
+  "bijgewerkt": "2026-12-03T17:23:02+00:00"
  },
  "under-2-5-rio-ave-casa-pia-2026-12-06": {
   "fid": "1575560",
@@ -4531,8 +4531,8 @@
   "tip_van_de_dag": true,
   "gepubliceerd": "2026-12-03T08:03:04+00:00",
   "status": "open",
-  "odd_laatst": 1.82,
-  "bijgewerkt": "2026-12-03T08:03:04+00:00"
+  "odd_laatst": 1.78,
+  "bijgewerkt": "2026-12-03T17:23:02+00:00"
  },
  "1x2-marseille-nice-2026-12-06": {
   "fid": "1552839",
@@ -4550,8 +4550,8 @@
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-12-03T08:03:06+00:00",
   "status": "open",
-  "odd_laatst": 1.96,
-  "bijgewerkt": "2026-12-03T08:03:06+00:00"
+  "odd_laatst": 1.98,
+  "bijgewerkt": "2026-12-03T17:23:02+00:00"
  },
  "btts-radomiak-radom-rakow-czestochowa-2026-12-06": {
   "fid": "1553250",
@@ -4570,7 +4570,7 @@
   "gepubliceerd": "2026-12-03T08:03:07+00:00",
   "status": "open",
   "odd_laatst": 1.53,
-  "bijgewerkt": "2026-12-03T08:03:07+00:00"
+  "bijgewerkt": "2026-12-03T17:23:02+00:00"
  },
  "btts-vfl-wolfsburg-1-fc-magdeburg-2026-12-06": {
   "fid": "1576259",
@@ -4589,6 +4589,44 @@
   "gepubliceerd": "2026-12-03T08:03:09+00:00",
   "status": "open",
   "odd_laatst": 1.45,
-  "bijgewerkt": "2026-12-03T08:03:09+00:00"
+  "bijgewerkt": "2026-12-03T17:23:02+00:00"
+ },
+ "1x2-rb-leipzig-fsv-mainz-05-2026-12-05": {
+  "fid": "1575240",
+  "markt": "1X2",
+  "pick": "home",
+  "tip": "RB Leipzig wint",
+  "wedstrijd": "RB Leipzig - FSV Mainz 05",
+  "competitie": "Bundesliga",
+  "aftrap": "2026-12-05T14:30:00+00:00",
+  "odd_publicatie": 1.56,
+  "bookmaker": "711",
+  "kans": 0.6747,
+  "kans_markt": 0.6232,
+  "edge": 0.0526,
+  "tip_van_de_dag": false,
+  "gepubliceerd": "2026-12-03T17:24:14+00:00",
+  "status": "open",
+  "odd_laatst": 1.56,
+  "bijgewerkt": "2026-12-03T17:24:14+00:00"
+ },
+ "over-2-5-rennes-stade-brestois-29-2026-12-06": {
+  "fid": "1552842",
+  "markt": "Over 2.5",
+  "pick": "over25",
+  "tip": "Meer dan 2.5 doelpunten",
+  "wedstrijd": "Rennes - Stade Brestois 29",
+  "competitie": "Ligue 1",
+  "aftrap": "2026-12-06T16:15:00+00:00",
+  "odd_publicatie": 1.7,
+  "bookmaker": "711",
+  "kans": 0.6077,
+  "kans_markt": 0.5657,
+  "edge": 0.033,
+  "tip_van_de_dag": false,
+  "gepubliceerd": "2026-12-03T17:24:15+00:00",
+  "status": "open",
+  "odd_laatst": 1.7,
+  "bijgewerkt": "2026-12-03T17:24:15+00:00"
  }
 }
