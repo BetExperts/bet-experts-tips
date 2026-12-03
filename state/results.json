@@ -4294,9 +4294,11 @@
   "edge": -0.0354,
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-11-29T15:46:52+00:00",
-  "status": "open",
+  "status": "gewonnen",
   "odd_laatst": 1.6,
-  "bijgewerkt": "2026-12-02T13:09:28+00:00"
+  "bijgewerkt": "2026-12-02T13:09:28+00:00",
+  "eindstand": "2-1",
+  "afgesloten": "2026-12-03T13:20:01+00:00"
  },
  "btts-barcelona-atletico-madrid-2026-12-02": {
   "fid": "1570555",
@@ -4313,9 +4315,11 @@
   "edge": -0.0387,
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-11-29T15:46:54+00:00",
-  "status": "open",
+  "status": "gewonnen",
   "odd_laatst": 1.58,
-  "bijgewerkt": "2026-12-02T13:09:28+00:00"
+  "bijgewerkt": "2026-12-02T13:09:28+00:00",
+  "eindstand": "2-1",
+  "afgesloten": "2026-12-03T13:20:01+00:00"
  },
  "over-2-5-sheffield-utd-west-ham-2026-12-04": {
   "fid": "1563307",
@@ -4389,9 +4393,11 @@
   "edge": 0.0942,
   "tip_van_de_dag": true,
   "gepubliceerd": "2026-12-02T03:21:41+00:00",
-  "status": "open",
+  "status": "verloren",
   "odd_laatst": 1.46,
-  "bijgewerkt": "2026-12-02T13:09:28+00:00"
+  "bijgewerkt": "2026-12-02T13:09:28+00:00",
+  "eindstand": "0-4",
+  "afgesloten": "2026-12-03T13:20:01+00:00"
  },
  "over-2-5-nyiregyhaza-mtk-budapest-2026-12-05": {
   "fid": "1560293",
@@ -4484,9 +4490,11 @@
   "edge": -0.0262,
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-12-02T13:10:27+00:00",
-  "status": "open",
+  "status": "gewonnen",
   "odd_laatst": 1.62,
-  "bijgewerkt": "2026-12-02T13:10:27+00:00"
+  "bijgewerkt": "2026-12-02T13:10:27+00:00",
+  "eindstand": "2-1",
+  "afgesloten": "2026-12-03T13:20:01+00:00"
  },
  "1x2-sc-freiburg-1899-hoffenheim-2026-12-05": {
   "fid": "1575242",

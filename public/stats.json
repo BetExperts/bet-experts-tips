@@ -1,42 +1,42 @@
 {
- "bijgewerkt": "2026-12-03T08:03:22+00:00",
+ "bijgewerkt": "2026-12-03T13:20:10+00:00",
  "sinds": "2026-10-15T08:51:56+00:00",
  "totaal": {
-  "tips": 202,
-  "gewonnen": 104,
-  "verloren": 98,
-  "raak": 51,
-  "winst_eenheden": -25.25,
-  "rendement": -12.5,
+  "tips": 206,
+  "gewonnen": 107,
+  "verloren": 99,
+  "raak": 52,
+  "winst_eenheden": -24.61,
+  "rendement": -11.9,
   "gem_odd": 1.74
  },
  "dertig_dagen": {
-  "tips": 102,
-  "gewonnen": 47,
-  "verloren": 55,
-  "raak": 46,
-  "winst_eenheden": -22.84,
-  "rendement": -22.4,
+  "tips": 106,
+  "gewonnen": 50,
+  "verloren": 56,
+  "raak": 47,
+  "winst_eenheden": -22.2,
+  "rendement": -20.9,
   "gem_odd": 1.72
  },
  "per_markt": {
   "BTTS": {
    "totaal": {
-    "tips": 77,
-    "gewonnen": 43,
-    "verloren": 34,
-    "raak": 56,
-    "winst_eenheden": -9.51,
-    "rendement": -12.4,
+    "tips": 81,
+    "gewonnen": 46,
+    "verloren": 35,
+    "raak": 57,
+    "winst_eenheden": -8.87,
+    "rendement": -11.0,
     "gem_odd": 1.59
    },
    "dertig_dagen": {
-    "tips": 39,
-    "gewonnen": 17,
-    "verloren": 22,
-    "raak": 44,
-    "winst_eenheden": -12.88,
-    "rendement": -33.0,
+    "tips": 43,
+    "gewonnen": 20,
+    "verloren": 23,
+    "raak": 47,
+    "winst_eenheden": -12.24,
+    "rendement": -28.5,
     "gem_odd": 1.56
    }
   },
@@ -102,16 +102,52 @@
   }
  },
  "tip_van_de_dag": {
-  "tips": 33,
+  "tips": 34,
   "gewonnen": 21,
-  "verloren": 12,
-  "raak": 64,
-  "winst_eenheden": 2.32,
-  "rendement": 7.0,
+  "verloren": 13,
+  "raak": 62,
+  "winst_eenheden": 1.32,
+  "rendement": 3.9,
   "gem_odd": 1.71
  },
- "open": 16,
+ "open": 12,
  "laatste": [
+  {
+   "datum": "2026-12-03",
+   "wedstrijd": "New England Revolution - Philadelphia Union",
+   "markt": "BTTS",
+   "tip": "Beide teams scoren",
+   "odd": 1.62,
+   "uitslag": "2-1",
+   "status": "gewonnen"
+  },
+  {
+   "datum": "2026-12-02",
+   "wedstrijd": "Barcelona - Atletico Madrid",
+   "markt": "BTTS",
+   "tip": "Beide teams scoren",
+   "odd": 1.45,
+   "uitslag": "2-1",
+   "status": "gewonnen"
+  },
+  {
+   "datum": "2026-12-02",
+   "wedstrijd": "Chelsea - Crystal Palace",
+   "markt": "BTTS",
+   "tip": "Beide teams scoren",
+   "odd": 1.57,
+   "uitslag": "2-1",
+   "status": "gewonnen"
+  },
+  {
+   "datum": "2026-12-02",
+   "wedstrijd": "Real Sociedad - Real Madrid",
+   "markt": "BTTS",
+   "tip": "Beide teams scoren",
+   "odd": 1.67,
+   "uitslag": "0-4",
+   "status": "verloren"
+  },
   {
    "datum": "2026-12-01",
    "wedstrijd": "Coventry - Ipswich",
@@ -253,42 +289,6 @@
    "markt": "BTTS",
    "tip": "Beide teams scoren",
    "odd": 1.5,
-   "uitslag": "0-0",
-   "status": "verloren"
-  },
-  {
-   "datum": "2026-11-29",
-   "wedstrijd": "ADO Den Haag - Utrecht",
-   "markt": "Over 2.5",
-   "tip": "Meer dan 2.5 doelpunten",
-   "odd": 1.62,
-   "uitslag": "3-4",
-   "status": "gewonnen"
-  },
-  {
-   "datum": "2026-11-28",
-   "wedstrijd": "FC Cincinnati - Nashville SC",
-   "markt": "1X2",
-   "tip": "Nashville SC wint",
-   "odd": 2.14,
-   "uitslag": "1-0",
-   "status": "verloren"
-  },
-  {
-   "datum": "2026-11-28",
-   "wedstrijd": "Inter - Genoa",
-   "markt": "Over 2.5",
-   "tip": "Meer dan 2.5 doelpunten",
-   "odd": 1.64,
-   "uitslag": "4-0",
-   "status": "gewonnen"
-  },
-  {
-   "datum": "2026-11-28",
-   "wedstrijd": "Charleroi - SK Beveren",
-   "markt": "1X2",
-   "tip": "Charleroi wint",
-   "odd": 1.69,
    "uitslag": "0-0",
    "status": "verloren"
   }
