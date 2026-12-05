@@ -4420,9 +4420,11 @@
   "edge": 0.0359,
   "tip_van_de_dag": true,
   "gepubliceerd": "2026-12-02T03:21:43+00:00",
-  "status": "open",
+  "status": "gewonnen",
   "odd_laatst": 1.67,
-  "bijgewerkt": "2026-12-05T15:51:44+00:00"
+  "bijgewerkt": "2026-12-05T15:51:44+00:00",
+  "eindstand": "4-0",
+  "afgesloten": "2026-12-05T23:59:43+00:00"
  },
  "1x2-fc-zurich-fc-lugano-2026-12-05": {
   "fid": "1555442",
@@ -4439,9 +4441,11 @@
   "edge": 0.04,
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-12-02T03:21:44+00:00",
-  "status": "open",
+  "status": "verloren",
   "odd_laatst": 2.05,
-  "bijgewerkt": "2026-12-05T15:51:44+00:00"
+  "bijgewerkt": "2026-12-05T15:51:44+00:00",
+  "eindstand": "1-1",
+  "afgesloten": "2026-12-05T23:59:43+00:00"
  },
  "btts-zilina-spartak-trnava-2026-12-05": {
   "fid": "1551616",
@@ -4458,9 +4462,11 @@
   "edge": -0.0208,
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-12-02T03:21:45+00:00",
-  "status": "open",
+  "status": "gewonnen",
   "odd_laatst": 1.51,
-  "bijgewerkt": "2026-12-05T15:51:44+00:00"
+  "bijgewerkt": "2026-12-05T15:51:44+00:00",
+  "eindstand": "1-1",
+  "afgesloten": "2026-12-05T23:59:43+00:00"
  },
  "btts-basaksehir-fenerbahce-2026-12-05": {
   "fid": "1584485",
@@ -4477,9 +4483,11 @@
   "edge": -0.0362,
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-12-02T03:21:45+00:00",
-  "status": "open",
+  "status": "gewonnen",
   "odd_laatst": 1.53,
-  "bijgewerkt": "2026-12-05T15:51:44+00:00"
+  "bijgewerkt": "2026-12-05T15:51:44+00:00",
+  "eindstand": "2-2",
+  "afgesloten": "2026-12-05T23:59:43+00:00"
  },
  "btts-new-england-revolution-philadelphia-union-2026-12-03": {
   "fid": "1653394",
@@ -4734,9 +4742,11 @@
   "edge": 0.0352,
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-12-05T15:53:06+00:00",
-  "status": "open",
+  "status": "verloren",
   "odd_laatst": 1.85,
-  "bijgewerkt": "2026-12-05T15:53:06+00:00"
+  "bijgewerkt": "2026-12-05T15:53:06+00:00",
+  "eindstand": "1-0",
+  "afgesloten": "2026-12-05T23:59:43+00:00"
  },
  "btts-swansea-bolton-2026-12-08": {
   "fid": "1563315",
