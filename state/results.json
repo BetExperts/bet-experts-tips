@@ -4422,7 +4422,7 @@
   "gepubliceerd": "2026-12-02T03:21:43+00:00",
   "status": "open",
   "odd_laatst": 1.67,
-  "bijgewerkt": "2026-12-04T22:39:12+00:00"
+  "bijgewerkt": "2026-12-05T15:51:44+00:00"
  },
  "1x2-fc-zurich-fc-lugano-2026-12-05": {
   "fid": "1555442",
@@ -4440,8 +4440,8 @@
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-12-02T03:21:44+00:00",
   "status": "open",
-  "odd_laatst": 2.02,
-  "bijgewerkt": "2026-12-04T22:39:12+00:00"
+  "odd_laatst": 2.05,
+  "bijgewerkt": "2026-12-05T15:51:44+00:00"
  },
  "btts-zilina-spartak-trnava-2026-12-05": {
   "fid": "1551616",
@@ -4459,8 +4459,8 @@
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-12-02T03:21:45+00:00",
   "status": "open",
-  "odd_laatst": 1.5,
-  "bijgewerkt": "2026-12-04T22:39:12+00:00"
+  "odd_laatst": 1.51,
+  "bijgewerkt": "2026-12-05T15:51:44+00:00"
  },
  "btts-basaksehir-fenerbahce-2026-12-05": {
   "fid": "1584485",
@@ -4478,8 +4478,8 @@
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-12-02T03:21:45+00:00",
   "status": "open",
-  "odd_laatst": 1.48,
-  "bijgewerkt": "2026-12-04T22:39:12+00:00"
+  "odd_laatst": 1.53,
+  "bijgewerkt": "2026-12-05T15:51:44+00:00"
  },
  "btts-new-england-revolution-philadelphia-union-2026-12-03": {
   "fid": "1653394",
@@ -4538,7 +4538,7 @@
   "gepubliceerd": "2026-12-03T08:03:04+00:00",
   "status": "open",
   "odd_laatst": 1.82,
-  "bijgewerkt": "2026-12-04T22:39:12+00:00"
+  "bijgewerkt": "2026-12-05T15:51:44+00:00"
  },
  "1x2-marseille-nice-2026-12-06": {
   "fid": "1552839",
@@ -4557,7 +4557,7 @@
   "gepubliceerd": "2026-12-03T08:03:06+00:00",
   "status": "open",
   "odd_laatst": 2.0,
-  "bijgewerkt": "2026-12-04T22:39:12+00:00"
+  "bijgewerkt": "2026-12-05T15:51:44+00:00"
  },
  "btts-radomiak-radom-rakow-czestochowa-2026-12-06": {
   "fid": "1553250",
@@ -4576,7 +4576,7 @@
   "gepubliceerd": "2026-12-03T08:03:07+00:00",
   "status": "open",
   "odd_laatst": 1.5,
-  "bijgewerkt": "2026-12-04T22:39:12+00:00"
+  "bijgewerkt": "2026-12-05T15:51:44+00:00"
  },
  "btts-vfl-wolfsburg-1-fc-magdeburg-2026-12-06": {
   "fid": "1576259",
@@ -4594,8 +4594,8 @@
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-12-03T08:03:09+00:00",
   "status": "open",
-  "odd_laatst": 1.46,
-  "bijgewerkt": "2026-12-04T22:39:12+00:00"
+  "odd_laatst": 1.47,
+  "bijgewerkt": "2026-12-05T15:51:44+00:00"
  },
  "1x2-rb-leipzig-fsv-mainz-05-2026-12-05": {
   "fid": "1575240",
@@ -4633,7 +4633,7 @@
   "gepubliceerd": "2026-12-03T17:24:15+00:00",
   "status": "open",
   "odd_laatst": 1.64,
-  "bijgewerkt": "2026-12-04T22:39:12+00:00"
+  "bijgewerkt": "2026-12-05T15:51:44+00:00"
  },
  "under-2-5-everton-fulham-2026-12-06": {
   "fid": "1557501",
@@ -4652,7 +4652,7 @@
   "gepubliceerd": "2026-12-04T15:18:20+00:00",
   "status": "open",
   "odd_laatst": 1.91,
-  "bijgewerkt": "2026-12-04T22:39:12+00:00"
+  "bijgewerkt": "2026-12-05T15:51:44+00:00"
  },
  "btts-cordoba-las-palmas-2026-12-07": {
   "fid": "1570052",
@@ -4671,7 +4671,7 @@
   "gepubliceerd": "2026-12-04T15:18:22+00:00",
   "status": "open",
   "odd_laatst": 1.51,
-  "bijgewerkt": "2026-12-04T22:39:12+00:00"
+  "bijgewerkt": "2026-12-05T15:51:44+00:00"
  },
  "btts-willem-ii-feyenoord-2026-12-05": {
   "fid": "1552251",
@@ -4710,5 +4710,62 @@
   "status": "open",
   "odd_laatst": 1.66,
   "bijgewerkt": "2026-12-04T22:40:15+00:00"
+ },
+ "over-2-5-fc-andorra-oviedo-2026-12-05": {
+  "fid": "1570047",
+  "markt": "Over 2.5",
+  "pick": "over25",
+  "tip": "Meer dan 2.5 doelpunten",
+  "wedstrijd": "FC Andorra - Oviedo",
+  "competitie": "La Liga 2",
+  "aftrap": "2026-12-05T17:30:00+00:00",
+  "odd_publicatie": 1.85,
+  "bookmaker": "OneCasino",
+  "kans": 0.5596,
+  "kans_markt": 0.5214,
+  "edge": 0.0352,
+  "tip_van_de_dag": false,
+  "gepubliceerd": "2026-12-05T15:53:06+00:00",
+  "status": "open",
+  "odd_laatst": 1.85,
+  "bijgewerkt": "2026-12-05T15:53:06+00:00"
+ },
+ "btts-swansea-bolton-2026-12-08": {
+  "fid": "1563315",
+  "markt": "BTTS",
+  "pick": "btts_yes",
+  "tip": "Beide teams scoren",
+  "wedstrijd": "Swansea - Bolton",
+  "competitie": "Championship",
+  "aftrap": "2026-12-08T19:45:00+00:00",
+  "odd_publicatie": 1.65,
+  "bookmaker": "Circus",
+  "kans": 0.5955,
+  "kans_markt": 0.5727,
+  "edge": -0.0175,
+  "tip_van_de_dag": false,
+  "gepubliceerd": "2026-12-05T15:53:07+00:00",
+  "status": "open",
+  "odd_laatst": 1.65,
+  "bijgewerkt": "2026-12-05T15:53:07+00:00"
+ },
+ "btts-blackburn-norwich-2026-12-08": {
+  "fid": "1563312",
+  "markt": "BTTS",
+  "pick": "btts_yes",
+  "tip": "Beide teams scoren",
+  "wedstrijd": "Blackburn - Norwich",
+  "competitie": "Championship",
+  "aftrap": "2026-12-08T19:45:00+00:00",
+  "odd_publicatie": 1.62,
+  "bookmaker": "Circus",
+  "kans": 0.5995,
+  "kans_markt": 0.5782,
+  "edge": -0.0288,
+  "tip_van_de_dag": false,
+  "gepubliceerd": "2026-12-05T15:53:08+00:00",
+  "status": "open",
+  "odd_laatst": 1.62,
+  "bijgewerkt": "2026-12-05T15:53:08+00:00"
  }
 }
