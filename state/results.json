@@ -4517,9 +4517,11 @@
   "edge": 0.03,
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-12-03T08:02:59+00:00",
-  "status": "open",
+  "status": "verloren",
   "odd_laatst": 1.88,
-  "bijgewerkt": "2026-12-04T22:39:12+00:00"
+  "bijgewerkt": "2026-12-04T22:39:12+00:00",
+  "eindstand": "1-1",
+  "afgesloten": "2026-12-05T17:56:27+00:00"
  },
  "under-2-5-rio-ave-casa-pia-2026-12-06": {
   "fid": "1575560",
@@ -4612,9 +4614,11 @@
   "edge": 0.0526,
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-12-03T17:24:14+00:00",
-  "status": "open",
+  "status": "verloren",
   "odd_laatst": 1.57,
-  "bijgewerkt": "2026-12-04T22:39:12+00:00"
+  "bijgewerkt": "2026-12-04T22:39:12+00:00",
+  "eindstand": "1-3",
+  "afgesloten": "2026-12-05T17:56:27+00:00"
  },
  "over-2-5-rennes-stade-brestois-29-2026-12-06": {
   "fid": "1552842",
@@ -4688,9 +4692,11 @@
   "edge": 0.0419,
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-12-04T22:40:14+00:00",
-  "status": "open",
+  "status": "verloren",
   "odd_laatst": 1.86,
-  "bijgewerkt": "2026-12-04T22:40:14+00:00"
+  "bijgewerkt": "2026-12-04T22:40:14+00:00",
+  "eindstand": "1-0",
+  "afgesloten": "2026-12-05T17:56:27+00:00"
  },
  "under-2-5-sabadell-eibar-2026-12-05": {
   "fid": "1570056",
@@ -4707,9 +4713,11 @@
   "edge": 0.0325,
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-12-04T22:40:15+00:00",
-  "status": "open",
+  "status": "gewonnen",
   "odd_laatst": 1.66,
-  "bijgewerkt": "2026-12-04T22:40:15+00:00"
+  "bijgewerkt": "2026-12-04T22:40:15+00:00",
+  "eindstand": "0-0",
+  "afgesloten": "2026-12-05T17:56:27+00:00"
  },
  "over-2-5-fc-andorra-oviedo-2026-12-05": {
   "fid": "1570047",
