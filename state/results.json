@@ -4336,9 +4336,11 @@
   "edge": 0.0363,
   "tip_van_de_dag": true,
   "gepubliceerd": "2026-12-01T05:58:53+00:00",
-  "status": "open",
+  "status": "verloren",
   "odd_laatst": 1.92,
-  "bijgewerkt": "2026-12-04T15:13:07+00:00"
+  "bijgewerkt": "2026-12-04T15:13:07+00:00",
+  "eindstand": "1-1",
+  "afgesloten": "2026-12-05T00:55:04+00:00"
  },
  "btts-telstar-groningen-2026-12-04": {
   "fid": "1552250",
@@ -4355,9 +4357,11 @@
   "edge": -0.0143,
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-12-01T05:58:53+00:00",
-  "status": "open",
+  "status": "gewonnen",
   "odd_laatst": 1.5,
-  "bijgewerkt": "2026-12-04T15:13:07+00:00"
+  "bijgewerkt": "2026-12-04T15:13:07+00:00",
+  "eindstand": "1-1",
+  "afgesloten": "2026-12-05T00:55:04+00:00"
  },
  "btts-arminia-bielefeld-dynamo-dresden-2026-12-04": {
   "fid": "1576251",
@@ -4374,9 +4378,11 @@
   "edge": -0.0229,
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-12-01T05:58:54+00:00",
-  "status": "open",
+  "status": "verloren",
   "odd_laatst": 1.67,
-  "bijgewerkt": "2026-12-04T15:13:07+00:00"
+  "bijgewerkt": "2026-12-04T15:13:07+00:00",
+  "eindstand": "0-0",
+  "afgesloten": "2026-12-05T00:55:04+00:00"
  },
  "btts-real-sociedad-real-madrid-2026-12-02": {
   "fid": "1570561",
