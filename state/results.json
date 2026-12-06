@@ -4566,8 +4566,8 @@
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-12-03T08:03:06+00:00",
   "status": "open",
-  "odd_laatst": 2.02,
-  "bijgewerkt": "2026-12-05T22:24:37+00:00"
+  "odd_laatst": 2.07,
+  "bijgewerkt": "2026-12-06T15:52:44+00:00"
  },
  "btts-radomiak-radom-rakow-czestochowa-2026-12-06": {
   "fid": "1553250",
@@ -4644,8 +4644,8 @@
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-12-03T17:24:15+00:00",
   "status": "open",
-  "odd_laatst": 1.7,
-  "bijgewerkt": "2026-12-05T22:24:37+00:00"
+  "odd_laatst": 1.6,
+  "bijgewerkt": "2026-12-06T15:52:44+00:00"
  },
  "under-2-5-everton-fulham-2026-12-06": {
   "fid": "1557501",
@@ -4682,8 +4682,8 @@
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-12-04T15:18:22+00:00",
   "status": "open",
-  "odd_laatst": 1.51,
-  "bijgewerkt": "2026-12-05T22:24:37+00:00"
+  "odd_laatst": 1.45,
+  "bijgewerkt": "2026-12-06T15:52:44+00:00"
  },
  "btts-willem-ii-feyenoord-2026-12-05": {
   "fid": "1552251",
@@ -4764,8 +4764,8 @@
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-12-05T15:53:07+00:00",
   "status": "open",
-  "odd_laatst": 1.64,
-  "bijgewerkt": "2026-12-05T22:24:37+00:00"
+  "odd_laatst": 1.63,
+  "bijgewerkt": "2026-12-06T15:52:44+00:00"
  },
  "btts-blackburn-norwich-2026-12-08": {
   "fid": "1563312",
@@ -4783,8 +4783,8 @@
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-12-05T15:53:08+00:00",
   "status": "open",
-  "odd_laatst": 1.64,
-  "bijgewerkt": "2026-12-05T22:24:37+00:00"
+  "odd_laatst": 1.62,
+  "bijgewerkt": "2026-12-06T15:52:44+00:00"
  },
  "under-2-5-getafe-valencia-2026-12-06": {
   "fid": "1570477",
@@ -4803,6 +4803,82 @@
   "gepubliceerd": "2026-12-05T22:25:35+00:00",
   "status": "open",
   "odd_laatst": 1.47,
-  "bijgewerkt": "2026-12-05T22:25:35+00:00"
+  "bijgewerkt": "2026-12-06T15:52:44+00:00"
+ },
+ "over-2-5-hellas-verona-palermo-2026-12-06": {
+  "fid": "1601642",
+  "markt": "Over 2.5",
+  "pick": "over25",
+  "tip": "Meer dan 2.5 doelpunten",
+  "wedstrijd": "Hellas Verona - Palermo",
+  "competitie": "Serie B",
+  "aftrap": "2026-12-06T16:15:00+00:00",
+  "odd_publicatie": 1.85,
+  "bookmaker": "Bet365",
+  "kans": 0.5626,
+  "kans_markt": 0.5227,
+  "edge": 0.0408,
+  "tip_van_de_dag": false,
+  "gepubliceerd": "2026-12-06T15:53:04+00:00",
+  "status": "open",
+  "odd_laatst": 1.85,
+  "bijgewerkt": "2026-12-06T15:53:04+00:00"
+ },
+ "over-2-5-fc-dallas-st-louis-city-2026-12-06": {
+  "fid": "1653975",
+  "markt": "Over 2.5",
+  "pick": "over25",
+  "tip": "Meer dan 2.5 doelpunten",
+  "wedstrijd": "FC Dallas - St. Louis City",
+  "competitie": "MLS",
+  "aftrap": "2026-12-06T20:45:00+00:00",
+  "odd_publicatie": 1.8,
+  "bookmaker": "Bet365",
+  "kans": 0.5755,
+  "kans_markt": 0.5431,
+  "edge": 0.0359,
+  "tip_van_de_dag": true,
+  "gepubliceerd": "2026-12-06T15:53:05+00:00",
+  "status": "open",
+  "odd_laatst": 1.8,
+  "bijgewerkt": "2026-12-06T15:53:05+00:00"
+ },
+ "btts-charlotte-fc-cincinnati-2026-12-06": {
+  "fid": "1653397",
+  "markt": "BTTS",
+  "pick": "btts_yes",
+  "tip": "Beide teams scoren",
+  "wedstrijd": "Charlotte - FC Cincinnati",
+  "competitie": "MLS",
+  "aftrap": "2026-12-06T17:00:00+00:00",
+  "odd_publicatie": 1.47,
+  "bookmaker": "888Sports",
+  "kans": 0.6827,
+  "kans_markt": 0.6498,
+  "edge": 0.0036,
+  "tip_van_de_dag": false,
+  "gepubliceerd": "2026-12-06T15:53:05+00:00",
+  "status": "open",
+  "odd_laatst": 1.47,
+  "bijgewerkt": "2026-12-06T15:53:05+00:00"
+ },
+ "btts-sturm-graz-austria-vienna-2026-12-06": {
+  "fid": "1561982",
+  "markt": "BTTS",
+  "pick": "btts_yes",
+  "tip": "Beide teams scoren",
+  "wedstrijd": "Sturm Graz - Austria Vienna",
+  "competitie": "Austrian Bundesliga",
+  "aftrap": "2026-12-06T16:00:00+00:00",
+  "odd_publicatie": 1.7,
+  "bookmaker": "Bet365",
+  "kans": 0.5819,
+  "kans_markt": 0.5879,
+  "edge": -0.0108,
+  "tip_van_de_dag": false,
+  "gepubliceerd": "2026-12-06T15:53:07+00:00",
+  "status": "open",
+  "odd_laatst": 1.7,
+  "bijgewerkt": "2026-12-06T15:53:07+00:00"
  }
 }
