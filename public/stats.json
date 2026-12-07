@@ -1,33 +1,33 @@
 {
- "bijgewerkt": "2026-12-07T20:03:39+00:00",
+ "bijgewerkt": "2026-12-07T21:50:28+00:00",
  "sinds": "2026-10-15T08:51:56+00:00",
  "totaal": {
-  "tips": 229,
-  "gewonnen": 116,
+  "tips": 230,
+  "gewonnen": 117,
   "verloren": 113,
   "raak": 51,
-  "winst_eenheden": -32.93,
-  "rendement": -14.4,
+  "winst_eenheden": -32.42,
+  "rendement": -14.1,
   "gem_odd": 1.73
  },
  "dertig_dagen": {
-  "tips": 112,
-  "gewonnen": 52,
+  "tips": 111,
+  "gewonnen": 51,
   "verloren": 60,
   "raak": 46,
-  "winst_eenheden": -25.95,
-  "rendement": -23.2,
+  "winst_eenheden": -26.75,
+  "rendement": -24.1,
   "gem_odd": 1.7
  },
  "per_markt": {
   "BTTS": {
    "totaal": {
-    "tips": 90,
-    "gewonnen": 50,
+    "tips": 91,
+    "gewonnen": 51,
     "verloren": 40,
     "raak": 56,
-    "winst_eenheden": -12.01,
-    "rendement": -13.3,
+    "winst_eenheden": -11.5,
+    "rendement": -12.6,
     "gem_odd": 1.58
    },
    "dertig_dagen": {
@@ -35,9 +35,9 @@
     "gewonnen": 21,
     "verloren": 24,
     "raak": 47,
-    "winst_eenheden": -12.88,
-    "rendement": -28.6,
-    "gem_odd": 1.56
+    "winst_eenheden": -12.99,
+    "rendement": -28.9,
+    "gem_odd": 1.55
    }
   },
   "Over 2.5": {
@@ -91,13 +91,13 @@
     "gem_odd": 1.88
    },
    "dertig_dagen": {
-    "tips": 29,
-    "gewonnen": 11,
+    "tips": 28,
+    "gewonnen": 10,
     "verloren": 18,
-    "raak": 38,
-    "winst_eenheden": -9.41,
-    "rendement": -32.4,
-    "gem_odd": 1.85
+    "raak": 36,
+    "winst_eenheden": -10.1,
+    "rendement": -36.1,
+    "gem_odd": 1.86
    }
   }
  },
@@ -110,8 +110,17 @@
   "rendement": -2.7,
   "gem_odd": 1.71
  },
- "open": 3,
+ "open": 2,
  "laatste": [
+  {
+   "datum": "2026-12-07",
+   "wedstrijd": "Cordoba - Las Palmas",
+   "markt": "BTTS",
+   "tip": "Beide teams scoren",
+   "odd": 1.51,
+   "uitslag": "4-1",
+   "status": "gewonnen"
+  },
   {
    "datum": "2026-12-06",
    "wedstrijd": "FC Dallas - St. Louis City",
@@ -281,15 +290,6 @@
    "tip": "SC Freiburg wint",
    "odd": 1.87,
    "uitslag": "1-1",
-   "status": "verloren"
-  },
-  {
-   "datum": "2026-12-05",
-   "wedstrijd": "RB Leipzig - FSV Mainz 05",
-   "markt": "1X2",
-   "tip": "RB Leipzig wint",
-   "odd": 1.56,
-   "uitslag": "1-3",
    "status": "verloren"
   }
  ]
