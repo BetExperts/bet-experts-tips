@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-08T07:39:58+00:00",
+ "bijgewerkt": "2026-12-08T18:56:28+00:00",
  "sinds": "2026-10-15T08:51:56+00:00",
  "totaal": {
   "tips": 230,
@@ -11,12 +11,12 @@
   "gem_odd": 1.73
  },
  "dertig_dagen": {
-  "tips": 111,
-  "gewonnen": 51,
-  "verloren": 60,
+  "tips": 103,
+  "gewonnen": 47,
+  "verloren": 56,
   "raak": 46,
-  "winst_eenheden": -26.75,
-  "rendement": -24.1,
+  "winst_eenheden": -25.2,
+  "rendement": -24.5,
   "gem_odd": 1.7
  },
  "per_markt": {
@@ -31,13 +31,13 @@
     "gem_odd": 1.58
    },
    "dertig_dagen": {
-    "tips": 45,
-    "gewonnen": 21,
-    "verloren": 24,
+    "tips": 43,
+    "gewonnen": 20,
+    "verloren": 23,
     "raak": 47,
-    "winst_eenheden": -12.99,
+    "winst_eenheden": -12.44,
     "rendement": -28.9,
-    "gem_odd": 1.55
+    "gem_odd": 1.56
    }
   },
   "Over 2.5": {
@@ -51,13 +51,13 @@
     "gem_odd": 1.72
    },
    "dertig_dagen": {
-    "tips": 21,
-    "gewonnen": 13,
-    "verloren": 8,
-    "raak": 62,
-    "winst_eenheden": 0.86,
-    "rendement": 4.1,
-    "gem_odd": 1.71
+    "tips": 18,
+    "gewonnen": 12,
+    "verloren": 6,
+    "raak": 67,
+    "winst_eenheden": 2.26,
+    "rendement": 12.6,
+    "gem_odd": 1.72
    }
   },
   "Under 2.5": {
@@ -71,13 +71,13 @@
     "gem_odd": 1.83
    },
    "dertig_dagen": {
-    "tips": 17,
-    "gewonnen": 7,
-    "verloren": 10,
-    "raak": 41,
-    "winst_eenheden": -4.52,
-    "rendement": -26.6,
-    "gem_odd": 1.81
+    "tips": 15,
+    "gewonnen": 6,
+    "verloren": 9,
+    "raak": 40,
+    "winst_eenheden": -4.37,
+    "rendement": -29.1,
+    "gem_odd": 1.8
    }
   },
   "1X2": {
@@ -91,13 +91,13 @@
     "gem_odd": 1.88
    },
    "dertig_dagen": {
-    "tips": 28,
-    "gewonnen": 10,
+    "tips": 27,
+    "gewonnen": 9,
     "verloren": 18,
-    "raak": 36,
-    "winst_eenheden": -10.1,
-    "rendement": -36.1,
-    "gem_odd": 1.86
+    "raak": 33,
+    "winst_eenheden": -10.65,
+    "rendement": -39.4,
+    "gem_odd": 1.87
    }
   }
  },
@@ -110,7 +110,7 @@
   "rendement": -2.7,
   "gem_odd": 1.71
  },
- "open": 4,
+ "open": 6,
  "laatste": [
   {
    "datum": "2026-12-07",
