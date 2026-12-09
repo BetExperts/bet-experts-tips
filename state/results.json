@@ -4926,7 +4926,7 @@
   "gepubliceerd": "2026-12-08T04:31:31+00:00",
   "status": "open",
   "odd_laatst": 1.74,
-  "bijgewerkt": "2026-12-09T01:21:12+00:00"
+  "bijgewerkt": "2026-12-09T21:31:20+00:00"
  },
  "btts-udinese-frosinone-2026-12-11": {
   "fid": "1550236",
@@ -4945,7 +4945,7 @@
   "gepubliceerd": "2026-12-08T04:31:32+00:00",
   "status": "open",
   "odd_laatst": 1.45,
-  "bijgewerkt": "2026-12-09T01:21:12+00:00"
+  "bijgewerkt": "2026-12-09T21:31:20+00:00"
  },
  "over-2-5-west-ham-middlesbrough-2026-12-08": {
   "fid": "1563317",
@@ -4985,7 +4985,7 @@
   "gepubliceerd": "2026-12-08T18:56:26+00:00",
   "status": "open",
   "odd_laatst": 1.6,
-  "bijgewerkt": "2026-12-09T01:21:12+00:00"
+  "bijgewerkt": "2026-12-09T21:31:20+00:00"
  },
  "1x2-southampton-burnley-2026-12-09": {
   "fid": "1563322",
@@ -5042,7 +5042,7 @@
   "gepubliceerd": "2026-12-09T01:21:53+00:00",
   "status": "open",
   "odd_laatst": 1.82,
-  "bijgewerkt": "2026-12-09T01:21:53+00:00"
+  "bijgewerkt": "2026-12-09T21:31:20+00:00"
  },
  "under-2-5-cagliari-venezia-2026-12-12": {
   "fid": "1550228",
@@ -5061,7 +5061,7 @@
   "gepubliceerd": "2026-12-09T01:21:53+00:00",
   "status": "open",
   "odd_laatst": 1.86,
-  "bijgewerkt": "2026-12-09T01:21:53+00:00"
+  "bijgewerkt": "2026-12-09T21:31:20+00:00"
  },
  "1x2-sheffield-utd-burnley-2026-12-12": {
   "fid": "1563331",
@@ -5079,8 +5079,8 @@
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-12-09T01:21:54+00:00",
   "status": "open",
-  "odd_laatst": 1.93,
-  "bijgewerkt": "2026-12-09T01:21:54+00:00"
+  "odd_laatst": 1.9,
+  "bijgewerkt": "2026-12-09T21:31:20+00:00"
  },
  "btts-utrecht-fortuna-sittard-2026-12-12": {
   "fid": "1552258",
@@ -5099,7 +5099,7 @@
   "gepubliceerd": "2026-12-09T01:21:55+00:00",
   "status": "open",
   "odd_laatst": 1.57,
-  "bijgewerkt": "2026-12-09T01:21:55+00:00"
+  "bijgewerkt": "2026-12-09T21:31:20+00:00"
  },
  "btts-manchester-city-chelsea-2026-12-12": {
   "fid": "1557515",
@@ -5118,6 +5118,44 @@
   "gepubliceerd": "2026-12-09T01:21:56+00:00",
   "status": "open",
   "odd_laatst": 1.52,
-  "bijgewerkt": "2026-12-09T01:21:56+00:00"
+  "bijgewerkt": "2026-12-09T21:31:20+00:00"
+ },
+ "1x2-cardiff-southampton-2026-12-12": {
+  "fid": "1563325",
+  "markt": "1X2",
+  "pick": "away",
+  "tip": "Southampton wint",
+  "wedstrijd": "Cardiff - Southampton",
+  "competitie": "Championship",
+  "aftrap": "2026-12-12T15:00:00+00:00",
+  "odd_publicatie": 2.14,
+  "bookmaker": "StarCasino",
+  "kans": 0.5024,
+  "kans_markt": 0.459,
+  "edge": 0.0752,
+  "tip_van_de_dag": false,
+  "gepubliceerd": "2026-12-09T21:32:03+00:00",
+  "status": "open",
+  "odd_laatst": 2.14,
+  "bijgewerkt": "2026-12-09T21:32:03+00:00"
+ },
+ "under-2-5-lnz-cherkasy-bukovyna-2026-12-12": {
+  "fid": "1565556",
+  "markt": "Under 2.5",
+  "pick": "under25",
+  "tip": "Minder dan 2.5 doelpunten",
+  "wedstrijd": "LNZ Cherkasy - Bukovyna",
+  "competitie": "Ukrainian Premier League",
+  "aftrap": "2026-12-12T11:00:00+00:00",
+  "odd_publicatie": 1.67,
+  "bookmaker": "OneCasino",
+  "kans": 0.6194,
+  "kans_markt": 0.5685,
+  "edge": 0.0344,
+  "tip_van_de_dag": false,
+  "gepubliceerd": "2026-12-09T21:32:04+00:00",
+  "status": "open",
+  "odd_laatst": 1.67,
+  "bijgewerkt": "2026-12-09T21:32:04+00:00"
  }
 }
