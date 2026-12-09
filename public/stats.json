@@ -1,62 +1,62 @@
 {
- "bijgewerkt": "2026-12-09T01:21:57+00:00",
+ "bijgewerkt": "2026-12-09T05:40:25+00:00",
  "sinds": "2026-10-15T08:51:56+00:00",
  "totaal": {
-  "tips": 230,
-  "gewonnen": 117,
-  "verloren": 113,
+  "tips": 233,
+  "gewonnen": 119,
+  "verloren": 114,
   "raak": 51,
-  "winst_eenheden": -32.42,
-  "rendement": -14.1,
+  "winst_eenheden": -32.15,
+  "rendement": -13.8,
   "gem_odd": 1.73
  },
  "dertig_dagen": {
-  "tips": 102,
-  "gewonnen": 47,
-  "verloren": 55,
-  "raak": 46,
-  "winst_eenheden": -24.2,
-  "rendement": -23.7,
+  "tips": 105,
+  "gewonnen": 49,
+  "verloren": 56,
+  "raak": 47,
+  "winst_eenheden": -23.93,
+  "rendement": -22.8,
   "gem_odd": 1.7
  },
  "per_markt": {
   "BTTS": {
    "totaal": {
-    "tips": 91,
-    "gewonnen": 51,
+    "tips": 93,
+    "gewonnen": 53,
     "verloren": 40,
-    "raak": 56,
-    "winst_eenheden": -11.5,
-    "rendement": -12.6,
-    "gem_odd": 1.58
+    "raak": 57,
+    "winst_eenheden": -10.23,
+    "rendement": -11.0,
+    "gem_odd": 1.59
    },
    "dertig_dagen": {
-    "tips": 43,
-    "gewonnen": 20,
+    "tips": 45,
+    "gewonnen": 22,
     "verloren": 23,
-    "raak": 47,
-    "winst_eenheden": -12.44,
-    "rendement": -28.9,
+    "raak": 49,
+    "winst_eenheden": -11.17,
+    "rendement": -24.8,
     "gem_odd": 1.56
    }
   },
   "Over 2.5": {
    "totaal": {
-    "tips": 37,
+    "tips": 38,
     "gewonnen": 21,
-    "verloren": 16,
-    "raak": 57,
-    "winst_eenheden": -1.14,
-    "rendement": -3.1,
+    "verloren": 17,
+    "raak": 55,
+    "winst_eenheden": -2.14,
+    "rendement": -5.6,
     "gem_odd": 1.72
    },
    "dertig_dagen": {
-    "tips": 18,
+    "tips": 19,
     "gewonnen": 12,
-    "verloren": 6,
-    "raak": 67,
-    "winst_eenheden": 2.26,
-    "rendement": 12.6,
+    "verloren": 7,
+    "raak": 63,
+    "winst_eenheden": 1.26,
+    "rendement": 6.6,
     "gem_odd": 1.72
    }
   },
@@ -102,16 +102,43 @@
   }
  },
  "tip_van_de_dag": {
-  "tips": 38,
+  "tips": 39,
   "gewonnen": 22,
-  "verloren": 16,
-  "raak": 58,
-  "winst_eenheden": -1.03,
-  "rendement": -2.7,
-  "gem_odd": 1.71
+  "verloren": 17,
+  "raak": 56,
+  "winst_eenheden": -2.03,
+  "rendement": -5.2,
+  "gem_odd": 1.72
  },
- "open": 13,
+ "open": 10,
  "laatste": [
+  {
+   "datum": "2026-12-08",
+   "wedstrijd": "West Ham - Middlesbrough",
+   "markt": "Over 2.5",
+   "tip": "Meer dan 2.5 doelpunten",
+   "odd": 1.76,
+   "uitslag": "0-2",
+   "status": "verloren"
+  },
+  {
+   "datum": "2026-12-08",
+   "wedstrijd": "Swansea - Bolton",
+   "markt": "BTTS",
+   "tip": "Beide teams scoren",
+   "odd": 1.65,
+   "uitslag": "1-2",
+   "status": "gewonnen"
+  },
+  {
+   "datum": "2026-12-08",
+   "wedstrijd": "Blackburn - Norwich",
+   "markt": "BTTS",
+   "tip": "Beide teams scoren",
+   "odd": 1.62,
+   "uitslag": "2-2",
+   "status": "gewonnen"
+  },
   {
    "datum": "2026-12-07",
    "wedstrijd": "Cordoba - Las Palmas",
@@ -264,33 +291,6 @@
    "odd": 1.45,
    "uitslag": "2-2",
    "status": "gewonnen"
-  },
-  {
-   "datum": "2026-12-05",
-   "wedstrijd": "Willem II - Feyenoord",
-   "markt": "BTTS",
-   "tip": "Beide teams scoren",
-   "odd": 1.86,
-   "uitslag": "1-0",
-   "status": "verloren"
-  },
-  {
-   "datum": "2026-12-05",
-   "wedstrijd": "Sabadell - Eibar",
-   "markt": "Under 2.5",
-   "tip": "Minder dan 2.5 doelpunten",
-   "odd": 1.66,
-   "uitslag": "0-0",
-   "status": "gewonnen"
-  },
-  {
-   "datum": "2026-12-05",
-   "wedstrijd": "SC Freiburg - 1899 Hoffenheim",
-   "markt": "1X2",
-   "tip": "SC Freiburg wint",
-   "odd": 1.87,
-   "uitslag": "1-1",
-   "status": "verloren"
   }
  ]
 }
