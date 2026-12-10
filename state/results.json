@@ -4926,7 +4926,7 @@
   "gepubliceerd": "2026-12-08T04:31:31+00:00",
   "status": "open",
   "odd_laatst": 1.74,
-  "bijgewerkt": "2026-12-09T21:31:20+00:00"
+  "bijgewerkt": "2026-12-10T05:49:58+00:00"
  },
  "btts-udinese-frosinone-2026-12-11": {
   "fid": "1550236",
@@ -4945,7 +4945,7 @@
   "gepubliceerd": "2026-12-08T04:31:32+00:00",
   "status": "open",
   "odd_laatst": 1.45,
-  "bijgewerkt": "2026-12-09T21:31:20+00:00"
+  "bijgewerkt": "2026-12-10T05:49:58+00:00"
  },
  "over-2-5-west-ham-middlesbrough-2026-12-08": {
   "fid": "1563317",
@@ -4985,7 +4985,7 @@
   "gepubliceerd": "2026-12-08T18:56:26+00:00",
   "status": "open",
   "odd_laatst": 1.6,
-  "bijgewerkt": "2026-12-09T21:31:20+00:00"
+  "bijgewerkt": "2026-12-10T05:49:58+00:00"
  },
  "1x2-southampton-burnley-2026-12-09": {
   "fid": "1563322",
@@ -5042,7 +5042,7 @@
   "gepubliceerd": "2026-12-09T01:21:53+00:00",
   "status": "open",
   "odd_laatst": 1.82,
-  "bijgewerkt": "2026-12-09T21:31:20+00:00"
+  "bijgewerkt": "2026-12-10T05:49:58+00:00"
  },
  "under-2-5-cagliari-venezia-2026-12-12": {
   "fid": "1550228",
@@ -5060,8 +5060,8 @@
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-12-09T01:21:53+00:00",
   "status": "open",
-  "odd_laatst": 1.86,
-  "bijgewerkt": "2026-12-09T21:31:20+00:00"
+  "odd_laatst": 1.85,
+  "bijgewerkt": "2026-12-10T05:49:58+00:00"
  },
  "1x2-sheffield-utd-burnley-2026-12-12": {
   "fid": "1563331",
@@ -5080,7 +5080,7 @@
   "gepubliceerd": "2026-12-09T01:21:54+00:00",
   "status": "open",
   "odd_laatst": 1.9,
-  "bijgewerkt": "2026-12-09T21:31:20+00:00"
+  "bijgewerkt": "2026-12-10T05:49:58+00:00"
  },
  "btts-utrecht-fortuna-sittard-2026-12-12": {
   "fid": "1552258",
@@ -5099,7 +5099,7 @@
   "gepubliceerd": "2026-12-09T01:21:55+00:00",
   "status": "open",
   "odd_laatst": 1.57,
-  "bijgewerkt": "2026-12-09T21:31:20+00:00"
+  "bijgewerkt": "2026-12-10T05:49:58+00:00"
  },
  "btts-manchester-city-chelsea-2026-12-12": {
   "fid": "1557515",
@@ -5118,7 +5118,7 @@
   "gepubliceerd": "2026-12-09T01:21:56+00:00",
   "status": "open",
   "odd_laatst": 1.52,
-  "bijgewerkt": "2026-12-09T21:31:20+00:00"
+  "bijgewerkt": "2026-12-10T05:49:58+00:00"
  },
  "1x2-cardiff-southampton-2026-12-12": {
   "fid": "1563325",
@@ -5136,8 +5136,8 @@
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-12-09T21:32:03+00:00",
   "status": "open",
-  "odd_laatst": 2.14,
-  "bijgewerkt": "2026-12-09T21:32:03+00:00"
+  "odd_laatst": 2.25,
+  "bijgewerkt": "2026-12-10T05:49:58+00:00"
  },
  "under-2-5-lnz-cherkasy-bukovyna-2026-12-12": {
   "fid": "1565556",
@@ -5156,6 +5156,139 @@
   "gepubliceerd": "2026-12-09T21:32:04+00:00",
   "status": "open",
   "odd_laatst": 1.67,
-  "bijgewerkt": "2026-12-09T21:32:04+00:00"
+  "bijgewerkt": "2026-12-10T05:49:58+00:00"
+ },
+ "btts-inter-torino-2026-12-13": {
+  "fid": "1550230",
+  "markt": "BTTS",
+  "pick": "btts_yes",
+  "tip": "Beide teams scoren",
+  "wedstrijd": "Inter - Torino",
+  "competitie": "Serie A",
+  "aftrap": "2026-12-13T14:00:00+00:00",
+  "odd_publicatie": 1.86,
+  "bookmaker": "StarCasino",
+  "kans": 0.5687,
+  "kans_markt": 0.5173,
+  "edge": 0.0578,
+  "tip_van_de_dag": false,
+  "gepubliceerd": "2026-12-10T05:51:17+00:00",
+  "status": "open",
+  "odd_laatst": 1.86,
+  "bijgewerkt": "2026-12-10T05:51:17+00:00"
+ },
+ "under-2-5-cremonese-carrarese-2026-12-13": {
+  "fid": "1601655",
+  "markt": "Under 2.5",
+  "pick": "under25",
+  "tip": "Minder dan 2.5 doelpunten",
+  "wedstrijd": "Cremonese - Carrarese",
+  "competitie": "Serie B",
+  "aftrap": "2026-12-13T14:00:00+00:00",
+  "odd_publicatie": 1.85,
+  "bookmaker": "Bet365",
+  "kans": 0.5684,
+  "kans_markt": 0.5187,
+  "edge": 0.0515,
+  "tip_van_de_dag": false,
+  "gepubliceerd": "2026-12-10T05:51:17+00:00",
+  "status": "open",
+  "odd_laatst": 1.85,
+  "bijgewerkt": "2026-12-10T05:51:17+00:00"
+ },
+ "under-2-5-mallorca-burgos-2026-12-13": {
+  "fid": "1570066",
+  "markt": "Under 2.5",
+  "pick": "under25",
+  "tip": "Minder dan 2.5 doelpunten",
+  "wedstrijd": "Mallorca - Burgos",
+  "competitie": "La Liga 2",
+  "aftrap": "2026-12-13T17:30:00+00:00",
+  "odd_publicatie": 1.75,
+  "bookmaker": "Bet365",
+  "kans": 0.5947,
+  "kans_markt": 0.544,
+  "edge": 0.0407,
+  "tip_van_de_dag": false,
+  "gepubliceerd": "2026-12-10T05:51:18+00:00",
+  "status": "open",
+  "odd_laatst": 1.75,
+  "bijgewerkt": "2026-12-10T05:51:18+00:00"
+ },
+ "over-2-5-mtk-budapest-debreceni-vsc-2026-12-13": {
+  "fid": "1560299",
+  "markt": "Over 2.5",
+  "pick": "over25",
+  "tip": "Meer dan 2.5 doelpunten",
+  "wedstrijd": "MTK Budapest - Debreceni VSC",
+  "competitie": "NB I",
+  "aftrap": "2026-12-13T14:45:00+00:00",
+  "odd_publicatie": 1.6,
+  "bookmaker": "StarCasino",
+  "kans": 0.6481,
+  "kans_markt": 0.5957,
+  "edge": 0.0369,
+  "tip_van_de_dag": true,
+  "gepubliceerd": "2026-12-10T05:51:19+00:00",
+  "status": "open",
+  "odd_laatst": 1.6,
+  "bijgewerkt": "2026-12-10T05:51:19+00:00"
+ },
+ "over-2-5-rennes-monaco-2026-12-13": {
+  "fid": "1552853",
+  "markt": "Over 2.5",
+  "pick": "over25",
+  "tip": "Meer dan 2.5 doelpunten",
+  "wedstrijd": "Rennes - Monaco",
+  "competitie": "Ligue 1",
+  "aftrap": "2026-12-13T16:15:00+00:00",
+  "odd_publicatie": 1.62,
+  "bookmaker": "Bet365",
+  "kans": 0.6395,
+  "kans_markt": 0.5883,
+  "edge": 0.036,
+  "tip_van_de_dag": false,
+  "gepubliceerd": "2026-12-10T05:51:21+00:00",
+  "status": "open",
+  "odd_laatst": 1.62,
+  "bijgewerkt": "2026-12-10T05:51:21+00:00"
+ },
+ "under-2-5-sunderland-nottingham-forest-2026-12-13": {
+  "fid": "1557516",
+  "markt": "Under 2.5",
+  "pick": "under25",
+  "tip": "Minder dan 2.5 doelpunten",
+  "wedstrijd": "Sunderland - Nottingham Forest",
+  "competitie": "Premier League",
+  "aftrap": "2026-12-13T14:00:00+00:00",
+  "odd_publicatie": 1.62,
+  "bookmaker": "Circus",
+  "kans": 0.6361,
+  "kans_markt": 0.5942,
+  "edge": 0.0305,
+  "tip_van_de_dag": false,
+  "gepubliceerd": "2026-12-10T05:51:22+00:00",
+  "status": "open",
+  "odd_laatst": 1.62,
+  "bijgewerkt": "2026-12-10T05:51:22+00:00"
+ },
+ "btts-crystal-palace-manchester-united-2026-12-13": {
+  "fid": "1557510",
+  "markt": "BTTS",
+  "pick": "btts_yes",
+  "tip": "Beide teams scoren",
+  "wedstrijd": "Crystal Palace - Manchester United",
+  "competitie": "Premier League",
+  "aftrap": "2026-12-13T19:00:00+00:00",
+  "odd_publicatie": 1.5,
+  "bookmaker": "Circus",
+  "kans": 0.6625,
+  "kans_markt": 0.6278,
+  "edge": -0.0063,
+  "tip_van_de_dag": false,
+  "gepubliceerd": "2026-12-10T05:51:22+00:00",
+  "status": "open",
+  "odd_laatst": 1.5,
+  "bijgewerkt": "2026-12-10T05:51:22+00:00"
  }
 }
