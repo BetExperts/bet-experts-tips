@@ -1,22 +1,22 @@
 {
- "bijgewerkt": "2026-12-10T05:51:30+00:00",
+ "bijgewerkt": "2026-12-10T09:31:52+00:00",
  "sinds": "2026-10-15T08:51:56+00:00",
  "totaal": {
-  "tips": 233,
+  "tips": 235,
   "gewonnen": 119,
-  "verloren": 114,
+  "verloren": 116,
   "raak": 51,
-  "winst_eenheden": -32.15,
-  "rendement": -13.8,
+  "winst_eenheden": -34.15,
+  "rendement": -14.5,
   "gem_odd": 1.73
  },
  "dertig_dagen": {
-  "tips": 105,
+  "tips": 107,
   "gewonnen": 49,
-  "verloren": 56,
-  "raak": 47,
-  "winst_eenheden": -23.93,
-  "rendement": -22.8,
+  "verloren": 58,
+  "raak": 46,
+  "winst_eenheden": -25.93,
+  "rendement": -24.2,
   "gem_odd": 1.7
  },
  "per_markt": {
@@ -82,36 +82,54 @@
   },
   "1X2": {
    "totaal": {
-    "tips": 67,
+    "tips": 69,
     "gewonnen": 30,
-    "verloren": 37,
-    "raak": 45,
-    "winst_eenheden": -11.97,
-    "rendement": -17.9,
+    "verloren": 39,
+    "raak": 43,
+    "winst_eenheden": -13.97,
+    "rendement": -20.2,
     "gem_odd": 1.88
    },
    "dertig_dagen": {
-    "tips": 26,
+    "tips": 28,
     "gewonnen": 9,
-    "verloren": 17,
-    "raak": 35,
-    "winst_eenheden": -9.65,
-    "rendement": -37.1,
+    "verloren": 19,
+    "raak": 32,
+    "winst_eenheden": -11.65,
+    "rendement": -41.6,
     "gem_odd": 1.86
    }
   }
  },
  "tip_van_de_dag": {
-  "tips": 39,
+  "tips": 40,
   "gewonnen": 22,
-  "verloren": 17,
-  "raak": 56,
-  "winst_eenheden": -2.03,
-  "rendement": -5.2,
-  "gem_odd": 1.72
+  "verloren": 18,
+  "raak": 55,
+  "winst_eenheden": -3.03,
+  "rendement": -7.6,
+  "gem_odd": 1.71
  },
- "open": 19,
+ "open": 17,
  "laatste": [
+  {
+   "datum": "2026-12-09",
+   "wedstrijd": "Southampton - Burnley",
+   "markt": "1X2",
+   "tip": "Southampton wint",
+   "odd": 1.66,
+   "uitslag": "1-1",
+   "status": "verloren"
+  },
+  {
+   "datum": "2026-12-09",
+   "wedstrijd": "Granada CF - Tenerife",
+   "markt": "1X2",
+   "tip": "Granada CF wint",
+   "odd": 2.0,
+   "uitslag": "0-2",
+   "status": "verloren"
+  },
   {
    "datum": "2026-12-08",
    "wedstrijd": "West Ham - Middlesbrough",
@@ -273,24 +291,6 @@
    "odd": 1.85,
    "uitslag": "1-0",
    "status": "verloren"
-  },
-  {
-   "datum": "2026-12-05",
-   "wedstrijd": "Žilina - Spartak Trnava",
-   "markt": "BTTS",
-   "tip": "Beide teams scoren",
-   "odd": 1.49,
-   "uitslag": "1-1",
-   "status": "gewonnen"
-  },
-  {
-   "datum": "2026-12-05",
-   "wedstrijd": "Başakşehir - Fenerbahçe",
-   "markt": "BTTS",
-   "tip": "Beide teams scoren",
-   "odd": 1.45,
-   "uitslag": "2-2",
-   "status": "gewonnen"
   }
  ]
 }

@@ -5002,9 +5002,11 @@
   "edge": 0.0453,
   "tip_van_de_dag": true,
   "gepubliceerd": "2026-12-09T01:21:51+00:00",
-  "status": "open",
+  "status": "verloren",
   "odd_laatst": 1.66,
-  "bijgewerkt": "2026-12-09T01:21:51+00:00"
+  "bijgewerkt": "2026-12-09T01:21:51+00:00",
+  "eindstand": "1-1",
+  "afgesloten": "2026-12-10T09:31:44+00:00"
  },
  "1x2-granada-cf-tenerife-2026-12-09": {
   "fid": "1570010",
@@ -5021,9 +5023,11 @@
   "edge": 0.0312,
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-12-09T01:21:52+00:00",
-  "status": "open",
+  "status": "verloren",
   "odd_laatst": 2.0,
-  "bijgewerkt": "2026-12-09T01:21:52+00:00"
+  "bijgewerkt": "2026-12-09T01:21:52+00:00",
+  "eindstand": "0-2",
+  "afgesloten": "2026-12-10T09:31:44+00:00"
  },
  "1x2-stade-brestois-29-estac-troyes-2026-12-12": {
   "fid": "1552848",
