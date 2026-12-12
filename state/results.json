@@ -4924,9 +4924,11 @@
   "edge": 0.0369,
   "tip_van_de_dag": true,
   "gepubliceerd": "2026-12-08T04:31:31+00:00",
-  "status": "open",
+  "status": "verloren",
   "odd_laatst": 1.9,
-  "bijgewerkt": "2026-12-11T07:42:17+00:00"
+  "bijgewerkt": "2026-12-11T07:42:17+00:00",
+  "eindstand": "3-3",
+  "afgesloten": "2026-12-12T11:01:50+00:00"
  },
  "btts-udinese-frosinone-2026-12-11": {
   "fid": "1550236",
@@ -4943,9 +4945,11 @@
   "edge": -0.0303,
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-12-08T04:31:32+00:00",
-  "status": "open",
+  "status": "gewonnen",
   "odd_laatst": 1.5,
-  "bijgewerkt": "2026-12-11T07:42:17+00:00"
+  "bijgewerkt": "2026-12-11T07:42:17+00:00",
+  "eindstand": "2-3",
+  "afgesloten": "2026-12-12T11:01:50+00:00"
  },
  "over-2-5-west-ham-middlesbrough-2026-12-08": {
   "fid": "1563317",
@@ -4983,9 +4987,11 @@
   "edge": -0.0283,
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-12-08T18:56:26+00:00",
-  "status": "open",
+  "status": "gewonnen",
   "odd_laatst": 1.67,
-  "bijgewerkt": "2026-12-11T07:42:17+00:00"
+  "bijgewerkt": "2026-12-11T07:42:17+00:00",
+  "eindstand": "2-4",
+  "afgesloten": "2026-12-12T11:01:50+00:00"
  },
  "1x2-southampton-burnley-2026-12-09": {
   "fid": "1563322",
@@ -5310,9 +5316,11 @@
   "edge": 0.0302,
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-12-10T23:20:23+00:00",
-  "status": "open",
+  "status": "verloren",
   "odd_laatst": 1.81,
-  "bijgewerkt": "2026-12-11T07:42:17+00:00"
+  "bijgewerkt": "2026-12-11T07:42:17+00:00",
+  "eindstand": "0-0",
+  "afgesloten": "2026-12-12T11:01:50+00:00"
  },
  "1x2-avellino-empoli-2026-12-13": {
   "fid": "1601653",
