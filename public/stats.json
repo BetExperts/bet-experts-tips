@@ -1,82 +1,82 @@
 {
- "bijgewerkt": "2026-12-13T06:01:43+00:00",
+ "bijgewerkt": "2026-12-13T17:33:27+00:00",
  "sinds": "2026-10-15T08:51:56+00:00",
  "totaal": {
-  "tips": 246,
-  "gewonnen": 124,
-  "verloren": 122,
+  "tips": 250,
+  "gewonnen": 126,
+  "verloren": 124,
   "raak": 50,
-  "winst_eenheden": -36.79,
-  "rendement": -15.0,
+  "winst_eenheden": -37.33,
+  "rendement": -14.9,
   "gem_odd": 1.73
  },
  "dertig_dagen": {
-  "tips": 118,
-  "gewonnen": 54,
-  "verloren": 64,
+  "tips": 122,
+  "gewonnen": 56,
+  "verloren": 66,
   "raak": 46,
-  "winst_eenheden": -28.57,
-  "rendement": -24.2,
-  "gem_odd": 1.7
+  "winst_eenheden": -29.11,
+  "rendement": -23.9,
+  "gem_odd": 1.71
  },
  "per_markt": {
   "BTTS": {
    "totaal": {
-    "tips": 98,
-    "gewonnen": 56,
+    "tips": 99,
+    "gewonnen": 57,
     "verloren": 42,
-    "raak": 57,
-    "winst_eenheden": -10.66,
-    "rendement": -10.9,
+    "raak": 58,
+    "winst_eenheden": -9.8,
+    "rendement": -9.9,
     "gem_odd": 1.59
    },
    "dertig_dagen": {
-    "tips": 50,
-    "gewonnen": 25,
+    "tips": 51,
+    "gewonnen": 26,
     "verloren": 25,
-    "raak": 50,
-    "winst_eenheden": -11.6,
-    "rendement": -23.2,
-    "gem_odd": 1.56
+    "raak": 51,
+    "winst_eenheden": -10.74,
+    "rendement": -21.1,
+    "gem_odd": 1.57
    }
   },
   "Over 2.5": {
    "totaal": {
-    "tips": 38,
-    "gewonnen": 21,
+    "tips": 39,
+    "gewonnen": 22,
     "verloren": 17,
-    "raak": 55,
-    "winst_eenheden": -2.14,
-    "rendement": -5.6,
+    "raak": 56,
+    "winst_eenheden": -1.54,
+    "rendement": -3.9,
     "gem_odd": 1.72
    },
    "dertig_dagen": {
-    "tips": 19,
-    "gewonnen": 12,
+    "tips": 20,
+    "gewonnen": 13,
     "verloren": 7,
-    "raak": 63,
-    "winst_eenheden": 1.26,
-    "rendement": 6.6,
+    "raak": 65,
+    "winst_eenheden": 1.86,
+    "rendement": 9.3,
     "gem_odd": 1.72
    }
   },
   "Under 2.5": {
    "totaal": {
-    "tips": 37,
+    "tips": 39,
     "gewonnen": 16,
-    "verloren": 21,
-    "raak": 43,
-    "winst_eenheden": -7.95,
-    "rendement": -21.5,
+    "verloren": 23,
+    "raak": 41,
+    "winst_eenheden": -9.95,
+    "rendement": -25.5,
     "gem_odd": 1.82
    },
    "dertig_dagen": {
-    "tips": 17,
+    "tips": 19,
     "gewonnen": 7,
-    "verloren": 10,
-    "raak": 41,
-    "winst_eenheden": -4.51,
-    "rendement": -26.5,
+    "verloren": 12,
+    "raak": 37,
+    "winst_eenheden": -6.51,
+    "rendement": -34.3,
     "gem_odd": 1.79
    }
   },
@@ -102,16 +102,52 @@
   }
  },
  "tip_van_de_dag": {
-  "tips": 42,
-  "gewonnen": 22,
+  "tips": 43,
+  "gewonnen": 23,
   "verloren": 20,
-  "raak": 52,
-  "winst_eenheden": -5.03,
-  "rendement": -12.0,
-  "gem_odd": 1.72
+  "raak": 53,
+  "winst_eenheden": -4.43,
+  "rendement": -10.3,
+  "gem_odd": 1.71
  },
- "open": 12,
+ "open": 8,
  "laatste": [
+  {
+   "datum": "2026-12-13",
+   "wedstrijd": "MTK Budapest - Debreceni VSC",
+   "markt": "Over 2.5",
+   "tip": "Meer dan 2.5 doelpunten",
+   "odd": 1.6,
+   "uitslag": "1-2",
+   "status": "gewonnen"
+  },
+  {
+   "datum": "2026-12-13",
+   "wedstrijd": "Inter - Torino",
+   "markt": "BTTS",
+   "tip": "Beide teams scoren",
+   "odd": 1.86,
+   "uitslag": "3-3",
+   "status": "gewonnen"
+  },
+  {
+   "datum": "2026-12-13",
+   "wedstrijd": "Cremonese - Carrarese",
+   "markt": "Under 2.5",
+   "tip": "Minder dan 2.5 doelpunten",
+   "odd": 1.85,
+   "uitslag": "2-2",
+   "status": "verloren"
+  },
+  {
+   "datum": "2026-12-13",
+   "wedstrijd": "Sunderland - Nottingham Forest",
+   "markt": "Under 2.5",
+   "tip": "Minder dan 2.5 doelpunten",
+   "odd": 1.62,
+   "uitslag": "2-2",
+   "status": "verloren"
+  },
   {
    "datum": "2026-12-12",
    "wedstrijd": "Stade Brestois 29 - Estac Troyes",
@@ -255,42 +291,6 @@
    "odd": 1.62,
    "uitslag": "2-2",
    "status": "gewonnen"
-  },
-  {
-   "datum": "2026-12-07",
-   "wedstrijd": "Cordoba - Las Palmas",
-   "markt": "BTTS",
-   "tip": "Beide teams scoren",
-   "odd": 1.51,
-   "uitslag": "4-1",
-   "status": "gewonnen"
-  },
-  {
-   "datum": "2026-12-06",
-   "wedstrijd": "FC Dallas - St. Louis City",
-   "markt": "Over 2.5",
-   "tip": "Meer dan 2.5 doelpunten",
-   "odd": 1.8,
-   "uitslag": "0-2",
-   "status": "verloren"
-  },
-  {
-   "datum": "2026-12-06",
-   "wedstrijd": "Marseille - Nice",
-   "markt": "1X2",
-   "tip": "Marseille wint",
-   "odd": 1.96,
-   "uitslag": "1-0",
-   "status": "gewonnen"
-  },
-  {
-   "datum": "2026-12-06",
-   "wedstrijd": "Getafe - Valencia",
-   "markt": "Under 2.5",
-   "tip": "Minder dan 2.5 doelpunten",
-   "odd": 1.47,
-   "uitslag": "0-3",
-   "status": "verloren"
   }
  ]
 }

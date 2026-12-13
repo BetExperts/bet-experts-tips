@@ -5197,9 +5197,11 @@
   "edge": 0.0578,
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-12-10T05:51:17+00:00",
-  "status": "open",
+  "status": "gewonnen",
   "odd_laatst": 1.83,
-  "bijgewerkt": "2026-12-13T06:00:30+00:00"
+  "bijgewerkt": "2026-12-13T06:00:30+00:00",
+  "eindstand": "3-3",
+  "afgesloten": "2026-12-13T17:33:22+00:00"
  },
  "under-2-5-cremonese-carrarese-2026-12-13": {
   "fid": "1601655",
@@ -5216,9 +5218,11 @@
   "edge": 0.0515,
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-12-10T05:51:17+00:00",
-  "status": "open",
+  "status": "verloren",
   "odd_laatst": 1.76,
-  "bijgewerkt": "2026-12-13T06:00:30+00:00"
+  "bijgewerkt": "2026-12-13T06:00:30+00:00",
+  "eindstand": "2-2",
+  "afgesloten": "2026-12-13T17:33:22+00:00"
  },
  "under-2-5-mallorca-burgos-2026-12-13": {
   "fid": "1570066",
@@ -5254,9 +5258,11 @@
   "edge": 0.0369,
   "tip_van_de_dag": true,
   "gepubliceerd": "2026-12-10T05:51:19+00:00",
-  "status": "open",
+  "status": "gewonnen",
   "odd_laatst": 1.57,
-  "bijgewerkt": "2026-12-13T06:00:30+00:00"
+  "bijgewerkt": "2026-12-13T06:00:30+00:00",
+  "eindstand": "1-2",
+  "afgesloten": "2026-12-13T17:33:22+00:00"
  },
  "over-2-5-rennes-monaco-2026-12-13": {
   "fid": "1552853",
@@ -5292,9 +5298,11 @@
   "edge": 0.0305,
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-12-10T05:51:22+00:00",
-  "status": "open",
+  "status": "verloren",
   "odd_laatst": 1.62,
-  "bijgewerkt": "2026-12-13T06:00:30+00:00"
+  "bijgewerkt": "2026-12-13T06:00:30+00:00",
+  "eindstand": "2-2",
+  "afgesloten": "2026-12-13T17:33:22+00:00"
  },
  "btts-crystal-palace-manchester-united-2026-12-13": {
   "fid": "1557510",
