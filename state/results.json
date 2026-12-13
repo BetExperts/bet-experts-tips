@@ -5050,9 +5050,11 @@
   "edge": 0.0519,
   "tip_van_de_dag": true,
   "gepubliceerd": "2026-12-09T01:21:53+00:00",
-  "status": "open",
+  "status": "verloren",
   "odd_laatst": 1.8,
-  "bijgewerkt": "2026-12-12T07:46:12+00:00"
+  "bijgewerkt": "2026-12-12T07:46:12+00:00",
+  "eindstand": "0-1",
+  "afgesloten": "2026-12-13T02:50:45+00:00"
  },
  "under-2-5-cagliari-venezia-2026-12-12": {
   "fid": "1550228",
@@ -5069,9 +5071,11 @@
   "edge": 0.0418,
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-12-09T01:21:53+00:00",
-  "status": "open",
+  "status": "gewonnen",
   "odd_laatst": 1.83,
-  "bijgewerkt": "2026-12-12T07:46:12+00:00"
+  "bijgewerkt": "2026-12-12T07:46:12+00:00",
+  "eindstand": "0-0",
+  "afgesloten": "2026-12-13T02:50:45+00:00"
  },
  "1x2-sheffield-utd-burnley-2026-12-12": {
   "fid": "1563331",
@@ -5088,9 +5092,11 @@
   "edge": 0.0414,
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-12-09T01:21:54+00:00",
-  "status": "open",
+  "status": "gewonnen",
   "odd_laatst": 1.91,
-  "bijgewerkt": "2026-12-12T07:46:12+00:00"
+  "bijgewerkt": "2026-12-12T07:46:12+00:00",
+  "eindstand": "3-0",
+  "afgesloten": "2026-12-13T02:50:45+00:00"
  },
  "btts-utrecht-fortuna-sittard-2026-12-12": {
   "fid": "1552258",
@@ -5107,9 +5113,11 @@
   "edge": 0.013,
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-12-09T01:21:55+00:00",
-  "status": "open",
+  "status": "verloren",
   "odd_laatst": 1.66,
-  "bijgewerkt": "2026-12-12T07:46:12+00:00"
+  "bijgewerkt": "2026-12-12T07:46:12+00:00",
+  "eindstand": "1-0",
+  "afgesloten": "2026-12-13T02:50:45+00:00"
  },
  "btts-manchester-city-chelsea-2026-12-12": {
   "fid": "1557515",
@@ -5126,9 +5134,11 @@
   "edge": -0.0332,
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-12-09T01:21:56+00:00",
-  "status": "open",
+  "status": "gewonnen",
   "odd_laatst": 1.53,
-  "bijgewerkt": "2026-12-12T07:46:12+00:00"
+  "bijgewerkt": "2026-12-12T07:46:12+00:00",
+  "eindstand": "3-3",
+  "afgesloten": "2026-12-13T02:50:45+00:00"
  },
  "1x2-cardiff-southampton-2026-12-12": {
   "fid": "1563325",
@@ -5145,9 +5155,11 @@
   "edge": 0.0752,
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-12-09T21:32:03+00:00",
-  "status": "open",
+  "status": "verloren",
   "odd_laatst": 2.25,
-  "bijgewerkt": "2026-12-12T07:46:12+00:00"
+  "bijgewerkt": "2026-12-12T07:46:12+00:00",
+  "eindstand": "4-1",
+  "afgesloten": "2026-12-13T02:50:45+00:00"
  },
  "under-2-5-lnz-cherkasy-bukovyna-2026-12-12": {
   "fid": "1565556",
@@ -5164,9 +5176,11 @@
   "edge": 0.0344,
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-12-09T21:32:04+00:00",
-  "status": "open",
+  "status": "verloren",
   "odd_laatst": 1.91,
-  "bijgewerkt": "2026-12-12T07:46:12+00:00"
+  "bijgewerkt": "2026-12-12T07:46:12+00:00",
+  "eindstand": "2-1",
+  "afgesloten": "2026-12-13T02:50:45+00:00"
  },
  "btts-inter-torino-2026-12-13": {
   "fid": "1550230",
