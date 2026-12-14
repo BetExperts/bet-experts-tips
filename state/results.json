@@ -5239,9 +5239,11 @@
   "edge": 0.0407,
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-12-10T05:51:18+00:00",
-  "status": "open",
+  "status": "gewonnen",
   "odd_laatst": 1.6,
-  "bijgewerkt": "2026-12-13T06:00:30+00:00"
+  "bijgewerkt": "2026-12-13T06:00:30+00:00",
+  "eindstand": "1-0",
+  "afgesloten": "2026-12-14T07:49:56+00:00"
  },
  "over-2-5-mtk-budapest-debreceni-vsc-2026-12-13": {
   "fid": "1560299",
@@ -5279,9 +5281,11 @@
   "edge": 0.036,
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-12-10T05:51:21+00:00",
-  "status": "open",
+  "status": "gewonnen",
   "odd_laatst": 1.62,
-  "bijgewerkt": "2026-12-13T06:00:30+00:00"
+  "bijgewerkt": "2026-12-13T06:00:30+00:00",
+  "eindstand": "4-2",
+  "afgesloten": "2026-12-14T07:49:56+00:00"
  },
  "under-2-5-sunderland-nottingham-forest-2026-12-13": {
   "fid": "1557516",
@@ -5319,9 +5323,11 @@
   "edge": -0.0063,
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-12-10T05:51:22+00:00",
-  "status": "open",
+  "status": "gewonnen",
   "odd_laatst": 1.77,
-  "bijgewerkt": "2026-12-13T06:00:30+00:00"
+  "bijgewerkt": "2026-12-13T06:00:30+00:00",
+  "eindstand": "2-1",
+  "afgesloten": "2026-12-14T07:49:56+00:00"
  },
  "btts-elche-sevilla-2026-12-11": {
   "fid": "1570486",
@@ -5359,9 +5365,11 @@
   "edge": 0.0371,
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-12-10T23:20:24+00:00",
-  "status": "open",
+  "status": "gewonnen",
   "odd_laatst": 1.81,
-  "bijgewerkt": "2026-12-13T06:00:30+00:00"
+  "bijgewerkt": "2026-12-13T06:00:30+00:00",
+  "eindstand": "4-3",
+  "afgesloten": "2026-12-14T07:49:56+00:00"
  },
  "over-2-5-juventus-monza-2026-12-14": {
   "fid": "1550231",
