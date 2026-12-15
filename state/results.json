@@ -5446,5 +5446,24 @@
   "status": "open",
   "odd_laatst": 1.91,
   "bijgewerkt": "2026-12-14T05:46:36+00:00"
+ },
+ "over-2-5-amed-goztepe-2026-12-18": {
+  "fid": "1584502",
+  "markt": "Over 2.5",
+  "pick": "over25",
+  "tip": "Meer dan 2.5 doelpunten",
+  "wedstrijd": "Amed - Göztepe",
+  "competitie": "Super Lig",
+  "aftrap": "2026-12-18T17:00:00+00:00",
+  "odd_publicatie": 1.8,
+  "bookmaker": "Bet365",
+  "kans": 0.5769,
+  "kans_markt": 0.532,
+  "edge": 0.0385,
+  "tip_van_de_dag": true,
+  "gepubliceerd": "2026-12-15T02:28:43+00:00",
+  "status": "open",
+  "odd_laatst": 1.8,
+  "bijgewerkt": "2026-12-15T02:28:43+00:00"
  }
 }
