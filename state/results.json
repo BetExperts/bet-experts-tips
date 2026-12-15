@@ -5386,9 +5386,11 @@
   "edge": 0.0421,
   "tip_van_de_dag": true,
   "gepubliceerd": "2026-12-10T23:20:25+00:00",
-  "status": "open",
+  "status": "gewonnen",
   "odd_laatst": 1.73,
-  "bijgewerkt": "2026-12-14T05:46:36+00:00"
+  "bijgewerkt": "2026-12-14T05:46:36+00:00",
+  "eindstand": "1-2",
+  "afgesloten": "2026-12-15T05:02:00+00:00"
  },
  "btts-atalanta-genoa-2026-12-14": {
   "fid": "1550227",
@@ -5405,9 +5407,11 @@
   "edge": -0.028,
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-12-10T23:20:26+00:00",
-  "status": "open",
+  "status": "verloren",
   "odd_laatst": 1.68,
-  "bijgewerkt": "2026-12-14T05:46:36+00:00"
+  "bijgewerkt": "2026-12-14T05:46:36+00:00",
+  "eindstand": "3-0",
+  "afgesloten": "2026-12-15T05:02:00+00:00"
  },
  "btts-teplice-sparta-praha-2026-12-14": {
   "fid": "1560103",
@@ -5424,9 +5428,11 @@
   "edge": -0.0394,
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-12-10T23:20:27+00:00",
-  "status": "open",
+  "status": "gewonnen",
   "odd_laatst": 1.62,
-  "bijgewerkt": "2026-12-14T05:46:36+00:00"
+  "bijgewerkt": "2026-12-14T05:46:36+00:00",
+  "eindstand": "3-1",
+  "afgesloten": "2026-12-15T05:02:00+00:00"
  },
  "under-2-5-hull-city-tottenham-2026-12-14": {
   "fid": "1557512",
@@ -5443,9 +5449,11 @@
   "edge": 0.0521,
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-12-11T07:42:52+00:00",
-  "status": "open",
+  "status": "gewonnen",
   "odd_laatst": 1.91,
-  "bijgewerkt": "2026-12-14T05:46:36+00:00"
+  "bijgewerkt": "2026-12-14T05:46:36+00:00",
+  "eindstand": "2-0",
+  "afgesloten": "2026-12-15T05:02:00+00:00"
  },
  "over-2-5-amed-goztepe-2026-12-18": {
   "fid": "1584502",
