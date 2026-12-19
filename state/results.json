@@ -5491,9 +5491,11 @@
   "edge": 0.0993,
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-12-16T02:31:54+00:00",
-  "status": "open",
+  "status": "gewonnen",
   "odd_laatst": 1.97,
-  "bijgewerkt": "2026-12-19T12:38:45+00:00"
+  "bijgewerkt": "2026-12-19T12:38:45+00:00",
+  "eindstand": "0-1",
+  "afgesloten": "2026-12-19T18:22:18+00:00"
  },
  "1x2-sv-elversberg-hamburger-sv-2026-12-19": {
   "fid": "1575264",
@@ -5529,9 +5531,11 @@
   "edge": 0.0546,
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-12-16T02:31:57+00:00",
-  "status": "open",
+  "status": "verloren",
   "odd_laatst": 1.79,
-  "bijgewerkt": "2026-12-19T12:38:45+00:00"
+  "bijgewerkt": "2026-12-19T12:38:45+00:00",
+  "eindstand": "3-0",
+  "afgesloten": "2026-12-19T18:22:18+00:00"
  },
  "1x2-as-roma-juventus-2026-12-19": {
   "fid": "1550238",
@@ -5586,9 +5590,11 @@
   "edge": -0.01,
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-12-16T02:31:59+00:00",
-  "status": "open",
+  "status": "gewonnen",
   "odd_laatst": 1.38,
-  "bijgewerkt": "2026-12-19T12:38:45+00:00"
+  "bijgewerkt": "2026-12-19T12:38:45+00:00",
+  "eindstand": "2-3",
+  "afgesloten": "2026-12-19T18:22:18+00:00"
  },
  "btts-real-sociedad-ii-cordoba-2026-12-19": {
   "fid": "1570077",
