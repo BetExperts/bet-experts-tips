@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-20T18:19:52+00:00",
+ "bijgewerkt": "2026-12-20T19:25:49+00:00",
  "sinds": "2026-10-15T08:51:56+00:00",
  "totaal": {
   "tips": 277,
@@ -11,12 +11,12 @@
   "gem_odd": 1.73
  },
  "dertig_dagen": {
-  "tips": 142,
-  "gewonnen": 70,
-  "verloren": 72,
-  "raak": 49,
-  "winst_eenheden": -26.06,
-  "rendement": -18.4,
+  "tips": 139,
+  "gewonnen": 69,
+  "verloren": 70,
+  "raak": 50,
+  "winst_eenheden": -24.61,
+  "rendement": -17.7,
   "gem_odd": 1.7
  },
  "per_markt": {
@@ -31,12 +31,12 @@
     "gem_odd": 1.59
    },
    "dertig_dagen": {
-    "tips": 58,
-    "gewonnen": 33,
+    "tips": 57,
+    "gewonnen": 32,
     "verloren": 25,
-    "raak": 57,
-    "winst_eenheden": -7.08,
-    "rendement": -12.2,
+    "raak": 56,
+    "winst_eenheden": -7.63,
+    "rendement": -13.4,
     "gem_odd": 1.56
    }
   },
@@ -71,13 +71,13 @@
     "gem_odd": 1.82
    },
    "dertig_dagen": {
-    "tips": 22,
+    "tips": 21,
     "gewonnen": 9,
-    "verloren": 13,
-    "raak": 41,
-    "winst_eenheden": -5.96,
-    "rendement": -27.1,
-    "gem_odd": 1.79
+    "verloren": 12,
+    "raak": 43,
+    "winst_eenheden": -4.96,
+    "rendement": -23.6,
+    "gem_odd": 1.78
    }
   },
   "1X2": {
@@ -91,12 +91,12 @@
     "gem_odd": 1.88
    },
    "dertig_dagen": {
-    "tips": 36,
+    "tips": 35,
     "gewonnen": 10,
-    "verloren": 26,
-    "raak": 28,
-    "winst_eenheden": -17.38,
-    "rendement": -48.3,
+    "verloren": 25,
+    "raak": 29,
+    "winst_eenheden": -16.38,
+    "rendement": -46.8,
     "gem_odd": 1.87
    }
   }
