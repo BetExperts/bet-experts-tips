@@ -5716,9 +5716,11 @@
   "edge": -0.0188,
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-12-17T13:38:45+00:00",
-  "status": "open",
+  "status": "gewonnen",
   "odd_laatst": 1.5,
-  "bijgewerkt": "2026-12-20T12:44:43+00:00"
+  "bijgewerkt": "2026-12-20T12:44:43+00:00",
+  "eindstand": "1-2",
+  "afgesloten": "2026-12-20T18:19:51+00:00"
  },
  "btts-1-fc-heidenheim-eintracht-braunschweig-2026-12-20": {
   "fid": "1576273",
@@ -5735,9 +5737,11 @@
   "edge": -0.0292,
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-12-17T13:38:46+00:00",
-  "status": "open",
+  "status": "gewonnen",
   "odd_laatst": 1.5,
-  "bijgewerkt": "2026-12-19T19:11:22+00:00"
+  "bijgewerkt": "2026-12-19T19:11:22+00:00",
+  "eindstand": "3-2",
+  "afgesloten": "2026-12-20T18:19:51+00:00"
  },
  "1x2-1-fc-nurnberg-vfl-osnabruck-2026-12-18": {
   "fid": "1576275",
@@ -5939,9 +5943,11 @@
   "edge": 0.0324,
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-12-19T19:12:21+00:00",
-  "status": "open",
+  "status": "verloren",
   "odd_laatst": 1.55,
-  "bijgewerkt": "2026-12-20T12:44:43+00:00"
+  "bijgewerkt": "2026-12-20T12:44:43+00:00",
+  "eindstand": "0-0",
+  "afgesloten": "2026-12-20T18:19:51+00:00"
  },
  "under-2-5-getafe-levante-2026-12-20": {
   "fid": "1570498",
