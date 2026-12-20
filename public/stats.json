@@ -1,43 +1,43 @@
 {
- "bijgewerkt": "2026-12-20T19:25:49+00:00",
+ "bijgewerkt": "2026-12-20T22:20:29+00:00",
  "sinds": "2026-10-15T08:51:56+00:00",
  "totaal": {
-  "tips": 277,
-  "gewonnen": 144,
-  "verloren": 133,
+  "tips": 281,
+  "gewonnen": 147,
+  "verloren": 134,
   "raak": 52,
-  "winst_eenheden": -34.26,
-  "rendement": -12.4,
+  "winst_eenheden": -32.59,
+  "rendement": -11.6,
   "gem_odd": 1.73
  },
  "dertig_dagen": {
-  "tips": 139,
-  "gewonnen": 69,
-  "verloren": 70,
-  "raak": 50,
-  "winst_eenheden": -24.61,
-  "rendement": -17.7,
-  "gem_odd": 1.7
+  "tips": 141,
+  "gewonnen": 72,
+  "verloren": 69,
+  "raak": 51,
+  "winst_eenheden": -20.94,
+  "rendement": -14.9,
+  "gem_odd": 1.71
  },
  "per_markt": {
   "BTTS": {
    "totaal": {
-    "tips": 110,
-    "gewonnen": 65,
+    "tips": 111,
+    "gewonnen": 66,
     "verloren": 45,
     "raak": 59,
-    "winst_eenheden": -8.59,
-    "rendement": -7.8,
+    "winst_eenheden": -7.74,
+    "rendement": -7.0,
     "gem_odd": 1.59
    },
    "dertig_dagen": {
     "tips": 57,
-    "gewonnen": 32,
-    "verloren": 25,
-    "raak": 56,
-    "winst_eenheden": -7.63,
-    "rendement": -13.4,
-    "gem_odd": 1.56
+    "gewonnen": 33,
+    "verloren": 24,
+    "raak": 58,
+    "winst_eenheden": -5.78,
+    "rendement": -10.1,
+    "gem_odd": 1.57
    }
   },
   "Over 2.5": {
@@ -62,42 +62,42 @@
   },
   "Under 2.5": {
    "totaal": {
-    "tips": 43,
-    "gewonnen": 19,
+    "tips": 44,
+    "gewonnen": 20,
     "verloren": 24,
-    "raak": 44,
-    "winst_eenheden": -8.55,
-    "rendement": -19.9,
+    "raak": 45,
+    "winst_eenheden": -7.75,
+    "rendement": -17.6,
     "gem_odd": 1.82
    },
    "dertig_dagen": {
-    "tips": 21,
-    "gewonnen": 9,
+    "tips": 22,
+    "gewonnen": 10,
     "verloren": 12,
-    "raak": 43,
-    "winst_eenheden": -4.96,
-    "rendement": -23.6,
-    "gem_odd": 1.78
+    "raak": 45,
+    "winst_eenheden": -4.16,
+    "rendement": -18.9,
+    "gem_odd": 1.79
    }
   },
   "1X2": {
    "totaal": {
-    "tips": 79,
-    "gewonnen": 33,
-    "verloren": 46,
+    "tips": 81,
+    "gewonnen": 34,
+    "verloren": 47,
     "raak": 42,
-    "winst_eenheden": -18.08,
-    "rendement": -22.9,
+    "winst_eenheden": -18.06,
+    "rendement": -22.3,
     "gem_odd": 1.88
    },
    "dertig_dagen": {
-    "tips": 35,
-    "gewonnen": 10,
+    "tips": 36,
+    "gewonnen": 11,
     "verloren": 25,
-    "raak": 29,
-    "winst_eenheden": -16.38,
-    "rendement": -46.8,
-    "gem_odd": 1.87
+    "raak": 31,
+    "winst_eenheden": -15.36,
+    "rendement": -42.7,
+    "gem_odd": 1.88
    }
   }
  },
@@ -110,8 +110,26 @@
   "rendement": -2.8,
   "gem_odd": 1.72
  },
- "open": 7,
+ "open": 3,
  "laatste": [
+  {
+   "datum": "2026-12-20",
+   "wedstrijd": "Estrela - Maritimo",
+   "markt": "BTTS",
+   "tip": "Beide teams scoren",
+   "odd": 1.85,
+   "uitslag": "1-1",
+   "status": "gewonnen"
+  },
+  {
+   "datum": "2026-12-20",
+   "wedstrijd": "Getafe - Levante",
+   "markt": "Under 2.5",
+   "tip": "Minder dan 2.5 doelpunten",
+   "odd": 1.8,
+   "uitslag": "1-0",
+   "status": "gewonnen"
+  },
   {
    "datum": "2026-12-20",
    "wedstrijd": "GO Ahead Eagles - Ajax",
@@ -129,6 +147,24 @@
    "odd": 1.52,
    "uitslag": "1-2",
    "status": "gewonnen"
+  },
+  {
+   "datum": "2026-12-20",
+   "wedstrijd": "SC Freiburg - VfB Stuttgart",
+   "markt": "1X2",
+   "tip": "SC Freiburg wint",
+   "odd": 2.02,
+   "uitslag": "2-1",
+   "status": "gewonnen"
+  },
+  {
+   "datum": "2026-12-20",
+   "wedstrijd": "FC Vaduz - FC Lugano",
+   "markt": "1X2",
+   "tip": "FC Lugano wint",
+   "odd": 1.83,
+   "uitslag": "2-2",
+   "status": "verloren"
   },
   {
    "datum": "2026-12-20",
@@ -255,42 +291,6 @@
    "odd": 1.62,
    "uitslag": "2-0",
    "status": "verloren"
-  },
-  {
-   "datum": "2026-12-18",
-   "wedstrijd": "Waalwijk - Jong Ajax",
-   "markt": "BTTS",
-   "tip": "Beide teams scoren",
-   "odd": 1.5,
-   "uitslag": "6-1",
-   "status": "gewonnen"
-  },
-  {
-   "datum": "2026-12-18",
-   "wedstrijd": "1. FC Nürnberg - VfL Osnabrück",
-   "markt": "1X2",
-   "tip": "1. FC Nürnberg wint",
-   "odd": 1.85,
-   "uitslag": "2-2",
-   "status": "verloren"
-  },
-  {
-   "datum": "2026-12-18",
-   "wedstrijd": "Amed - Göztepe",
-   "markt": "Over 2.5",
-   "tip": "Meer dan 2.5 doelpunten",
-   "odd": 1.8,
-   "uitslag": "3-0",
-   "status": "gewonnen"
-  },
-  {
-   "datum": "2026-12-14",
-   "wedstrijd": "Hull City - Tottenham",
-   "markt": "Under 2.5",
-   "tip": "Minder dan 2.5 doelpunten",
-   "odd": 1.91,
-   "uitslag": "2-0",
-   "status": "gewonnen"
   }
  ]
 }
