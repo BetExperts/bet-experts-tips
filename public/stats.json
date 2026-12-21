@@ -1,22 +1,22 @@
 {
- "bijgewerkt": "2026-12-20T22:20:29+00:00",
+ "bijgewerkt": "2026-12-21T02:00:19+00:00",
  "sinds": "2026-10-15T08:51:56+00:00",
  "totaal": {
-  "tips": 281,
-  "gewonnen": 147,
+  "tips": 283,
+  "gewonnen": 149,
   "verloren": 134,
-  "raak": 52,
-  "winst_eenheden": -32.59,
-  "rendement": -11.6,
+  "raak": 53,
+  "winst_eenheden": -31.19,
+  "rendement": -11.0,
   "gem_odd": 1.73
  },
  "dertig_dagen": {
-  "tips": 141,
-  "gewonnen": 72,
+  "tips": 143,
+  "gewonnen": 74,
   "verloren": 69,
-  "raak": 51,
-  "winst_eenheden": -20.94,
-  "rendement": -14.9,
+  "raak": 52,
+  "winst_eenheden": -19.54,
+  "rendement": -13.7,
   "gem_odd": 1.71
  },
  "per_markt": {
@@ -42,42 +42,42 @@
   },
   "Over 2.5": {
    "totaal": {
-    "tips": 45,
-    "gewonnen": 27,
+    "tips": 46,
+    "gewonnen": 28,
     "verloren": 18,
-    "raak": 60,
-    "winst_eenheden": 0.96,
-    "rendement": 2.1,
+    "raak": 61,
+    "winst_eenheden": 1.66,
+    "rendement": 3.6,
     "gem_odd": 1.72
    },
    "dertig_dagen": {
-    "tips": 26,
-    "gewonnen": 18,
+    "tips": 27,
+    "gewonnen": 19,
     "verloren": 8,
-    "raak": 69,
-    "winst_eenheden": 4.36,
-    "rendement": 16.8,
+    "raak": 70,
+    "winst_eenheden": 5.06,
+    "rendement": 18.7,
     "gem_odd": 1.71
    }
   },
   "Under 2.5": {
    "totaal": {
-    "tips": 44,
-    "gewonnen": 20,
+    "tips": 45,
+    "gewonnen": 21,
     "verloren": 24,
-    "raak": 45,
-    "winst_eenheden": -7.75,
-    "rendement": -17.6,
+    "raak": 47,
+    "winst_eenheden": -7.05,
+    "rendement": -15.7,
     "gem_odd": 1.82
    },
    "dertig_dagen": {
-    "tips": 22,
-    "gewonnen": 10,
+    "tips": 23,
+    "gewonnen": 11,
     "verloren": 12,
-    "raak": 45,
-    "winst_eenheden": -4.16,
-    "rendement": -18.9,
-    "gem_odd": 1.79
+    "raak": 48,
+    "winst_eenheden": -3.46,
+    "rendement": -15.0,
+    "gem_odd": 1.78
    }
   },
   "1X2": {
@@ -102,16 +102,34 @@
   }
  },
  "tip_van_de_dag": {
-  "tips": 47,
-  "gewonnen": 27,
+  "tips": 48,
+  "gewonnen": 28,
   "verloren": 20,
-  "raak": 57,
-  "winst_eenheden": -1.31,
-  "rendement": -2.8,
+  "raak": 58,
+  "winst_eenheden": -0.61,
+  "rendement": -1.3,
   "gem_odd": 1.72
  },
- "open": 3,
+ "open": 1,
  "laatste": [
+  {
+   "datum": "2026-12-20",
+   "wedstrijd": "Santa Clara - Vitória SC",
+   "markt": "Under 2.5",
+   "tip": "Minder dan 2.5 doelpunten",
+   "odd": 1.7,
+   "uitslag": "1-1",
+   "status": "gewonnen"
+  },
+  {
+   "datum": "2026-12-20",
+   "wedstrijd": "KVC Westerlo - Gent",
+   "markt": "Over 2.5",
+   "tip": "Meer dan 2.5 doelpunten",
+   "odd": 1.7,
+   "uitslag": "3-2",
+   "status": "gewonnen"
+  },
   {
    "datum": "2026-12-20",
    "wedstrijd": "Estrela - Maritimo",
@@ -272,24 +290,6 @@
    "tip": "SV Elversberg wint",
    "odd": 1.89,
    "uitslag": "1-1",
-   "status": "verloren"
-  },
-  {
-   "datum": "2026-12-18",
-   "wedstrijd": "Lecce - Inter",
-   "markt": "Over 2.5",
-   "tip": "Meer dan 2.5 doelpunten",
-   "odd": 1.5,
-   "uitslag": "1-5",
-   "status": "gewonnen"
-  },
-  {
-   "datum": "2026-12-18",
-   "wedstrijd": "Telstar - Willem II",
-   "markt": "BTTS",
-   "tip": "Beide teams scoren",
-   "odd": 1.62,
-   "uitslag": "2-0",
    "status": "verloren"
   }
  ]
