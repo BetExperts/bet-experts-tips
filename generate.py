@@ -22,7 +22,7 @@ import tp_webflow as WF
 import tp_results as R
 import tp_select as SEL
 from tp_model import League
-from tp_config import LEAGUES, WEBFLOW_TOKEN
+from tp_config import LEAGUES, WEBFLOW_TOKEN, BOOKMAKER_REF
 
 NL = ZoneInfo("Europe/Amsterdam")
 _DATE_RE = re.compile(r"(\d{4}-\d{2}-\d{2})$")
@@ -114,13 +114,15 @@ def main():
                 lam = None
         if not lam:
             zonder += 1; continue
-        fair, nb = odds.market_fair(th["name"], ta["name"])
+        aftrap = fx["fixture"]["date"]
+        fair, nb = odds.market_fair(th["name"], ta["name"], aftrap)
+        odd_van = lambda h, a, key, ko=aftrap: odds.odds_for(h, a, key, ko)      # alleen odds van déze wedstrijd
         dag = fx["fixture"]["date"][:10]
-        b = SEL.btts_basis(th["name"], ta["name"], lam, fair, nb, odds.odds_for)
+        b = SEL.btts_basis(th["name"], ta["name"], lam, fair, nb, odd_van)
         if b:
             basis.append({"slug": slug, "fx": fx, "fid": str(fx["fixture"]["id"]), "dag": dag, "markt": "BTTS",
                           "t": b, "lg": lg})
-        t = SEL.beste_tip(th["name"], ta["name"], lam, fair, nb, odds.odds_for)
+        t = SEL.beste_tip(th["name"], ta["name"], lam, fair, nb, odd_van)
         if not t:
             continue
         kand.append({"slug": slug, "fx": fx, "fid": str(fx["fixture"]["id"]), "dag": dag, "markt": t["markt"],
@@ -180,10 +182,12 @@ def main():
     if not a.dry:
         # behouden tips: alleen de odd verversen (CMS + trackrecord)
         for s, e in behouden.items():
-            od = odds.odds_for(*e["wedstrijd"].split(" - ", 1), e["pick"]) if " - " in e["wedstrijd"] else None
+            od = odds.odds_for(*e["wedstrijd"].split(" - ", 1), e["pick"], e["aftrap"]) if " - " in e["wedstrijd"] else None
             if od:
                 try:
                     WF.update_item(state[s], {"beste-odd": f'{od["best"]:.2f}', "beste-odd-bookmaker": od["bookmaker"],
+                                              # koppeling mee verversen: die bepaalt logo + link (liep achter tot 25-12-2026)
+                                              "bookmaker": BOOKMAKER_REF.get(od.get("key")),
                                               "odds-bijgewerkt": now.isoformat()}, live=live)
                     e["odd_laatst"] = od["best"]; e["bijgewerkt"] = now.isoformat(timespec="seconds")
                 except Exception as ex:

@@ -1,8 +1,9 @@
 # -*- coding: utf-8 -*-
 """Haalt live NL-odds op uit de eigen tubeemate-feed en bindt de beste odd aan een pick."""
 import re, time, requests
+from datetime import datetime, timezone
 from tp_config import TUBE_URL, TUBE_HEADERS, FEEDS, BOOKMAKERS
-from tp_api import team_match
+from tp_api import team_match, norm
 
 S = requests.Session()
 _CACHE = {}   # bm -> [events]
@@ -30,6 +31,40 @@ def load_all():
                       if not (is_youth(ev.get("home")) or is_youth(ev.get("away")))]
     return sum(len(v) for v in _CACHE.values())
 
+# Zelfde duel in een ander toernooi of een naamgenoot: tot 25-12-2026 pakte de agent de eerste treffer op naam. Zo kreeg
+# Exeter City - Newport County de odd van Norwich City - Derby County, en Bolton - Burnley die van hun bekerduel.
+MAX_VERSCHIL = 3 * 3600     # seconden tussen onze aftrap en die in de feed
+_ALGEMEEN = {"city", "county", "united", "town", "rovers", "athletic", "wanderers", "albion", "club"}
+
+def _tijd(s):
+    try:
+        d = datetime.fromisoformat(str(s).strip().replace(" ", "T").replace("Z", "+00:00"))
+        return (d if d.tzinfo else d.replace(tzinfo=timezone.utc)).timestamp()
+    except ValueError:
+        return None
+
+def _naam(a, b):
+    """3 = gelijk, 2 = de een zit in de ander, 1 = eerste of laatste woord gelijk, 0 = geen match."""
+    if not team_match(a, b): return 0
+    na, nb = norm(a), norm(b)
+    if na == nb: return 3
+    if len(na) > 3 and len(nb) > 3 and (na in nb or nb in na): return 2
+    if norm(a.split(" ")[0]) == norm(b.split(" ")[0]): return 1
+    return 0 if a.split(" ")[-1].lower() in _ALGEMEEN else 1
+
+def zoek(events, home, away, aftrap=None):
+    """Het event van precies deze wedstrijd: aftrap binnen 3 uur, daarna de beste naam. None = niet gevonden."""
+    ko = _tijd(aftrap) if aftrap else None; best = None
+    for ev in events:
+        h, a = _naam(ev.get("home", ""), home), _naam(ev.get("away", ""), away)
+        if not h or not a: continue
+        t = _tijd(ev.get("date"))
+        verschil = abs(t - ko) if t and ko else 0
+        if verschil > MAX_VERSCHIL: continue
+        score = (h + a, -verschil)
+        if best is None or score > best[0]: best = (score, ev)
+    return best[1] if best else None
+
 def _outcome(ev, market, pick):
     mk = (ev.get("markets") or {}).get(market)
     if not mk: return None
@@ -51,21 +86,19 @@ def _outcome(ev, market, pick):
 _MARKET = {"btts_yes": "btts", "over25": "over_under_2.5", "under25": "over_under_2.5",
            "home": "1x2", "away": "1x2"}
 
-def odds_for(home, away, odds_key):
+def odds_for(home, away, odds_key, aftrap=None):
     """Return beste odd (+ bookmaker/link/all) voor deze pick, o.b.v. odds_key."""
     market = _MARKET.get(odds_key)
     if not market: return None
     pick = odds_key
     rows = []
     for bm, events in _CACHE.items():
-        for ev in events:
-            if team_match(ev.get("home", ""), home) and team_match(ev.get("away", ""), away):
-                odd = _outcome(ev, market, pick)
-                if odd:
-                    # eigen affiliatelink heeft voorrang op de kale feed-url
-                    link = BOOKMAKERS.get(bm, {}).get("link") or ev.get("affiliate_url", "")
-                    rows.append((BOOKMAKERS.get(bm, {}).get("name", bm), odd, link, bm))
-                break
+        ev = zoek(events, home, away, aftrap)
+        odd = _outcome(ev, market, pick) if ev else None
+        if odd:
+            # eigen affiliatelink heeft voorrang op de kale feed-url
+            link = BOOKMAKERS.get(bm, {}).get("link") or ev.get("affiliate_url", "")
+            rows.append((BOOKMAKERS.get(bm, {}).get("name", bm), odd, link, bm))
     if not rows: return None
     rows.sort(key=lambda x: -x[1])
     best_name, best_odd, best_link, best_key = rows[0]
@@ -101,21 +134,21 @@ _SETS = {"1x2": ("home", "draw", "away"), "btts": ("btts_yes", "btts_no"),
          "over_under_2.5": ("over25", "under25")}
 
 
-def market_fair(home, away):
+def market_fair(home, away, aftrap=None):
     """Eerlijke kansen volgens de markt: per bookmaker de marge eruit (1/odd genormaliseerd),
     daarna het gemiddelde over alle bookmakers met een complete markt. {key: kans} + aantal books."""
     acc = {}; n = {}
     for bm, events in _CACHE.items():
-        for ev in events:
-            if team_match(ev.get("home", ""), home) and team_match(ev.get("away", ""), away):
-                for market, keys in _SETS.items():
-                    o = _all_outcomes(ev, market, home, away)
-                    if not all(k in o for k in keys):
-                        continue
-                    inv = {k: 1 / o[k] for k in keys}; s = sum(inv.values())
-                    if not (1.0 <= s <= 1.25):            # onzin-marge (verkeerde koppeling) overslaan
-                        continue
-                    for k in keys:
-                        acc[k] = acc.get(k, 0) + inv[k] / s; n[k] = n.get(k, 0) + 1
-                break
+        ev = zoek(events, home, away, aftrap)
+        if not ev:
+            continue
+        for market, keys in _SETS.items():
+            o = _all_outcomes(ev, market, home, away)
+            if not all(k in o for k in keys):
+                continue
+            inv = {k: 1 / o[k] for k in keys}; s = sum(inv.values())
+            if not (1.0 <= s <= 1.25):            # onzin-marge (verkeerde koppeling) overslaan
+                continue
+            for k in keys:
+                acc[k] = acc.get(k, 0) + inv[k] / s; n[k] = n.get(k, 0) + 1
     return {k: acc[k] / n[k] for k in acc}, (min(n.values()) if n else 0)
