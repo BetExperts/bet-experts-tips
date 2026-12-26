@@ -6141,8 +6141,8 @@
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-12-24T14:14:18+00:00",
   "status": "open",
-  "odd_laatst": 1.6,
-  "bijgewerkt": "2026-12-26T13:36:21+00:00"
+  "odd_laatst": 1.62,
+  "bijgewerkt": "2026-12-26T19:30:30+00:00"
  },
  "btts-kv-mechelen-zulte-waregem-2026-12-27": {
   "fid": "1558721",
@@ -6161,7 +6161,7 @@
   "gepubliceerd": "2026-12-24T14:14:19+00:00",
   "status": "open",
   "odd_laatst": 1.62,
-  "bijgewerkt": "2026-12-26T13:36:21+00:00"
+  "bijgewerkt": "2026-12-26T19:30:30+00:00"
  },
  "1x2-ipswich-brentford-2026-12-26": {
   "fid": "1557533",
@@ -6200,8 +6200,8 @@
   "tip_van_de_dag": true,
   "gepubliceerd": "2026-12-26T13:36:57+00:00",
   "status": "open",
-  "odd_laatst": 1.78,
-  "bijgewerkt": "2026-12-26T13:36:57+00:00"
+  "odd_laatst": 1.76,
+  "bijgewerkt": "2026-12-26T19:30:30+00:00"
  },
  "btts-benfica-sporting-cp-2026-12-29": {
   "fid": "1575581",
@@ -6219,8 +6219,8 @@
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-12-26T13:36:58+00:00",
   "status": "open",
-  "odd_laatst": 1.53,
-  "bijgewerkt": "2026-12-26T13:36:58+00:00"
+  "odd_laatst": 1.54,
+  "bijgewerkt": "2026-12-26T19:30:30+00:00"
  },
  "btts-southampton-west-ham-2026-12-29": {
   "fid": "1563366",
@@ -6239,6 +6239,63 @@
   "gepubliceerd": "2026-12-26T13:36:59+00:00",
   "status": "open",
   "odd_laatst": 1.5,
-  "bijgewerkt": "2026-12-26T13:36:59+00:00"
+  "bijgewerkt": "2026-12-26T19:30:30+00:00"
+ },
+ "btts-newcastle-manchester-city-2026-12-26": {
+  "fid": "1557535",
+  "markt": "BTTS",
+  "pick": "btts_yes",
+  "tip": "Beide teams scoren",
+  "wedstrijd": "Newcastle - Manchester City",
+  "competitie": "Premier League",
+  "aftrap": "2026-12-26T20:00:00+00:00",
+  "odd_publicatie": 1.56,
+  "bookmaker": "711",
+  "kans": 0.6232,
+  "kans_markt": 0.6155,
+  "edge": -0.0278,
+  "tip_van_de_dag": false,
+  "gepubliceerd": "2026-12-26T19:31:27+00:00",
+  "status": "open",
+  "odd_laatst": 1.56,
+  "bijgewerkt": "2026-12-26T19:31:27+00:00"
+ },
+ "btts-raal-la-louviere-sk-beveren-2026-12-26": {
+  "fid": "1558723",
+  "markt": "BTTS",
+  "pick": "btts_yes",
+  "tip": "Beide teams scoren",
+  "wedstrijd": "RAAL La Louvière - SK Beveren",
+  "competitie": "Jupiler Pro League",
+  "aftrap": "2026-12-26T19:45:00+00:00",
+  "odd_publicatie": 1.62,
+  "bookmaker": "Bet365",
+  "kans": 0.5927,
+  "kans_markt": 0.5884,
+  "edge": -0.0398,
+  "tip_van_de_dag": false,
+  "gepubliceerd": "2026-12-26T19:31:28+00:00",
+  "status": "open",
+  "odd_laatst": 1.62,
+  "bijgewerkt": "2026-12-26T19:31:28+00:00"
+ },
+ "1x2-newport-county-shrewsbury-2026-12-29": {
+  "fid": "1563940",
+  "markt": "1X2",
+  "pick": "home",
+  "tip": "Newport County wint",
+  "wedstrijd": "Newport County - Shrewsbury",
+  "competitie": "League Two",
+  "aftrap": "2026-12-29T19:45:00+00:00",
+  "odd_publicatie": 2.08,
+  "bookmaker": "Circus",
+  "kans": 0.5016,
+  "kans_markt": 0.4536,
+  "edge": 0.0432,
+  "tip_van_de_dag": false,
+  "gepubliceerd": "2026-12-26T19:31:29+00:00",
+  "status": "open",
+  "odd_laatst": 2.08,
+  "bijgewerkt": "2026-12-26T19:31:29+00:00"
  }
 }
