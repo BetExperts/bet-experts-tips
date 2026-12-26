@@ -6016,9 +6016,11 @@
   "edge": 0.1269,
   "tip_van_de_dag": true,
   "gepubliceerd": "2026-12-23T14:16:31+00:00",
-  "status": "open",
+  "status": "gewonnen",
   "odd_laatst": 1.68,
-  "bijgewerkt": "2026-12-26T13:36:21+00:00"
+  "bijgewerkt": "2026-12-26T13:36:21+00:00",
+  "eindstand": "0-2",
+  "afgesloten": "2026-12-26T18:03:25+00:00"
  },
  "over-2-5-bolton-burnley-2026-12-26": {
   "fid": "1563348",
@@ -6035,9 +6037,11 @@
   "edge": 0.0304,
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-12-23T14:16:39+00:00",
-  "status": "open",
+  "status": "gewonnen",
   "odd_laatst": 1.63,
-  "bijgewerkt": "2026-12-25T20:43:02+00:00"
+  "bijgewerkt": "2026-12-25T20:43:02+00:00",
+  "eindstand": "2-1",
+  "afgesloten": "2026-12-26T18:03:25+00:00"
  },
  "btts-west-ham-norwich-2026-12-26": {
   "fid": "1563357",
@@ -6054,9 +6058,11 @@
   "edge": 0.0093,
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-12-23T14:16:49+00:00",
-  "status": "open",
+  "status": "gewonnen",
   "odd_laatst": 1.67,
-  "bijgewerkt": "2026-12-26T13:36:21+00:00"
+  "bijgewerkt": "2026-12-26T13:36:21+00:00",
+  "eindstand": "1-1",
+  "afgesloten": "2026-12-26T18:03:25+00:00"
  },
  "btts-oh-leuven-kvc-westerlo-2026-12-26": {
   "fid": "1558722",
@@ -6092,9 +6098,11 @@
   "edge": 0.0429,
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-12-23T20:49:13+00:00",
-  "status": "open",
+  "status": "verloren",
   "odd_laatst": 2.01,
-  "bijgewerkt": "2026-12-26T13:36:21+00:00"
+  "bijgewerkt": "2026-12-26T13:36:21+00:00",
+  "eindstand": "1-3",
+  "afgesloten": "2026-12-26T18:03:25+00:00"
  },
  "1x2-fulham-brighton-2026-12-26": {
   "fid": "1557531",
@@ -6111,9 +6119,11 @@
   "edge": 0.0323,
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-12-23T20:49:15+00:00",
-  "status": "open",
+  "status": "gewonnen",
   "odd_laatst": 1.87,
-  "bijgewerkt": "2026-12-26T13:36:21+00:00"
+  "bijgewerkt": "2026-12-26T13:36:21+00:00",
+  "eindstand": "0-4",
+  "afgesloten": "2026-12-26T18:03:25+00:00"
  },
  "btts-coventry-chelsea-2026-12-27": {
   "fid": "1557528",
@@ -6168,9 +6178,11 @@
   "edge": 0.0334,
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-12-26T13:36:56+00:00",
-  "status": "open",
+  "status": "verloren",
   "odd_laatst": 1.78,
-  "bijgewerkt": "2026-12-26T13:36:56+00:00"
+  "bijgewerkt": "2026-12-26T13:36:56+00:00",
+  "eindstand": "0-0",
+  "afgesloten": "2026-12-26T18:03:25+00:00"
  },
  "under-2-5-hull-city-leeds-2026-12-29": {
   "fid": "1557542",
