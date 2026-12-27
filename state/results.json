@@ -6143,8 +6143,8 @@
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-12-24T14:14:18+00:00",
   "status": "open",
-  "odd_laatst": 1.62,
-  "bijgewerkt": "2026-12-26T19:30:30+00:00"
+  "odd_laatst": 1.71,
+  "bijgewerkt": "2026-12-27T13:49:03+00:00"
  },
  "btts-kv-mechelen-zulte-waregem-2026-12-27": {
   "fid": "1558721",
@@ -6162,8 +6162,8 @@
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-12-24T14:14:19+00:00",
   "status": "open",
-  "odd_laatst": 1.62,
-  "bijgewerkt": "2026-12-26T19:30:30+00:00"
+  "odd_laatst": 1.7,
+  "bijgewerkt": "2026-12-27T13:49:03+00:00"
  },
  "1x2-ipswich-brentford-2026-12-26": {
   "fid": "1557533",
@@ -6202,8 +6202,8 @@
   "tip_van_de_dag": true,
   "gepubliceerd": "2026-12-26T13:36:57+00:00",
   "status": "open",
-  "odd_laatst": 1.76,
-  "bijgewerkt": "2026-12-26T19:30:30+00:00"
+  "odd_laatst": 1.75,
+  "bijgewerkt": "2026-12-27T13:49:03+00:00"
  },
  "btts-benfica-sporting-cp-2026-12-29": {
   "fid": "1575581",
@@ -6221,8 +6221,8 @@
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-12-26T13:36:58+00:00",
   "status": "open",
-  "odd_laatst": 1.54,
-  "bijgewerkt": "2026-12-26T19:30:30+00:00"
+  "odd_laatst": 1.55,
+  "bijgewerkt": "2026-12-27T13:49:03+00:00"
  },
  "btts-southampton-west-ham-2026-12-29": {
   "fid": "1563366",
@@ -6241,7 +6241,7 @@
   "gepubliceerd": "2026-12-26T13:36:59+00:00",
   "status": "open",
   "odd_laatst": 1.5,
-  "bijgewerkt": "2026-12-26T19:30:30+00:00"
+  "bijgewerkt": "2026-12-27T13:49:03+00:00"
  },
  "btts-newcastle-manchester-city-2026-12-26": {
   "fid": "1557535",
@@ -6302,6 +6302,44 @@
   "gepubliceerd": "2026-12-26T19:31:29+00:00",
   "status": "open",
   "odd_laatst": 2.08,
-  "bijgewerkt": "2026-12-26T19:31:29+00:00"
+  "bijgewerkt": "2026-12-27T13:49:03+00:00"
+ },
+ "btts-ipswich-chelsea-2026-12-30": {
+  "fid": "1557543",
+  "markt": "BTTS",
+  "pick": "btts_yes",
+  "tip": "Beide teams scoren",
+  "wedstrijd": "Ipswich - Chelsea",
+  "competitie": "Premier League",
+  "aftrap": "2026-12-30T20:15:00+00:00",
+  "odd_publicatie": 1.62,
+  "bookmaker": "Bet365",
+  "kans": 0.6239,
+  "kans_markt": 0.5898,
+  "edge": 0.0106,
+  "tip_van_de_dag": false,
+  "gepubliceerd": "2026-12-27T13:49:35+00:00",
+  "status": "open",
+  "odd_laatst": 1.62,
+  "bijgewerkt": "2026-12-27T13:49:35+00:00"
+ },
+ "btts-crystal-palace-bournemouth-2026-12-30": {
+  "fid": "1557539",
+  "markt": "BTTS",
+  "pick": "btts_yes",
+  "tip": "Beide teams scoren",
+  "wedstrijd": "Crystal Palace - Bournemouth",
+  "competitie": "Premier League",
+  "aftrap": "2026-12-30T19:30:00+00:00",
+  "odd_publicatie": 1.62,
+  "bookmaker": "StarCasino",
+  "kans": 0.6044,
+  "kans_markt": 0.5865,
+  "edge": -0.0208,
+  "tip_van_de_dag": false,
+  "gepubliceerd": "2026-12-27T13:49:38+00:00",
+  "status": "open",
+  "odd_laatst": 1.62,
+  "bijgewerkt": "2026-12-27T13:49:38+00:00"
  }
 }
