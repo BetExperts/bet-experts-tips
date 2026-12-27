@@ -1,42 +1,42 @@
 {
- "bijgewerkt": "2026-12-27T19:54:45+00:00",
+ "bijgewerkt": "2026-12-27T20:39:05+00:00",
  "sinds": "2026-10-15T08:51:56+00:00",
  "totaal": {
-  "tips": 293,
-  "gewonnen": 154,
+  "tips": 295,
+  "gewonnen": 156,
   "verloren": 139,
   "raak": 53,
-  "winst_eenheden": -32.5,
-  "rendement": -11.1,
+  "winst_eenheden": -31.31,
+  "rendement": -10.6,
   "gem_odd": 1.73
  },
  "dertig_dagen": {
-  "tips": 120,
-  "gewonnen": 64,
-  "verloren": 56,
-  "raak": 53,
-  "winst_eenheden": -12.41,
-  "rendement": -10.3,
+  "tips": 121,
+  "gewonnen": 66,
+  "verloren": 55,
+  "raak": 55,
+  "winst_eenheden": -10.22,
+  "rendement": -8.4,
   "gem_odd": 1.71
  },
  "per_markt": {
   "BTTS": {
    "totaal": {
-    "tips": 115,
-    "gewonnen": 68,
+    "tips": 117,
+    "gewonnen": 70,
     "verloren": 47,
-    "raak": 59,
-    "winst_eenheden": -8.56,
-    "rendement": -7.4,
+    "raak": 60,
+    "winst_eenheden": -7.37,
+    "rendement": -6.3,
     "gem_odd": 1.59
    },
    "dertig_dagen": {
-    "tips": 46,
-    "gewonnen": 28,
+    "tips": 48,
+    "gewonnen": 30,
     "verloren": 18,
-    "raak": 61,
-    "winst_eenheden": -2.36,
-    "rendement": -5.1,
+    "raak": 62,
+    "winst_eenheden": -1.17,
+    "rendement": -2.4,
     "gem_odd": 1.58
    }
   },
@@ -91,13 +91,13 @@
     "gem_odd": 1.89
    },
    "dertig_dagen": {
-    "tips": 31,
+    "tips": 30,
     "gewonnen": 9,
-    "verloren": 22,
-    "raak": 29,
-    "winst_eenheden": -13.65,
-    "rendement": -44.0,
-    "gem_odd": 1.89
+    "verloren": 21,
+    "raak": 30,
+    "winst_eenheden": -12.65,
+    "rendement": -42.2,
+    "gem_odd": 1.88
    }
   }
  },
@@ -110,8 +110,26 @@
   "rendement": -1.5,
   "gem_odd": 1.72
  },
- "open": 8,
+ "open": 6,
  "laatste": [
+  {
+   "datum": "2026-12-27",
+   "wedstrijd": "KV Mechelen - Zulte Waregem",
+   "markt": "BTTS",
+   "tip": "Beide teams scoren",
+   "odd": 1.62,
+   "uitslag": "2-1",
+   "status": "gewonnen"
+  },
+  {
+   "datum": "2026-12-27",
+   "wedstrijd": "Coventry - Chelsea",
+   "markt": "BTTS",
+   "tip": "Beide teams scoren",
+   "odd": 1.57,
+   "uitslag": "1-3",
+   "status": "gewonnen"
+  },
   {
    "datum": "2026-12-26",
    "wedstrijd": "Newcastle - Manchester City",
@@ -272,24 +290,6 @@
    "tip": "FC Lugano wint",
    "odd": 1.83,
    "uitslag": "2-2",
-   "status": "verloren"
-  },
-  {
-   "datum": "2026-12-20",
-   "wedstrijd": "1. FC Heidenheim - Eintracht Braunschweig",
-   "markt": "BTTS",
-   "tip": "Beide teams scoren",
-   "odd": 1.5,
-   "uitslag": "3-2",
-   "status": "gewonnen"
-  },
-  {
-   "datum": "2026-12-19",
-   "wedstrijd": "Utrecht - Heerenveen",
-   "markt": "Over 2.5",
-   "tip": "Meer dan 2.5 doelpunten",
-   "odd": 1.63,
-   "uitslag": "0-0",
    "status": "verloren"
   }
  ]
