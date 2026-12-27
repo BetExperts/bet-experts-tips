@@ -1,42 +1,42 @@
 {
- "bijgewerkt": "2026-12-26T21:46:00+00:00",
+ "bijgewerkt": "2026-12-27T01:28:57+00:00",
  "sinds": "2026-10-15T08:51:56+00:00",
  "totaal": {
-  "tips": 292,
-  "gewonnen": 153,
+  "tips": 293,
+  "gewonnen": 154,
   "verloren": 139,
-  "raak": 52,
-  "winst_eenheden": -33.06,
-  "rendement": -11.3,
+  "raak": 53,
+  "winst_eenheden": -32.5,
+  "rendement": -11.1,
   "gem_odd": 1.73
  },
  "dertig_dagen": {
-  "tips": 124,
-  "gewonnen": 66,
+  "tips": 125,
+  "gewonnen": 67,
   "verloren": 58,
-  "raak": 53,
-  "winst_eenheden": -12.91,
-  "rendement": -10.4,
+  "raak": 54,
+  "winst_eenheden": -12.35,
+  "rendement": -9.9,
   "gem_odd": 1.72
  },
  "per_markt": {
   "BTTS": {
    "totaal": {
-    "tips": 114,
-    "gewonnen": 67,
+    "tips": 115,
+    "gewonnen": 68,
     "verloren": 47,
     "raak": 59,
-    "winst_eenheden": -9.12,
-    "rendement": -8.0,
+    "winst_eenheden": -8.56,
+    "rendement": -7.4,
     "gem_odd": 1.59
    },
    "dertig_dagen": {
-    "tips": 47,
-    "gewonnen": 29,
+    "tips": 48,
+    "gewonnen": 30,
     "verloren": 18,
     "raak": 62,
-    "winst_eenheden": -1.81,
-    "rendement": -3.9,
+    "winst_eenheden": -1.25,
+    "rendement": -2.6,
     "gem_odd": 1.58
    }
   },
@@ -110,8 +110,17 @@
   "rendement": -1.5,
   "gem_odd": 1.72
  },
- "open": 7,
+ "open": 6,
  "laatste": [
+  {
+   "datum": "2026-12-26",
+   "wedstrijd": "Newcastle - Manchester City",
+   "markt": "BTTS",
+   "tip": "Beide teams scoren",
+   "odd": 1.56,
+   "uitslag": "1-2",
+   "status": "gewonnen"
+  },
   {
    "datum": "2026-12-26",
    "wedstrijd": "RAAL La Louvière - SK Beveren",
@@ -282,15 +291,6 @@
    "odd": 1.63,
    "uitslag": "0-0",
    "status": "verloren"
-  },
-  {
-   "datum": "2026-12-19",
-   "wedstrijd": "Almeria - Valladolid",
-   "markt": "Over 2.5",
-   "tip": "Meer dan 2.5 doelpunten",
-   "odd": 1.85,
-   "uitslag": "1-3",
-   "status": "gewonnen"
   }
  ]
 }
