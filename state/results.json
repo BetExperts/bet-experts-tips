@@ -6207,7 +6207,7 @@
   "gepubliceerd": "2026-12-26T13:36:57+00:00",
   "status": "open",
   "odd_laatst": 1.78,
-  "bijgewerkt": "2026-12-28T17:05:54+00:00"
+  "bijgewerkt": "2026-12-29T00:14:44+00:00"
  },
  "btts-benfica-sporting-cp-2026-12-29": {
   "fid": "1575581",
@@ -6225,8 +6225,8 @@
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-12-26T13:36:58+00:00",
   "status": "open",
-  "odd_laatst": 1.62,
-  "bijgewerkt": "2026-12-28T17:05:54+00:00"
+  "odd_laatst": 1.57,
+  "bijgewerkt": "2026-12-29T00:14:44+00:00"
  },
  "btts-southampton-west-ham-2026-12-29": {
   "fid": "1563366",
@@ -6245,7 +6245,7 @@
   "gepubliceerd": "2026-12-26T13:36:59+00:00",
   "status": "open",
   "odd_laatst": 1.5,
-  "bijgewerkt": "2026-12-28T17:05:54+00:00"
+  "bijgewerkt": "2026-12-29T00:14:44+00:00"
  },
  "btts-newcastle-manchester-city-2026-12-26": {
   "fid": "1557535",
@@ -6306,7 +6306,7 @@
   "gepubliceerd": "2026-12-26T19:31:29+00:00",
   "status": "open",
   "odd_laatst": 2.0,
-  "bijgewerkt": "2026-12-28T17:05:54+00:00"
+  "bijgewerkt": "2026-12-29T00:14:44+00:00"
  },
  "btts-ipswich-chelsea-2026-12-30": {
   "fid": "1557543",
@@ -6324,8 +6324,8 @@
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-12-27T13:49:35+00:00",
   "status": "open",
-  "odd_laatst": 1.64,
-  "bijgewerkt": "2026-12-28T17:05:54+00:00"
+  "odd_laatst": 1.71,
+  "bijgewerkt": "2026-12-29T00:14:44+00:00"
  },
  "btts-crystal-palace-bournemouth-2026-12-30": {
   "fid": "1557539",
@@ -6343,8 +6343,8 @@
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-12-27T13:49:38+00:00",
   "status": "open",
-  "odd_laatst": 1.57,
-  "bijgewerkt": "2026-12-28T17:05:54+00:00"
+  "odd_laatst": 1.6,
+  "bijgewerkt": "2026-12-29T00:14:44+00:00"
  },
  "under-2-5-gil-vicente-arouca-2026-12-28": {
   "fid": "1575585",
@@ -6381,7 +6381,64 @@
   "tip_van_de_dag": true,
   "gepubliceerd": "2026-12-28T17:06:46+00:00",
   "status": "open",
-  "odd_laatst": 1.83,
-  "bijgewerkt": "2026-12-28T17:06:46+00:00"
+  "odd_laatst": 1.78,
+  "bijgewerkt": "2026-12-29T00:14:44+00:00"
+ },
+ "1x2-accrington-st-shrewsbury-2027-01-01": {
+  "fid": "1563947",
+  "markt": "1X2",
+  "pick": "home",
+  "tip": "Accrington ST wint",
+  "wedstrijd": "Accrington ST - Shrewsbury",
+  "competitie": "League Two",
+  "aftrap": "2027-01-01T15:00:00+00:00",
+  "odd_publicatie": 2.14,
+  "bookmaker": "711",
+  "kans": 0.5014,
+  "kans_markt": 0.4533,
+  "edge": 0.0731,
+  "tip_van_de_dag": false,
+  "gepubliceerd": "2026-12-29T00:15:15+00:00",
+  "status": "open",
+  "odd_laatst": 2.14,
+  "bijgewerkt": "2026-12-29T00:15:15+00:00"
+ },
+ "btts-reading-milton-keynes-dons-2027-01-01": {
+  "fid": "1564506",
+  "markt": "BTTS",
+  "pick": "btts_yes",
+  "tip": "Beide teams scoren",
+  "wedstrijd": "Reading - Milton Keynes Dons",
+  "competitie": "League One",
+  "aftrap": "2027-01-01T15:00:00+00:00",
+  "odd_publicatie": 1.62,
+  "bookmaker": "Bet365",
+  "kans": 0.6057,
+  "kans_markt": 0.5797,
+  "edge": -0.0187,
+  "tip_van_de_dag": false,
+  "gepubliceerd": "2026-12-29T00:15:16+00:00",
+  "status": "open",
+  "odd_laatst": 1.62,
+  "bijgewerkt": "2026-12-29T00:15:16+00:00"
+ },
+ "btts-wycombe-leicester-2027-01-01": {
+  "fid": "1564510",
+  "markt": "BTTS",
+  "pick": "btts_yes",
+  "tip": "Beide teams scoren",
+  "wedstrijd": "Wycombe - Leicester",
+  "competitie": "League One",
+  "aftrap": "2027-01-01T15:00:00+00:00",
+  "odd_publicatie": 1.52,
+  "bookmaker": "StarCasino",
+  "kans": 0.6344,
+  "kans_markt": 0.619,
+  "edge": -0.0356,
+  "tip_van_de_dag": false,
+  "gepubliceerd": "2026-12-29T00:15:19+00:00",
+  "status": "open",
+  "odd_laatst": 1.52,
+  "bijgewerkt": "2026-12-29T00:15:19+00:00"
  }
 }
