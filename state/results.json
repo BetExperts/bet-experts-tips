@@ -6325,7 +6325,7 @@
   "gepubliceerd": "2026-12-27T13:49:35+00:00",
   "status": "open",
   "odd_laatst": 1.67,
-  "bijgewerkt": "2026-12-29T15:19:20+00:00"
+  "bijgewerkt": "2026-12-29T21:52:50+00:00"
  },
  "btts-crystal-palace-bournemouth-2026-12-30": {
   "fid": "1557539",
@@ -6343,8 +6343,8 @@
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-12-27T13:49:38+00:00",
   "status": "open",
-  "odd_laatst": 1.57,
-  "bijgewerkt": "2026-12-29T15:19:20+00:00"
+  "odd_laatst": 1.62,
+  "bijgewerkt": "2026-12-29T21:52:50+00:00"
  },
  "under-2-5-gil-vicente-arouca-2026-12-28": {
   "fid": "1575585",
@@ -6383,8 +6383,8 @@
   "tip_van_de_dag": true,
   "gepubliceerd": "2026-12-28T17:06:46+00:00",
   "status": "open",
-  "odd_laatst": 1.78,
-  "bijgewerkt": "2026-12-29T15:19:20+00:00"
+  "odd_laatst": 1.76,
+  "bijgewerkt": "2026-12-29T21:52:50+00:00"
  },
  "1x2-accrington-st-shrewsbury-2027-01-01": {
   "fid": "1563947",
@@ -6403,7 +6403,7 @@
   "gepubliceerd": "2026-12-29T00:15:15+00:00",
   "status": "open",
   "odd_laatst": 2.14,
-  "bijgewerkt": "2026-12-29T15:19:20+00:00"
+  "bijgewerkt": "2026-12-29T21:52:50+00:00"
  },
  "btts-reading-milton-keynes-dons-2027-01-01": {
   "fid": "1564506",
@@ -6422,7 +6422,7 @@
   "gepubliceerd": "2026-12-29T00:15:16+00:00",
   "status": "open",
   "odd_laatst": 1.62,
-  "bijgewerkt": "2026-12-29T15:19:20+00:00"
+  "bijgewerkt": "2026-12-29T21:52:50+00:00"
  },
  "btts-wycombe-leicester-2027-01-01": {
   "fid": "1564510",
@@ -6441,7 +6441,7 @@
   "gepubliceerd": "2026-12-29T00:15:19+00:00",
   "status": "open",
   "odd_laatst": 1.52,
-  "bijgewerkt": "2026-12-29T15:19:20+00:00"
+  "bijgewerkt": "2026-12-29T21:52:50+00:00"
  },
  "1x2-birmingham-cardiff-2026-12-29": {
   "fid": "1563359",
@@ -6461,5 +6461,43 @@
   "status": "open",
   "odd_laatst": 2.0,
   "bijgewerkt": "2026-12-29T15:20:00+00:00"
+ },
+ "btts-al-kholood-al-hazm-2026-12-31": {
+  "fid": "1603121",
+  "markt": "BTTS",
+  "pick": "btts_yes",
+  "tip": "Beide teams scoren",
+  "wedstrijd": "Al Kholood - Al-Hazm",
+  "competitie": "Saudi Pro League",
+  "aftrap": "2026-12-31T15:10:00+00:00",
+  "odd_publicatie": 1.62,
+  "bookmaker": "Bet365",
+  "kans": 0.6198,
+  "kans_markt": 0.5855,
+  "edge": 0.0041,
+  "tip_van_de_dag": false,
+  "gepubliceerd": "2026-12-29T21:53:08+00:00",
+  "status": "open",
+  "odd_laatst": 1.62,
+  "bijgewerkt": "2026-12-29T21:53:08+00:00"
+ },
+ "1x2-southampton-cardiff-2027-01-01": {
+  "fid": "1563378",
+  "markt": "1X2",
+  "pick": "home",
+  "tip": "Southampton wint",
+  "wedstrijd": "Southampton - Cardiff",
+  "competitie": "Championship",
+  "aftrap": "2027-01-01T15:00:00+00:00",
+  "odd_publicatie": 1.93,
+  "bookmaker": "StarCasino",
+  "kans": 0.5542,
+  "kans_markt": 0.5142,
+  "edge": 0.0697,
+  "tip_van_de_dag": true,
+  "gepubliceerd": "2026-12-29T21:53:09+00:00",
+  "status": "open",
+  "odd_laatst": 1.93,
+  "bijgewerkt": "2026-12-29T21:53:09+00:00"
  }
 }
