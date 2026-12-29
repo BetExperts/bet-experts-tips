@@ -1,22 +1,22 @@
 {
- "bijgewerkt": "2026-12-29T00:15:33+00:00",
+ "bijgewerkt": "2026-12-29T02:23:11+00:00",
  "sinds": "2026-10-15T08:51:56+00:00",
  "totaal": {
-  "tips": 295,
-  "gewonnen": 156,
+  "tips": 296,
+  "gewonnen": 157,
   "verloren": 139,
   "raak": 53,
-  "winst_eenheden": -31.31,
-  "rendement": -10.6,
+  "winst_eenheden": -30.57,
+  "rendement": -10.3,
   "gem_odd": 1.73
  },
  "dertig_dagen": {
-  "tips": 110,
-  "gewonnen": 63,
+  "tips": 111,
+  "gewonnen": 64,
   "verloren": 47,
-  "raak": 57,
-  "winst_eenheden": -4.81,
-  "rendement": -4.4,
+  "raak": 58,
+  "winst_eenheden": -4.07,
+  "rendement": -3.7,
   "gem_odd": 1.7
  },
  "per_markt": {
@@ -62,21 +62,21 @@
   },
   "Under 2.5": {
    "totaal": {
-    "tips": 46,
-    "gewonnen": 22,
+    "tips": 47,
+    "gewonnen": 23,
     "verloren": 24,
-    "raak": 48,
-    "winst_eenheden": -6.17,
-    "rendement": -13.4,
+    "raak": 49,
+    "winst_eenheden": -5.43,
+    "rendement": -11.6,
     "gem_odd": 1.82
    },
    "dertig_dagen": {
-    "tips": 18,
-    "gewonnen": 10,
+    "tips": 19,
+    "gewonnen": 11,
     "verloren": 8,
-    "raak": 56,
-    "winst_eenheden": -0.35,
-    "rendement": -1.9,
+    "raak": 58,
+    "winst_eenheden": 0.39,
+    "rendement": 2.1,
     "gem_odd": 1.76
    }
   },
@@ -102,16 +102,25 @@
   }
  },
  "tip_van_de_dag": {
-  "tips": 50,
-  "gewonnen": 29,
+  "tips": 51,
+  "gewonnen": 30,
   "verloren": 21,
-  "raak": 58,
-  "winst_eenheden": -0.73,
-  "rendement": -1.5,
+  "raak": 59,
+  "winst_eenheden": 0.01,
+  "rendement": 0.0,
   "gem_odd": 1.72
  },
- "open": 11,
+ "open": 10,
  "laatste": [
+  {
+   "datum": "2026-12-28",
+   "wedstrijd": "GIL Vicente - Arouca",
+   "markt": "Under 2.5",
+   "tip": "Minder dan 2.5 doelpunten",
+   "odd": 1.74,
+   "uitslag": "1-1",
+   "status": "gewonnen"
+  },
   {
    "datum": "2026-12-27",
    "wedstrijd": "KV Mechelen - Zulte Waregem",
@@ -282,15 +291,6 @@
    "odd": 2.02,
    "uitslag": "2-1",
    "status": "gewonnen"
-  },
-  {
-   "datum": "2026-12-20",
-   "wedstrijd": "FC Vaduz - FC Lugano",
-   "markt": "1X2",
-   "tip": "FC Lugano wint",
-   "odd": 1.83,
-   "uitslag": "2-2",
-   "status": "verloren"
   }
  ]
 }

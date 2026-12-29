@@ -6361,9 +6361,11 @@
   "edge": 0.0485,
   "tip_van_de_dag": true,
   "gepubliceerd": "2026-12-28T17:06:45+00:00",
-  "status": "open",
+  "status": "gewonnen",
   "odd_laatst": 1.74,
-  "bijgewerkt": "2026-12-28T17:06:45+00:00"
+  "bijgewerkt": "2026-12-28T17:06:45+00:00",
+  "eindstand": "1-1",
+  "afgesloten": "2026-12-29T02:23:06+00:00"
  },
  "1x2-coventry-brentford-2026-12-30": {
   "fid": "1557538",
