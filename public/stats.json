@@ -1,22 +1,22 @@
 {
- "bijgewerkt": "2026-12-30T21:30:54+00:00",
+ "bijgewerkt": "2026-12-30T22:04:00+00:00",
  "sinds": "2026-10-15T08:51:56+00:00",
  "totaal": {
-  "tips": 301,
-  "gewonnen": 158,
+  "tips": 302,
+  "gewonnen": 159,
   "verloren": 143,
-  "raak": 52,
-  "winst_eenheden": -34.04,
-  "rendement": -11.3,
+  "raak": 53,
+  "winst_eenheden": -33.21,
+  "rendement": -11.0,
   "gem_odd": 1.73
  },
  "dertig_dagen": {
-  "tips": 102,
-  "gewonnen": 56,
+  "tips": 103,
+  "gewonnen": 57,
   "verloren": 46,
   "raak": 55,
-  "winst_eenheden": -8.42,
-  "rendement": -8.3,
+  "winst_eenheden": -7.59,
+  "rendement": -7.4,
   "gem_odd": 1.71
  },
  "per_markt": {
@@ -82,36 +82,45 @@
   },
   "1X2": {
    "totaal": {
-    "tips": 86,
-    "gewonnen": 35,
+    "tips": 87,
+    "gewonnen": 36,
     "verloren": 51,
     "raak": 41,
-    "winst_eenheden": -21.1,
-    "rendement": -24.5,
+    "winst_eenheden": -20.27,
+    "rendement": -23.3,
     "gem_odd": 1.89
    },
    "dertig_dagen": {
-    "tips": 23,
-    "gewonnen": 6,
+    "tips": 24,
+    "gewonnen": 7,
     "verloren": 17,
-    "raak": 26,
-    "winst_eenheden": -11.17,
-    "rendement": -48.6,
+    "raak": 29,
+    "winst_eenheden": -10.34,
+    "rendement": -43.1,
     "gem_odd": 1.89
    }
   }
  },
  "tip_van_de_dag": {
-  "tips": 52,
-  "gewonnen": 30,
+  "tips": 53,
+  "gewonnen": 31,
   "verloren": 22,
   "raak": 58,
-  "winst_eenheden": -0.99,
-  "rendement": -1.9,
+  "winst_eenheden": -0.16,
+  "rendement": -0.3,
   "gem_odd": 1.72
  },
- "open": 13,
+ "open": 12,
  "laatste": [
+  {
+   "datum": "2026-12-30",
+   "wedstrijd": "Coventry - Brentford",
+   "markt": "1X2",
+   "tip": "Brentford wint",
+   "odd": 1.83,
+   "uitslag": "1-3",
+   "status": "gewonnen"
+  },
   {
    "datum": "2026-12-29",
    "wedstrijd": "Benfica - Sporting CP",
@@ -281,15 +290,6 @@
    "tip": "Minder dan 2.5 doelpunten",
    "odd": 1.7,
    "uitslag": "1-1",
-   "status": "gewonnen"
-  },
-  {
-   "datum": "2026-12-20",
-   "wedstrijd": "KVC Westerlo - Gent",
-   "markt": "Over 2.5",
-   "tip": "Meer dan 2.5 doelpunten",
-   "odd": 1.7,
-   "uitslag": "3-2",
    "status": "gewonnen"
   }
  ]
