@@ -6411,7 +6411,7 @@
   "gepubliceerd": "2026-12-29T00:15:15+00:00",
   "status": "open",
   "odd_laatst": 2.14,
-  "bijgewerkt": "2026-12-30T14:38:03+00:00"
+  "bijgewerkt": "2026-12-30T21:30:02+00:00"
  },
  "btts-reading-milton-keynes-dons-2027-01-01": {
   "fid": "1564506",
@@ -6430,7 +6430,7 @@
   "gepubliceerd": "2026-12-29T00:15:16+00:00",
   "status": "open",
   "odd_laatst": 1.62,
-  "bijgewerkt": "2026-12-30T14:38:03+00:00"
+  "bijgewerkt": "2026-12-30T21:30:02+00:00"
  },
  "btts-wycombe-leicester-2027-01-01": {
   "fid": "1564510",
@@ -6448,8 +6448,8 @@
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-12-29T00:15:19+00:00",
   "status": "open",
-  "odd_laatst": 1.54,
-  "bijgewerkt": "2026-12-30T14:38:03+00:00"
+  "odd_laatst": 1.52,
+  "bijgewerkt": "2026-12-30T21:30:02+00:00"
  },
  "1x2-birmingham-cardiff-2026-12-29": {
   "fid": "1563359",
@@ -6489,7 +6489,7 @@
   "gepubliceerd": "2026-12-29T21:53:08+00:00",
   "status": "open",
   "odd_laatst": 1.62,
-  "bijgewerkt": "2026-12-30T14:38:03+00:00"
+  "bijgewerkt": "2026-12-30T21:30:02+00:00"
  },
  "1x2-southampton-cardiff-2027-01-01": {
   "fid": "1563378",
@@ -6507,8 +6507,8 @@
   "tip_van_de_dag": true,
   "gepubliceerd": "2026-12-29T21:53:09+00:00",
   "status": "open",
-  "odd_laatst": 2.05,
-  "bijgewerkt": "2026-12-30T14:38:03+00:00"
+  "odd_laatst": 2.12,
+  "bijgewerkt": "2026-12-30T21:30:02+00:00"
  },
  "1x2-brentford-crystal-palace-2027-01-02": {
   "fid": "1557549",
@@ -6527,7 +6527,7 @@
   "gepubliceerd": "2026-12-30T14:38:28+00:00",
   "status": "open",
   "odd_laatst": 1.64,
-  "bijgewerkt": "2026-12-30T14:38:28+00:00"
+  "bijgewerkt": "2026-12-30T21:30:02+00:00"
  },
  "over-2-5-fiorentina-lazio-2027-01-02": {
   "fid": "1550251",
@@ -6546,7 +6546,7 @@
   "gepubliceerd": "2026-12-30T14:38:29+00:00",
   "status": "open",
   "odd_laatst": 1.66,
-  "bijgewerkt": "2026-12-30T14:38:29+00:00"
+  "bijgewerkt": "2026-12-30T21:30:02+00:00"
  },
  "over-2-5-estac-troyes-rennes-2027-01-02": {
   "fid": "1552862",
@@ -6565,7 +6565,7 @@
   "gepubliceerd": "2026-12-30T14:38:30+00:00",
   "status": "open",
   "odd_laatst": 1.63,
-  "bijgewerkt": "2026-12-30T14:38:30+00:00"
+  "bijgewerkt": "2026-12-30T21:30:02+00:00"
  },
  "btts-stade-brestois-29-marseille-2027-01-02": {
   "fid": "1552855",
@@ -6584,7 +6584,7 @@
   "gepubliceerd": "2026-12-30T14:38:30+00:00",
   "status": "open",
   "odd_laatst": 1.57,
-  "bijgewerkt": "2026-12-30T14:38:30+00:00"
+  "bijgewerkt": "2026-12-30T21:30:02+00:00"
  },
  "btts-plymouth-luton-2027-01-02": {
   "fid": "1564505",
@@ -6603,6 +6603,6 @@
   "gepubliceerd": "2026-12-30T14:38:31+00:00",
   "status": "open",
   "odd_laatst": 1.54,
-  "bijgewerkt": "2026-12-30T14:38:31+00:00"
+  "bijgewerkt": "2026-12-30T21:30:02+00:00"
  }
 }
