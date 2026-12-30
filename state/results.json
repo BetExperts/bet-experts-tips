@@ -6332,8 +6332,8 @@
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-12-27T13:49:35+00:00",
   "status": "open",
-  "odd_laatst": 1.67,
-  "bijgewerkt": "2026-12-29T21:52:50+00:00"
+  "odd_laatst": 1.85,
+  "bijgewerkt": "2026-12-30T14:38:03+00:00"
  },
  "btts-crystal-palace-bournemouth-2026-12-30": {
   "fid": "1557539",
@@ -6351,8 +6351,8 @@
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-12-27T13:49:38+00:00",
   "status": "open",
-  "odd_laatst": 1.62,
-  "bijgewerkt": "2026-12-29T21:52:50+00:00"
+  "odd_laatst": 1.68,
+  "bijgewerkt": "2026-12-30T14:38:03+00:00"
  },
  "under-2-5-gil-vicente-arouca-2026-12-28": {
   "fid": "1575585",
@@ -6391,8 +6391,8 @@
   "tip_van_de_dag": true,
   "gepubliceerd": "2026-12-28T17:06:46+00:00",
   "status": "open",
-  "odd_laatst": 1.76,
-  "bijgewerkt": "2026-12-29T21:52:50+00:00"
+  "odd_laatst": 1.74,
+  "bijgewerkt": "2026-12-30T14:38:03+00:00"
  },
  "1x2-accrington-st-shrewsbury-2027-01-01": {
   "fid": "1563947",
@@ -6411,7 +6411,7 @@
   "gepubliceerd": "2026-12-29T00:15:15+00:00",
   "status": "open",
   "odd_laatst": 2.14,
-  "bijgewerkt": "2026-12-29T21:52:50+00:00"
+  "bijgewerkt": "2026-12-30T14:38:03+00:00"
  },
  "btts-reading-milton-keynes-dons-2027-01-01": {
   "fid": "1564506",
@@ -6430,7 +6430,7 @@
   "gepubliceerd": "2026-12-29T00:15:16+00:00",
   "status": "open",
   "odd_laatst": 1.62,
-  "bijgewerkt": "2026-12-29T21:52:50+00:00"
+  "bijgewerkt": "2026-12-30T14:38:03+00:00"
  },
  "btts-wycombe-leicester-2027-01-01": {
   "fid": "1564510",
@@ -6448,8 +6448,8 @@
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-12-29T00:15:19+00:00",
   "status": "open",
-  "odd_laatst": 1.52,
-  "bijgewerkt": "2026-12-29T21:52:50+00:00"
+  "odd_laatst": 1.54,
+  "bijgewerkt": "2026-12-30T14:38:03+00:00"
  },
  "1x2-birmingham-cardiff-2026-12-29": {
   "fid": "1563359",
@@ -6489,7 +6489,7 @@
   "gepubliceerd": "2026-12-29T21:53:08+00:00",
   "status": "open",
   "odd_laatst": 1.62,
-  "bijgewerkt": "2026-12-29T21:53:08+00:00"
+  "bijgewerkt": "2026-12-30T14:38:03+00:00"
  },
  "1x2-southampton-cardiff-2027-01-01": {
   "fid": "1563378",
@@ -6507,7 +6507,102 @@
   "tip_van_de_dag": true,
   "gepubliceerd": "2026-12-29T21:53:09+00:00",
   "status": "open",
-  "odd_laatst": 1.93,
-  "bijgewerkt": "2026-12-29T21:53:09+00:00"
+  "odd_laatst": 2.05,
+  "bijgewerkt": "2026-12-30T14:38:03+00:00"
+ },
+ "1x2-brentford-crystal-palace-2027-01-02": {
+  "fid": "1557549",
+  "markt": "1X2",
+  "pick": "home",
+  "tip": "Brentford wint",
+  "wedstrijd": "Brentford - Crystal Palace",
+  "competitie": "Premier League",
+  "aftrap": "2027-01-02T15:00:00+00:00",
+  "odd_publicatie": 1.64,
+  "bookmaker": "Tonybet",
+  "kans": 0.634,
+  "kans_markt": 0.5845,
+  "edge": 0.0398,
+  "tip_van_de_dag": true,
+  "gepubliceerd": "2026-12-30T14:38:28+00:00",
+  "status": "open",
+  "odd_laatst": 1.64,
+  "bijgewerkt": "2026-12-30T14:38:28+00:00"
+ },
+ "over-2-5-fiorentina-lazio-2027-01-02": {
+  "fid": "1550251",
+  "markt": "Over 2.5",
+  "pick": "over25",
+  "tip": "Meer dan 2.5 doelpunten",
+  "wedstrijd": "Fiorentina - Lazio",
+  "competitie": "Serie A",
+  "aftrap": "2027-01-02T14:00:00+00:00",
+  "odd_publicatie": 1.66,
+  "bookmaker": "Unibet",
+  "kans": 0.6253,
+  "kans_markt": 0.5807,
+  "edge": 0.0381,
+  "tip_van_de_dag": false,
+  "gepubliceerd": "2026-12-30T14:38:29+00:00",
+  "status": "open",
+  "odd_laatst": 1.66,
+  "bijgewerkt": "2026-12-30T14:38:29+00:00"
+ },
+ "over-2-5-estac-troyes-rennes-2027-01-02": {
+  "fid": "1552862",
+  "markt": "Over 2.5",
+  "pick": "over25",
+  "tip": "Meer dan 2.5 doelpunten",
+  "wedstrijd": "Estac Troyes - Rennes",
+  "competitie": "Ligue 1",
+  "aftrap": "2027-01-02T20:00:00+00:00",
+  "odd_publicatie": 1.63,
+  "bookmaker": "711",
+  "kans": 0.6322,
+  "kans_markt": 0.5864,
+  "edge": 0.0305,
+  "tip_van_de_dag": false,
+  "gepubliceerd": "2026-12-30T14:38:30+00:00",
+  "status": "open",
+  "odd_laatst": 1.63,
+  "bijgewerkt": "2026-12-30T14:38:30+00:00"
+ },
+ "btts-stade-brestois-29-marseille-2027-01-02": {
+  "fid": "1552855",
+  "markt": "BTTS",
+  "pick": "btts_yes",
+  "tip": "Beide teams scoren",
+  "wedstrijd": "Stade Brestois 29 - Marseille",
+  "competitie": "Ligue 1",
+  "aftrap": "2027-01-02T16:00:00+00:00",
+  "odd_publicatie": 1.57,
+  "bookmaker": "Bet365",
+  "kans": 0.619,
+  "kans_markt": 0.6049,
+  "edge": -0.0281,
+  "tip_van_de_dag": false,
+  "gepubliceerd": "2026-12-30T14:38:30+00:00",
+  "status": "open",
+  "odd_laatst": 1.57,
+  "bijgewerkt": "2026-12-30T14:38:30+00:00"
+ },
+ "btts-plymouth-luton-2027-01-02": {
+  "fid": "1564505",
+  "markt": "BTTS",
+  "pick": "btts_yes",
+  "tip": "Beide teams scoren",
+  "wedstrijd": "Plymouth - Luton",
+  "competitie": "League One",
+  "aftrap": "2027-01-02T15:00:00+00:00",
+  "odd_publicatie": 1.54,
+  "bookmaker": "StarCasino",
+  "kans": 0.6273,
+  "kans_markt": 0.6062,
+  "edge": -0.0339,
+  "tip_van_de_dag": false,
+  "gepubliceerd": "2026-12-30T14:38:31+00:00",
+  "status": "open",
+  "odd_laatst": 1.54,
+  "bijgewerkt": "2026-12-30T14:38:31+00:00"
  }
 }
