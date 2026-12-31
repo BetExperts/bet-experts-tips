@@ -1,42 +1,42 @@
 {
- "bijgewerkt": "2026-12-30T22:04:00+00:00",
+ "bijgewerkt": "2026-12-31T02:38:38+00:00",
  "sinds": "2026-10-15T08:51:56+00:00",
  "totaal": {
-  "tips": 302,
+  "tips": 304,
   "gewonnen": 159,
-  "verloren": 143,
-  "raak": 53,
-  "winst_eenheden": -33.21,
-  "rendement": -11.0,
+  "verloren": 145,
+  "raak": 52,
+  "winst_eenheden": -35.21,
+  "rendement": -11.6,
   "gem_odd": 1.73
  },
  "dertig_dagen": {
-  "tips": 103,
+  "tips": 105,
   "gewonnen": 57,
-  "verloren": 46,
-  "raak": 55,
-  "winst_eenheden": -7.59,
-  "rendement": -7.4,
+  "verloren": 48,
+  "raak": 54,
+  "winst_eenheden": -9.59,
+  "rendement": -9.1,
   "gem_odd": 1.71
  },
  "per_markt": {
   "BTTS": {
    "totaal": {
-    "tips": 119,
+    "tips": 121,
     "gewonnen": 71,
-    "verloren": 48,
-    "raak": 60,
-    "winst_eenheden": -7.84,
-    "rendement": -6.6,
+    "verloren": 50,
+    "raak": 59,
+    "winst_eenheden": -9.84,
+    "rendement": -8.1,
     "gem_odd": 1.59
    },
    "dertig_dagen": {
-    "tips": 44,
+    "tips": 46,
     "gewonnen": 29,
-    "verloren": 15,
-    "raak": 66,
-    "winst_eenheden": 1.29,
-    "rendement": 2.9,
+    "verloren": 17,
+    "raak": 63,
+    "winst_eenheden": -0.71,
+    "rendement": -1.5,
     "gem_odd": 1.58
    }
   },
@@ -110,8 +110,26 @@
   "rendement": -0.3,
   "gem_odd": 1.72
  },
- "open": 12,
+ "open": 10,
  "laatste": [
+  {
+   "datum": "2026-12-30",
+   "wedstrijd": "Ipswich - Chelsea",
+   "markt": "BTTS",
+   "tip": "Beide teams scoren",
+   "odd": 1.62,
+   "uitslag": "0-4",
+   "status": "verloren"
+  },
+  {
+   "datum": "2026-12-30",
+   "wedstrijd": "Crystal Palace - Bournemouth",
+   "markt": "BTTS",
+   "tip": "Beide teams scoren",
+   "odd": 1.62,
+   "uitslag": "0-2",
+   "status": "verloren"
+  },
   {
    "datum": "2026-12-30",
    "wedstrijd": "Coventry - Brentford",
@@ -272,24 +290,6 @@
    "tip": "Meer dan 2.5 doelpunten",
    "odd": 1.67,
    "uitslag": "2-1",
-   "status": "gewonnen"
-  },
-  {
-   "datum": "2026-12-21",
-   "wedstrijd": "Chelsea - Aston Villa",
-   "markt": "Over 2.5",
-   "tip": "Meer dan 2.5 doelpunten",
-   "odd": 1.57,
-   "uitslag": "0-2",
-   "status": "verloren"
-  },
-  {
-   "datum": "2026-12-20",
-   "wedstrijd": "Santa Clara - Vitória SC",
-   "markt": "Under 2.5",
-   "tip": "Minder dan 2.5 doelpunten",
-   "odd": 1.7,
-   "uitslag": "1-1",
    "status": "gewonnen"
   }
  ]
