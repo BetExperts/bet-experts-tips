@@ -1,43 +1,43 @@
 {
- "bijgewerkt": "2026-12-31T14:49:29+00:00",
+ "bijgewerkt": "2026-12-31T18:42:02+00:00",
  "sinds": "2026-10-15T08:51:56+00:00",
  "totaal": {
-  "tips": 304,
-  "gewonnen": 159,
+  "tips": 305,
+  "gewonnen": 160,
   "verloren": 145,
   "raak": 52,
-  "winst_eenheden": -35.21,
-  "rendement": -11.6,
+  "winst_eenheden": -34.59,
+  "rendement": -11.3,
   "gem_odd": 1.73
  },
  "dertig_dagen": {
-  "tips": 105,
-  "gewonnen": 57,
+  "tips": 106,
+  "gewonnen": 58,
   "verloren": 48,
-  "raak": 54,
-  "winst_eenheden": -9.59,
-  "rendement": -9.1,
+  "raak": 55,
+  "winst_eenheden": -8.97,
+  "rendement": -8.5,
   "gem_odd": 1.71
  },
  "per_markt": {
   "BTTS": {
    "totaal": {
-    "tips": 121,
-    "gewonnen": 71,
+    "tips": 122,
+    "gewonnen": 72,
     "verloren": 50,
     "raak": 59,
-    "winst_eenheden": -9.84,
-    "rendement": -8.1,
+    "winst_eenheden": -9.22,
+    "rendement": -7.6,
     "gem_odd": 1.59
    },
    "dertig_dagen": {
-    "tips": 46,
-    "gewonnen": 29,
+    "tips": 47,
+    "gewonnen": 30,
     "verloren": 17,
-    "raak": 63,
-    "winst_eenheden": -0.71,
-    "rendement": -1.5,
-    "gem_odd": 1.58
+    "raak": 64,
+    "winst_eenheden": -0.09,
+    "rendement": -0.2,
+    "gem_odd": 1.59
    }
   },
   "Over 2.5": {
@@ -110,8 +110,17 @@
   "rendement": -0.3,
   "gem_odd": 1.72
  },
- "open": 15,
+ "open": 14,
  "laatste": [
+  {
+   "datum": "2026-12-31",
+   "wedstrijd": "Al Kholood - Al-Hazm",
+   "markt": "BTTS",
+   "tip": "Beide teams scoren",
+   "odd": 1.62,
+   "uitslag": "1-3",
+   "status": "gewonnen"
+  },
   {
    "datum": "2026-12-30",
    "wedstrijd": "Ipswich - Chelsea",
@@ -282,15 +291,6 @@
    "odd": 1.78,
    "uitslag": "0-0",
    "status": "verloren"
-  },
-  {
-   "datum": "2026-12-26",
-   "wedstrijd": "Bolton - Burnley",
-   "markt": "Over 2.5",
-   "tip": "Meer dan 2.5 doelpunten",
-   "odd": 1.67,
-   "uitslag": "2-1",
-   "status": "gewonnen"
   }
  ]
 }
