@@ -6416,8 +6416,8 @@
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-12-29T00:15:15+00:00",
   "status": "open",
-  "odd_laatst": 2.14,
-  "bijgewerkt": "2026-12-30T21:30:02+00:00"
+  "odd_laatst": 2.02,
+  "bijgewerkt": "2026-12-31T14:48:46+00:00"
  },
  "btts-reading-milton-keynes-dons-2027-01-01": {
   "fid": "1564506",
@@ -6436,7 +6436,7 @@
   "gepubliceerd": "2026-12-29T00:15:16+00:00",
   "status": "open",
   "odd_laatst": 1.62,
-  "bijgewerkt": "2026-12-30T21:30:02+00:00"
+  "bijgewerkt": "2026-12-31T14:48:46+00:00"
  },
  "btts-wycombe-leicester-2027-01-01": {
   "fid": "1564510",
@@ -6455,7 +6455,7 @@
   "gepubliceerd": "2026-12-29T00:15:19+00:00",
   "status": "open",
   "odd_laatst": 1.52,
-  "bijgewerkt": "2026-12-30T21:30:02+00:00"
+  "bijgewerkt": "2026-12-31T14:48:46+00:00"
  },
  "1x2-birmingham-cardiff-2026-12-29": {
   "fid": "1563359",
@@ -6495,7 +6495,7 @@
   "gepubliceerd": "2026-12-29T21:53:08+00:00",
   "status": "open",
   "odd_laatst": 1.62,
-  "bijgewerkt": "2026-12-30T21:30:02+00:00"
+  "bijgewerkt": "2026-12-31T14:48:46+00:00"
  },
  "1x2-southampton-cardiff-2027-01-01": {
   "fid": "1563378",
@@ -6513,8 +6513,8 @@
   "tip_van_de_dag": true,
   "gepubliceerd": "2026-12-29T21:53:09+00:00",
   "status": "open",
-  "odd_laatst": 2.12,
-  "bijgewerkt": "2026-12-30T21:30:02+00:00"
+  "odd_laatst": 2.02,
+  "bijgewerkt": "2026-12-31T14:48:46+00:00"
  },
  "1x2-brentford-crystal-palace-2027-01-02": {
   "fid": "1557549",
@@ -6532,8 +6532,8 @@
   "tip_van_de_dag": true,
   "gepubliceerd": "2026-12-30T14:38:28+00:00",
   "status": "open",
-  "odd_laatst": 1.64,
-  "bijgewerkt": "2026-12-30T21:30:02+00:00"
+  "odd_laatst": 1.65,
+  "bijgewerkt": "2026-12-31T14:48:46+00:00"
  },
  "over-2-5-fiorentina-lazio-2027-01-02": {
   "fid": "1550251",
@@ -6551,8 +6551,8 @@
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-12-30T14:38:29+00:00",
   "status": "open",
-  "odd_laatst": 1.66,
-  "bijgewerkt": "2026-12-30T21:30:02+00:00"
+  "odd_laatst": 1.62,
+  "bijgewerkt": "2026-12-31T14:48:46+00:00"
  },
  "over-2-5-estac-troyes-rennes-2027-01-02": {
   "fid": "1552862",
@@ -6571,7 +6571,7 @@
   "gepubliceerd": "2026-12-30T14:38:30+00:00",
   "status": "open",
   "odd_laatst": 1.63,
-  "bijgewerkt": "2026-12-30T21:30:02+00:00"
+  "bijgewerkt": "2026-12-31T14:48:46+00:00"
  },
  "btts-stade-brestois-29-marseille-2027-01-02": {
   "fid": "1552855",
@@ -6590,7 +6590,7 @@
   "gepubliceerd": "2026-12-30T14:38:30+00:00",
   "status": "open",
   "odd_laatst": 1.57,
-  "bijgewerkt": "2026-12-30T21:30:02+00:00"
+  "bijgewerkt": "2026-12-31T14:48:46+00:00"
  },
  "btts-plymouth-luton-2027-01-02": {
   "fid": "1564505",
@@ -6609,6 +6609,101 @@
   "gepubliceerd": "2026-12-30T14:38:31+00:00",
   "status": "open",
   "odd_laatst": 1.54,
-  "bijgewerkt": "2026-12-30T21:30:02+00:00"
+  "bijgewerkt": "2026-12-31T14:48:46+00:00"
+ },
+ "over-2-5-monza-ac-milan-2027-01-02": {
+  "fid": "1550253",
+  "markt": "Over 2.5",
+  "pick": "over25",
+  "tip": "Meer dan 2.5 doelpunten",
+  "wedstrijd": "Monza - AC Milan",
+  "competitie": "Serie A",
+  "aftrap": "2027-01-02T19:45:00+00:00",
+  "odd_publicatie": 1.75,
+  "bookmaker": "Vbet",
+  "kans": 0.5903,
+  "kans_markt": 0.547,
+  "edge": 0.033,
+  "tip_van_de_dag": false,
+  "gepubliceerd": "2026-12-31T14:49:17+00:00",
+  "status": "open",
+  "odd_laatst": 1.75,
+  "bijgewerkt": "2026-12-31T14:49:17+00:00"
+ },
+ "1x2-oviedo-castellon-2027-01-03": {
+  "fid": "1570089",
+  "markt": "1X2",
+  "pick": "away",
+  "tip": "Castellón wint",
+  "wedstrijd": "Oviedo - Castellón",
+  "competitie": "La Liga 2",
+  "aftrap": "2027-01-03T17:30:00+00:00",
+  "odd_publicatie": 2.02,
+  "bookmaker": "Unibet",
+  "kans": 0.523,
+  "kans_markt": 0.4715,
+  "edge": 0.0566,
+  "tip_van_de_dag": false,
+  "gepubliceerd": "2026-12-31T14:49:18+00:00",
+  "status": "open",
+  "odd_laatst": 2.02,
+  "bijgewerkt": "2026-12-31T14:49:18+00:00"
+ },
+ "over-2-5-udinese-atalanta-2027-01-03": {
+  "fid": "1550256",
+  "markt": "Over 2.5",
+  "pick": "over25",
+  "tip": "Meer dan 2.5 doelpunten",
+  "wedstrijd": "Udinese - Atalanta",
+  "competitie": "Serie A",
+  "aftrap": "2027-01-03T14:00:00+00:00",
+  "odd_publicatie": 1.67,
+  "bookmaker": "Bet365",
+  "kans": 0.6195,
+  "kans_markt": 0.5788,
+  "edge": 0.0346,
+  "tip_van_de_dag": true,
+  "gepubliceerd": "2026-12-31T14:49:19+00:00",
+  "status": "open",
+  "odd_laatst": 1.67,
+  "bijgewerkt": "2026-12-31T14:49:19+00:00"
+ },
+ "btts-chelsea-newcastle-2027-01-03": {
+  "fid": "1557551",
+  "markt": "BTTS",
+  "pick": "btts_yes",
+  "tip": "Beide teams scoren",
+  "wedstrijd": "Chelsea - Newcastle",
+  "competitie": "Premier League",
+  "aftrap": "2027-01-03T14:00:00+00:00",
+  "odd_publicatie": 1.57,
+  "bookmaker": "Bet365",
+  "kans": 0.6339,
+  "kans_markt": 0.5995,
+  "edge": -0.0047,
+  "tip_van_de_dag": false,
+  "gepubliceerd": "2026-12-31T14:49:19+00:00",
+  "status": "open",
+  "odd_laatst": 1.57,
+  "bijgewerkt": "2026-12-31T14:49:19+00:00"
+ },
+ "btts-cordoba-fc-andorra-2027-01-03": {
+  "fid": "1570081",
+  "markt": "BTTS",
+  "pick": "btts_yes",
+  "tip": "Beide teams scoren",
+  "wedstrijd": "Cordoba - FC Andorra",
+  "competitie": "La Liga 2",
+  "aftrap": "2027-01-03T13:00:00+00:00",
+  "odd_publicatie": 1.52,
+  "bookmaker": "StarCasino",
+  "kans": 0.6523,
+  "kans_markt": 0.62,
+  "edge": -0.0085,
+  "tip_van_de_dag": false,
+  "gepubliceerd": "2026-12-31T14:49:21+00:00",
+  "status": "open",
+  "odd_laatst": 1.52,
+  "bijgewerkt": "2026-12-31T14:49:21+00:00"
  }
 }
