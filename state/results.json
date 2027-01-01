@@ -6415,9 +6415,11 @@
   "edge": 0.0731,
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-12-29T00:15:15+00:00",
-  "status": "open",
+  "status": "gewonnen",
   "odd_laatst": 2.02,
-  "bijgewerkt": "2026-12-31T21:27:26+00:00"
+  "bijgewerkt": "2026-12-31T21:27:26+00:00",
+  "eindstand": "1-0",
+  "afgesloten": "2027-01-01T22:43:05+00:00"
  },
  "btts-reading-milton-keynes-dons-2027-01-01": {
   "fid": "1564506",
@@ -6434,9 +6436,11 @@
   "edge": -0.0187,
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-12-29T00:15:16+00:00",
-  "status": "open",
+  "status": "verloren",
   "odd_laatst": 1.62,
-  "bijgewerkt": "2026-12-31T21:27:26+00:00"
+  "bijgewerkt": "2026-12-31T21:27:26+00:00",
+  "eindstand": "0-1",
+  "afgesloten": "2027-01-01T22:43:05+00:00"
  },
  "btts-wycombe-leicester-2027-01-01": {
   "fid": "1564510",
@@ -6453,9 +6457,11 @@
   "edge": -0.0356,
   "tip_van_de_dag": false,
   "gepubliceerd": "2026-12-29T00:15:19+00:00",
-  "status": "open",
+  "status": "verloren",
   "odd_laatst": 1.52,
-  "bijgewerkt": "2026-12-31T21:27:26+00:00"
+  "bijgewerkt": "2026-12-31T21:27:26+00:00",
+  "eindstand": "0-2",
+  "afgesloten": "2027-01-01T22:43:05+00:00"
  },
  "1x2-birmingham-cardiff-2026-12-29": {
   "fid": "1563359",
@@ -6514,9 +6520,11 @@
   "edge": 0.0697,
   "tip_van_de_dag": true,
   "gepubliceerd": "2026-12-29T21:53:09+00:00",
-  "status": "open",
+  "status": "gewonnen",
   "odd_laatst": 2.02,
-  "bijgewerkt": "2026-12-31T21:27:26+00:00"
+  "bijgewerkt": "2026-12-31T21:27:26+00:00",
+  "eindstand": "2-1",
+  "afgesloten": "2027-01-01T22:43:05+00:00"
  },
  "1x2-brentford-crystal-palace-2027-01-02": {
   "fid": "1557549",
@@ -6742,9 +6750,11 @@
   "edge": -0.0161,
   "tip_van_de_dag": false,
   "gepubliceerd": "2027-01-01T15:15:34+00:00",
-  "status": "open",
+  "status": "gewonnen",
   "odd_laatst": 1.68,
-  "bijgewerkt": "2027-01-01T15:15:34+00:00"
+  "bijgewerkt": "2027-01-01T15:15:34+00:00",
+  "eindstand": "4-2",
+  "afgesloten": "2027-01-01T22:43:05+00:00"
  },
  "btts-real-betis-alaves-2027-01-04": {
   "fid": "1570503",

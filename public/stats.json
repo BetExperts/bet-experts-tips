@@ -1,42 +1,42 @@
 {
- "bijgewerkt": "2027-01-01T21:45:09+00:00",
+ "bijgewerkt": "2027-01-01T22:43:12+00:00",
  "sinds": "2026-10-15T08:51:56+00:00",
  "totaal": {
-  "tips": 305,
-  "gewonnen": 160,
-  "verloren": 145,
-  "raak": 52,
-  "winst_eenheden": -34.59,
-  "rendement": -11.3,
+  "tips": 310,
+  "gewonnen": 163,
+  "verloren": 147,
+  "raak": 53,
+  "winst_eenheden": -33.84,
+  "rendement": -10.9,
   "gem_odd": 1.73
  },
  "dertig_dagen": {
-  "tips": 100,
-  "gewonnen": 54,
-  "verloren": 46,
+  "tips": 105,
+  "gewonnen": 57,
+  "verloren": 48,
   "raak": 54,
-  "winst_eenheden": -9.36,
-  "rendement": -9.4,
-  "gem_odd": 1.71
+  "winst_eenheden": -8.61,
+  "rendement": -8.2,
+  "gem_odd": 1.72
  },
  "per_markt": {
   "BTTS": {
    "totaal": {
-    "tips": 122,
-    "gewonnen": 72,
-    "verloren": 50,
-    "raak": 59,
-    "winst_eenheden": -9.22,
-    "rendement": -7.6,
+    "tips": 125,
+    "gewonnen": 73,
+    "verloren": 52,
+    "raak": 58,
+    "winst_eenheden": -10.54,
+    "rendement": -8.4,
     "gem_odd": 1.59
    },
    "dertig_dagen": {
-    "tips": 42,
-    "gewonnen": 27,
-    "verloren": 15,
-    "raak": 64,
-    "winst_eenheden": 0.27,
-    "rendement": 0.6,
+    "tips": 45,
+    "gewonnen": 28,
+    "verloren": 17,
+    "raak": 62,
+    "winst_eenheden": -1.05,
+    "rendement": -2.3,
     "gem_odd": 1.59
    }
   },
@@ -82,36 +82,81 @@
   },
   "1X2": {
    "totaal": {
-    "tips": 87,
-    "gewonnen": 36,
+    "tips": 89,
+    "gewonnen": 38,
     "verloren": 51,
-    "raak": 41,
-    "winst_eenheden": -20.27,
-    "rendement": -23.3,
+    "raak": 43,
+    "winst_eenheden": -18.2,
+    "rendement": -20.4,
     "gem_odd": 1.89
    },
    "dertig_dagen": {
-    "tips": 24,
-    "gewonnen": 7,
+    "tips": 26,
+    "gewonnen": 9,
     "verloren": 17,
-    "raak": 29,
-    "winst_eenheden": -10.34,
-    "rendement": -43.1,
-    "gem_odd": 1.89
+    "raak": 35,
+    "winst_eenheden": -8.27,
+    "rendement": -31.8,
+    "gem_odd": 1.9
    }
   }
  },
  "tip_van_de_dag": {
-  "tips": 53,
-  "gewonnen": 31,
+  "tips": 54,
+  "gewonnen": 32,
   "verloren": 22,
-  "raak": 58,
-  "winst_eenheden": -0.16,
-  "rendement": -0.3,
-  "gem_odd": 1.72
+  "raak": 59,
+  "winst_eenheden": 0.77,
+  "rendement": 1.4,
+  "gem_odd": 1.73
  },
- "open": 18,
+ "open": 13,
  "laatste": [
+  {
+   "datum": "2027-01-01",
+   "wedstrijd": "Burnley - Sheffield Utd",
+   "markt": "BTTS",
+   "tip": "Beide teams scoren",
+   "odd": 1.68,
+   "uitslag": "4-2",
+   "status": "gewonnen"
+  },
+  {
+   "datum": "2027-01-01",
+   "wedstrijd": "Accrington ST - Shrewsbury",
+   "markt": "1X2",
+   "tip": "Accrington ST wint",
+   "odd": 2.14,
+   "uitslag": "1-0",
+   "status": "gewonnen"
+  },
+  {
+   "datum": "2027-01-01",
+   "wedstrijd": "Reading - Milton Keynes Dons",
+   "markt": "BTTS",
+   "tip": "Beide teams scoren",
+   "odd": 1.62,
+   "uitslag": "0-1",
+   "status": "verloren"
+  },
+  {
+   "datum": "2027-01-01",
+   "wedstrijd": "Wycombe - Leicester",
+   "markt": "BTTS",
+   "tip": "Beide teams scoren",
+   "odd": 1.52,
+   "uitslag": "0-2",
+   "status": "verloren"
+  },
+  {
+   "datum": "2027-01-01",
+   "wedstrijd": "Southampton - Cardiff",
+   "markt": "1X2",
+   "tip": "Southampton wint",
+   "odd": 1.93,
+   "uitslag": "2-1",
+   "status": "gewonnen"
+  },
   {
    "datum": "2026-12-31",
    "wedstrijd": "Al Kholood - Al-Hazm",
@@ -244,51 +289,6 @@
    "markt": "BTTS",
    "tip": "Beide teams scoren",
    "odd": 1.5,
-   "uitslag": "0-0",
-   "status": "verloren"
-  },
-  {
-   "datum": "2026-12-26",
-   "wedstrijd": "Exeter City - Newport County",
-   "markt": "Under 2.5",
-   "tip": "Minder dan 2.5 doelpunten",
-   "odd": 1.88,
-   "uitslag": "0-2",
-   "status": "gewonnen"
-  },
-  {
-   "datum": "2026-12-26",
-   "wedstrijd": "West Ham - Norwich",
-   "markt": "BTTS",
-   "tip": "Beide teams scoren",
-   "odd": 1.62,
-   "uitslag": "1-1",
-   "status": "gewonnen"
-  },
-  {
-   "datum": "2026-12-26",
-   "wedstrijd": "Mansfield Town - Barnsley",
-   "markt": "1X2",
-   "tip": "Mansfield Town wint",
-   "odd": 1.99,
-   "uitslag": "1-3",
-   "status": "verloren"
-  },
-  {
-   "datum": "2026-12-26",
-   "wedstrijd": "Fulham - Brighton",
-   "markt": "1X2",
-   "tip": "Brighton wint",
-   "odd": 1.96,
-   "uitslag": "0-4",
-   "status": "gewonnen"
-  },
-  {
-   "datum": "2026-12-26",
-   "wedstrijd": "Ipswich - Brentford",
-   "markt": "1X2",
-   "tip": "Brentford wint",
-   "odd": 1.78,
    "uitslag": "0-0",
    "status": "verloren"
   }
